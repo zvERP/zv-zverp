@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Sin attrs ni invisible="expresión": su sintaxis cambió en Odoo 17 y
+         la vista debe valer igual para 16 y 18. -->
+    <record id="view_partner_form_registro_mercantil" model="ir.ui.view">
+        <field name="name">res.partner.form.zv_partner_autocomplete</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[hasclass('oe_title')]/h1" position="after">
+                <div class="o_row mb-2" name="zv_registro_mercantil">
+                    <i class="fa fa-search text-muted" title="Registro Mercantil"/>
+                    <field name="zv_empresa_registro_id"
+                           placeholder="Buscar en el Registro Mercantil por nombre o NIF…"
+                           options="{'no_create': True, 'no_create_edit': True, 'no_quick_create': True, 'no_open': True}"/>
+                </div>
+            </xpath>
+        </field>
+    </record>
+</odoo>

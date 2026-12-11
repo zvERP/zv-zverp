@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="zv_partner_autocomplete_config_form" model="ir.ui.view">
+        <field name="name">zv.partner.autocomplete.config.form</field>
+        <field name="model">zv.partner.autocomplete.config</field>
+        <field name="arch" type="xml">
+            <form string="Autocompletado de empresas">
+                <p class="text-muted">
+                    Servicio de datos del Registro Mercantil y el BORME. Pida una
+                    clave al administrador del servicio.
+                </p>
+                <group>
+                    <field name="url"/>
+                    <field name="api_key" password="True"/>
+                    <field name="prefijo_vat"/>
+                </group>
+                <footer>
+                    <button name="action_guardar" string="Guardar" type="object" class="btn-primary"/>
+                    <button name="action_probar" string="Guardar y probar conexión" type="object" class="btn-secondary"/>
+                    <button string="Cancelar" special="cancel" class="btn-secondary"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_zv_partner_autocomplete_config" model="ir.actions.act_window">
+        <field name="name">Autocompletado de empresas</field>
+        <field name="res_model">zv.partner.autocomplete.config</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+    <menuitem id="menu_zv_partner_autocomplete_config"
+              name="Autocompletado de empresas"
+              parent="base.menu_administration"
+              action="action_zv_partner_autocomplete_config"
+              groups="base.group_system"
+              sequence="90"/>
+</odoo>
