@@ -2,8 +2,9 @@ from unittest.mock import patch
 
 from odoo.exceptions import UserError
 from odoo.tests import Form, TransactionCase, tagged
+from odoo.tools import config
 
-from ..models.api_cliente import PARAM_CLAVE, PARAM_PREFIJO_VAT, PARAM_URL
+from ..models.api_cliente import OPCION_CLAVE, OPCION_URL, PARAM_CLAVE, PARAM_PREFIJO_VAT, PARAM_URL, URL_DEFECTO
 
 REQUESTS_GET = 'odoo.addons.zv_partner_autocomplete.models.api_cliente.requests.get'
 
@@ -156,3 +157,31 @@ class TestAutocompletado(TransactionCase):
         nuevo = self.env['zv.partner.autocomplete.config'].create({'url': 'u'})
         self.assertEqual(self.env['zv.partner.autocomplete.config'].default_get(['url'])['url'], 'https://otra/api/v2')
         self.assertTrue(nuevo)
+
+    def test_clave_y_url_del_servidor(self):
+        parametros = self.env['ir.config_parameter'].sudo()
+        api_empresas = self.env['zv.partner.autocomplete.api']
+        servidor = {OPCION_CLAVE: 'zvk_servidor', OPCION_URL: 'https://servidor/api/v2'}
+        with patch.dict(config.options, servidor):
+            # La de la base manda.
+            self.assertEqual(api_empresas._configuracion(), ('https://api.prueba/api/v2', 'zvk_prueba'))
+            parametros.set_param(PARAM_CLAVE, False)
+            parametros.set_param(PARAM_URL, False)
+            self.assertEqual(api_empresas._configuracion(), ('https://servidor/api/v2', 'zvk_servidor'))
+            origen = self.env['zv.partner.autocomplete.config'].default_get(['origen_clave'])['origen_clave']
+            self.assertIn('común del servidor', origen)
+        with patch.dict(config.options, {OPCION_CLAVE: '', OPCION_URL: ''}):
+            self.assertEqual(api_empresas._configuracion(), (URL_DEFECTO, ''))
+            origen = self.env['zv.partner.autocomplete.config'].default_get(['origen_clave'])['origen_clave']
+            self.assertIn('Ninguna', origen)
+
+    def test_vaciar_la_clave_vuelve_a_la_del_servidor(self):
+        self.env['zv.partner.autocomplete.config'].create({'url': '', 'api_key': ''}).action_guardar()
+        parametros = self.env['ir.config_parameter'].sudo()
+        self.assertFalse(parametros.get_param(PARAM_CLAVE))
+        self.assertFalse(parametros.get_param(PARAM_URL))
+        with patch.dict(config.options, {OPCION_CLAVE: 'zvk_servidor'}), \
+                patch(REQUESTS_GET, return_value=Respuesta(200, {'resultados': []})) as get:
+            self.env['zv.empresa.registro'].name_search('furgo')
+        self.assertEqual(get.call_args.kwargs['headers']['X-Api-Key'], 'zvk_servidor')
+        self.assertEqual(get.call_args.args[0], URL_DEFECTO + '/buscar.php')

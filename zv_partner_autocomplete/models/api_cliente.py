@@ -6,6 +6,7 @@ import requests
 
 from odoo import _, api, models
 from odoo.exceptions import UserError
+from odoo.tools import config
 
 _logger = logging.getLogger(__name__)
 
@@ -14,6 +15,19 @@ PARAM_CLAVE = 'zv_partner_autocomplete.api_key'
 PARAM_PREFIJO_VAT = 'zv_partner_autocomplete.prefijo_vat'
 URL_DEFECTO = 'https://empresas.z3r3v3r.com/api/v2'
 TIMEOUT = 8
+# Valores del servidor en odoo.conf ([options]), comunes a todas sus bases. Se
+# usan cuando la base no tiene los suyos. En Kubernetes llegan como
+# ODOO__zv_partner_autocomplete_api_key desde un Secret.
+OPCION_URL = 'zv_partner_autocomplete_url'
+OPCION_CLAVE = 'zv_partner_autocomplete_api_key'
+
+
+def clave_del_servidor():
+    return (config.get(OPCION_CLAVE) or '').strip()
+
+
+def url_del_servidor():
+    return (config.get(OPCION_URL) or '').strip()
 
 
 class ZvPartnerAutocompleteApi(models.AbstractModel):
@@ -22,9 +36,10 @@ class ZvPartnerAutocompleteApi(models.AbstractModel):
 
     @api.model
     def _configuracion(self):
+        """URL y clave: las de la base; si no tiene, las del servidor."""
         parametros = self.env['ir.config_parameter'].sudo()
-        url = (parametros.get_param(PARAM_URL) or URL_DEFECTO).strip().rstrip('/')
-        clave = (parametros.get_param(PARAM_CLAVE) or '').strip()
+        url = (parametros.get_param(PARAM_URL) or url_del_servidor() or URL_DEFECTO).strip().rstrip('/')
+        clave = (parametros.get_param(PARAM_CLAVE) or '').strip() or clave_del_servidor()
         return url, clave
 
     @api.model

@@ -10,8 +10,9 @@
                     clave al administrador del servicio.
                 </p>
                 <group>
-                    <field name="url"/>
+                    <field name="url" placeholder="https://empresas.z3r3v3r.com/api/v2"/>
                     <field name="api_key" password="True"/>
+                    <field name="origen_clave"/>
                     <field name="prefijo_vat"/>
                 </group>
                 <footer>
