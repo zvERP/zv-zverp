@@ -26,22 +26,35 @@ Probado con los tests del módulo y en el navegador sobre Odoo 16 y 18.
 
 ## Configuración
 
-*Ajustes → Autocompletado de empresas* (solo administradores):
+La clave puede ser **común a todo el servidor** o **propia de cada base**; la
+de la base manda.
 
-| Campo | Parámetro del sistema | Por defecto |
+- **Servidor** (`odoo.conf`, sección `[options]`): sirve a todas las bases que
+  no tengan clave propia.
+
+  ```ini
+  zv_partner_autocomplete_api_key = zvk_…
+  ; zv_partner_autocomplete_url = https://empresas.z3r3v3r.com/api/v2   (opcional)
+  ```
+
+  En los pools de Kubernetes (k18) llega como la variable
+  `ODOO__zv_partner_autocomplete_api_key`, desde el Secret `empresas-api`.
+  Nunca se guarda en la base ni se muestra en la interfaz.
+
+- **Base**: *Ajustes → Autocompletado de empresas* (solo administradores).
+  *Clave en uso* indica si se usa la de la base, la común o ninguna. Si se deja
+  la clave vacía, vuelve a usarse la común.
+
+| Campo | Parámetro del sistema | Si está vacío |
 |---|---|---|
-| URL de la API | `zv_partner_autocomplete.url` | `https://empresas.z3r3v3r.com/api/v2` |
-| Clave de la API | `zv_partner_autocomplete.api_key` | — |
+| URL de la API | `zv_partner_autocomplete.url` | la del servidor o `https://empresas.z3r3v3r.com/api/v2` |
+| Clave de la API | `zv_partner_autocomplete.api_key` | la del servidor |
 | Añadir «ES» al NIF | `zv_partner_autocomplete.prefijo_vat` | sí (`ESB12345678`) |
 
 *Guardar y probar conexión* comprueba la clave contra el servicio.
 
-Las claves las emite el administrador del servicio (véase `visor/README.md`
-en scrapeadorNG):
-
-```bash
-kubectl -n empresas exec deploy/empresas -c php -- php /git/actual/visor/app/lib/api_claves_cli.php alta "odoo-cliente-x"
-```
+Las claves se emiten con `api_claves_cli.php` en el servicio de empresas
+(scrapeadorNG, `visor/README.md`).
 
 ## Instalación
 
