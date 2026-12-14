@@ -37,7 +37,7 @@ msgstr "%s xa tiñan todos os datos."
 #. module: zv_partner_autocomplete
 #: model_terms:ir.ui.view,arch_db:zv_partner_autocomplete.view_partner_form_registro_mercantil
 msgid "<i class=\"fa fa-search text-muted\" title=\"Registro Mercantil\"/>"
-msgstr ""
+msgstr "<i class=\"fa fa-search text-muted\" title=\"Rexistro Mercantil\"/>"
 
 #. module: zv_partner_autocomplete
 #: model:ir.actions.act_window,name:zv_partner_autocomplete.action_zv_partner_autocomplete_config
