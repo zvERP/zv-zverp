@@ -1,0 +1,21 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: iap_crm\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: iap_crm
+#: model:ir.model,name:iap_crm.model_crm_lead
+msgid "Lead/Opportunity"
+msgstr "Iniciativa/Oportunidade"
+
+#. module: iap_crm
+#: model:ir.model.fields,field_description:iap_crm.field_crm_lead__reveal_id
+msgid "Reveal ID"
+msgstr "ID de revelación"

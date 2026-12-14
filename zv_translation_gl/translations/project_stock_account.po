@@ -1,0 +1,87 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: project_stock_account\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: project_stock_account
+#. odoo-python
+#: code:addons/project_stock_account/models/stock_move.py:0
+msgid ""
+"'%(missing_plan_names)s' analytic plan(s) required on the project "
+"'%(project_name)s' linked to the stock picking."
+msgstr ""
+"Plans analíticos “%(missing_plan_names)s” necesarios no proxecto "
+"“%(project_name)s” vinculado ao albará de existencias."
+
+#. module: project_stock_account
+#: model:ir.model.fields,field_description:project_stock_account.field_stock_picking_type__analytic_costs
+msgid "Analytic Costs"
+msgstr "Custos analíticos"
+
+#. module: project_stock_account
+#: model:ir.model,name:project_stock_account.model_account_analytic_line
+msgid "Analytic Line"
+msgstr "Liña analítica"
+
+#. module: project_stock_account
+#: model:ir.model,name:project_stock_account.model_account_analytic_applicability
+msgid "Analytic Plan's Applicabilities"
+msgstr "Aplicabilidade do plan analítico"
+
+#. module: project_stock_account
+#: model:ir.model.fields,field_description:project_stock_account.field_account_analytic_line__category
+msgid "Category"
+msgstr "Categoría"
+
+#. module: project_stock_account
+#: model:ir.model.fields,field_description:project_stock_account.field_account_analytic_applicability__business_domain
+msgid "Domain"
+msgstr "Dominio"
+
+#. module: project_stock_account
+#: model:ir.model.fields.selection,name:project_stock_account.selection__account_analytic_line__category__picking_entry
+msgid "Inventory Transfer"
+msgstr "Traslado de inventario"
+
+#. module: project_stock_account
+#. odoo-python
+#: code:addons/project_stock_account/models/project_project.py:0
+msgid "Materials"
+msgstr "Materiais"
+
+#. module: project_stock_account
+#: model:ir.model,name:project_stock_account.model_stock_picking_type
+msgid "Picking Type"
+msgstr "Tipo de albará"
+
+#. module: project_stock_account
+#: model:ir.model,name:project_stock_account.model_project_project
+msgid "Project"
+msgstr "Proxecto"
+
+#. module: project_stock_account
+#: model:ir.model,name:project_stock_account.model_stock_move
+msgid "Stock Move"
+msgstr "Movemento de existencias"
+
+#. module: project_stock_account
+#: model:ir.model.fields.selection,name:project_stock_account.selection__account_analytic_applicability__business_domain__stock_picking
+msgid "Stock Picking"
+msgstr "Albará"
+
+#. module: project_stock_account
+#: model:ir.model.fields,help:project_stock_account.field_stock_picking_type__analytic_costs
+msgid ""
+"Validating stock pickings will generate analytic entries for the selected "
+"project. Products set for re-invoicing will also be billed to the customer."
+msgstr ""
+"A validación dos produtos seleccionados xerará asentos analíticos para o "
+"proxecto seleccionado. Tamén se facturarán ao cliente os produtos "
+"configurados para volver facturar."

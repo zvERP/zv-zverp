@@ -1,0 +1,167 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: spreadsheet_dashboard_event_sale\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Attended"
+msgstr "Asistido"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Attendees"
+msgstr "Asistentes"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Booked"
+msgstr "Reservado"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Current"
+msgstr "Actual"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+msgid "Date"
+msgstr "Data"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Ended"
+msgstr "Finalizado"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+#: model:spreadsheet.dashboard,name:spreadsheet_dashboard_event_sale.spreadsheet_dashboard_events
+msgid "Events"
+msgstr "Eventos"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Events Status"
+msgstr "Estado dos eventos"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "KPI"
+msgstr "KPI"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Organizer"
+msgstr "Organizador"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Previous"
+msgstr "Anterior"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Registered"
+msgstr "Inscrito"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Registration Status"
+msgstr "Estado de inscrición"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Revenue"
+msgstr "Ingresos"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Tag"
+msgstr "Etiqueta"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+msgid "Tags"
+msgstr "Etiquetas"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Template"
+msgstr "Modelo"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Top Organizers"
+msgstr "Organizadores principais"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Top Tags"
+msgstr "Etiquetas principais"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Top Templates"
+msgstr "Modelos principais"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Top Venues"
+msgstr "Lugares principais"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Venue"
+msgstr "Lugar"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "since last period"
+msgstr "desde o último período"

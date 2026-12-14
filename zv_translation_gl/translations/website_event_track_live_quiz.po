@@ -1,0 +1,23 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: website_event_track_live_quiz\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: website_event_track_live_quiz
+#. odoo-javascript
+#: code:addons/website_event_track_live_quiz/static/src/xml/website_event_track_quiz_templates.xml:0
+msgid "Next Track"
+msgstr "Seguinte sesión"
+
+#. module: website_event_track_live_quiz
+#. odoo-javascript
+#: code:addons/website_event_track_live_quiz/static/src/xml/website_event_track_live_templates.xml:0
+msgid "Take the Quiz"
+msgstr "Responder ao cuestionario"
