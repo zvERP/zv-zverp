@@ -1,0 +1,346 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: zv_partner_autocomplete\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: Galician\n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: zv_partner_autocomplete
+#. odoo-python
+#: code:addons/zv_partner_autocomplete/models/res_partner.py:0
+msgid "%s contactos actualizados."
+msgstr "%s contactos actualizados."
+
+#. module: zv_partner_autocomplete
+#. odoo-python
+#: code:addons/zv_partner_autocomplete/models/res_partner.py:0
+msgid "%s sin NIF español."
+msgstr "%s sen NIF español."
+
+#. module: zv_partner_autocomplete
+#. odoo-python
+#: code:addons/zv_partner_autocomplete/models/res_partner.py:0
+msgid "%s sin datos en el registro."
+msgstr "%s sen datos no rexistro."
+
+#. module: zv_partner_autocomplete
+#. odoo-python
+#: code:addons/zv_partner_autocomplete/models/res_partner.py:0
+msgid "%s ya tenían todos los datos."
+msgstr "%s xa tiñan todos os datos."
+
+#. module: zv_partner_autocomplete
+#: model_terms:ir.ui.view,arch_db:zv_partner_autocomplete.view_partner_form_registro_mercantil
+msgid "<i class=\"fa fa-search text-muted\" title=\"Registro Mercantil\"/>"
+msgstr ""
+
+#. module: zv_partner_autocomplete
+#: model:ir.actions.act_window,name:zv_partner_autocomplete.action_zv_partner_autocomplete_config
+#: model:ir.ui.menu,name:zv_partner_autocomplete.menu_zv_partner_autocomplete_config
+#: model_terms:ir.ui.view,arch_db:zv_partner_autocomplete.zv_partner_autocomplete_config_form
+msgid "Autocompletado de empresas"
+msgstr "Autocompletado de empresas"
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_partner_autocomplete_config__prefijo_vat
+msgid "Añadir «ES» al NIF"
+msgstr "Engadir «ES» ao NIF"
+
+#. module: zv_partner_autocomplete
+#: model_terms:ir.ui.view,arch_db:zv_partner_autocomplete.view_partner_form_registro_mercantil
+msgid "Buscar en el Registro Mercantil por nombre o NIF…"
+msgstr "Buscar no Rexistro Mercantil por nome ou NIF…"
+
+#. module: zv_partner_autocomplete
+#: model_terms:ir.ui.view,arch_db:zv_partner_autocomplete.zv_partner_autocomplete_config_form
+msgid "Cancelar"
+msgstr "Cancelar"
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_partner_autocomplete_config__api_key
+msgid "Clave de la API"
+msgstr "Clave da API"
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_partner_autocomplete_config__origen_clave
+msgid "Clave en uso"
+msgstr "Clave en uso"
+
+#. module: zv_partner_autocomplete
+#. odoo-python
+#: code:addons/zv_partner_autocomplete/wizard/config.py:0
+msgid "Clave válida para el cliente «%s»."
+msgstr "Clave válida para o cliente «%s»."
+
+#. module: zv_partner_autocomplete
+#: model:ir.model,name:zv_partner_autocomplete.model_zv_partner_autocomplete_api
+msgid "Cliente de la API de empresas del Registro Mercantil"
+msgstr "Cliente da API de empresas do Rexistro Mercantil"
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_empresa_registro__cnae
+msgid "Cnae"
+msgstr "CNAE"
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_empresa_registro__cnae_descripcion
+msgid "Cnae Descripcion"
+msgstr "Descrición CNAE"
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_empresa_registro__codigo_postal
+msgid "Codigo Postal"
+msgstr "Código postal"
+
+#. module: zv_partner_autocomplete
+#: model:ir.actions.server,name:zv_partner_autocomplete.action_server_zv_completar_registro
+msgid "Completar desde el Registro Mercantil"
+msgstr "Completar desde o Rexistro Mercantil"
+
+#. module: zv_partner_autocomplete
+#. odoo-python
+#: code:addons/zv_partner_autocomplete/wizard/config.py:0
+msgid "Conexión correcta"
+msgstr "Conexión correcta"
+
+#. module: zv_partner_autocomplete
+#: model:ir.model,name:zv_partner_autocomplete.model_zv_partner_autocomplete_config
+msgid "Configuración del autocompletado de empresas"
+msgstr "Configuración do autocompletado de empresas"
+
+#. module: zv_partner_autocomplete
+#: model:ir.model,name:zv_partner_autocomplete.model_res_partner
+msgid "Contact"
+msgstr "Contacto"
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_empresa_registro__create_uid
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_partner_autocomplete_config__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_empresa_registro__create_date
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_partner_autocomplete_config__create_date
+msgid "Created on"
+msgstr "Creado o"
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_empresa_registro__display_name
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_partner_autocomplete_config__display_name
+msgid "Display Name"
+msgstr "Nome para mostrar"
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_empresa_registro__domicilio
+msgid "Domicilio"
+msgstr "Domicilio"
+
+#. module: zv_partner_autocomplete
+#. odoo-python
+#: code:addons/zv_partner_autocomplete/models/api_cliente.py:0
+msgid "El servicio de empresas ha devuelto un error (HTTP %s)."
+msgstr "O servizo de empresas devolveu un erro (HTTP %s)."
+
+#. module: zv_partner_autocomplete
+#. odoo-python
+#: code:addons/zv_partner_autocomplete/models/api_cliente.py:0
+msgid "El servicio de empresas ha rechazado la clave: %s"
+msgstr "O servizo de empresas rexeitou a clave: %s"
+
+#. module: zv_partner_autocomplete
+#. odoo-python
+#: code:addons/zv_partner_autocomplete/models/api_cliente.py:0
+msgid "El servicio de empresas ha tardado demasiado en responder."
+msgstr "O servizo de empresas tardou demasiado en responder."
+
+#. module: zv_partner_autocomplete
+#. odoo-python
+#: code:addons/zv_partner_autocomplete/models/api_cliente.py:0
+msgid "El servicio de empresas no está disponible ahora mismo."
+msgstr "O servizo de empresas non está dispoñible agora mesmo."
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_empresa_registro__email
+msgid "Email"
+msgstr "Correo electrónico"
+
+#. module: zv_partner_autocomplete
+#: model:ir.model,name:zv_partner_autocomplete.model_zv_empresa_registro
+msgid "Empresa del Registro Mercantil"
+msgstr "Empresa do Rexistro Mercantil"
+
+#. module: zv_partner_autocomplete
+#. odoo-python
+#: code:addons/zv_partner_autocomplete/models/res_partner.py:0
+msgid "Empresa ya registrada"
+msgstr "Empresa xa rexistrada"
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_empresa_registro__name
+msgid "Etiqueta"
+msgstr "Etiqueta"
+
+#. module: zv_partner_autocomplete
+#. odoo-python
+#: code:addons/zv_partner_autocomplete/models/api_cliente.py:0
+msgid ""
+"Falta la clave de la API de empresas. Configúrela en Ajustes → "
+"Autocompletado de empresas."
+msgstr ""
+"Falta a clave da API de empresas. Establézaa en Axustes → Autocompletado de "
+"empresas."
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,help:zv_partner_autocomplete.field_zv_partner_autocomplete_config__prefijo_vat
+msgid ""
+"Guarda el NIF como ESB12345678 (formato de IVA intracomunitario que esperan "
+"l10n_es y el SII). Desmarcado, como B12345678."
+msgstr ""
+"Garda o NIF como ESB12345678 (formato de IVE intracomunitario que esperan "
+"l10n_es e o SII). Desmarcado, como B12345678."
+
+#. module: zv_partner_autocomplete
+#: model_terms:ir.ui.view,arch_db:zv_partner_autocomplete.zv_partner_autocomplete_config_form
+msgid "Guardar"
+msgstr "Gardar"
+
+#. module: zv_partner_autocomplete
+#: model_terms:ir.ui.view,arch_db:zv_partner_autocomplete.zv_partner_autocomplete_config_form
+msgid "Guardar y probar conexión"
+msgstr "Gardar e probar a conexión"
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_empresa_registro__id
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_partner_autocomplete_config__id
+msgid "ID"
+msgstr "ID"
+
+#. module: zv_partner_autocomplete
+#. odoo-python
+#: code:addons/zv_partner_autocomplete/wizard/config.py:0
+msgid "La común del servidor (deje la clave vacía para seguir usándola)."
+msgstr "A común do servidor (deixe a clave baleira para seguir usándoa)."
+
+#. module: zv_partner_autocomplete
+#. odoo-python
+#: code:addons/zv_partner_autocomplete/wizard/config.py:0
+msgid "La de esta base de datos."
+msgstr "A desta base de datos."
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_empresa_registro__write_uid
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_partner_autocomplete_config__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_empresa_registro__write_date
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_partner_autocomplete_config__write_date
+msgid "Last Updated on"
+msgstr "Última actualización o"
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_empresa_registro__localidad
+msgid "Localidad"
+msgstr "Localidade"
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_empresa_registro__nif
+msgid "Nif"
+msgstr "NIF"
+
+#. module: zv_partner_autocomplete
+#. odoo-python
+#: code:addons/zv_partner_autocomplete/wizard/config.py:0
+msgid "Ninguna: el autocompletado no funcionará hasta indicar una clave."
+msgstr ""
+"Ningunha: o autocompletado non funcionará ata que se indique unha clave."
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_empresa_registro__nombre
+msgid "Nombre"
+msgstr "Nome"
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_empresa_registro__pais
+msgid "Pais"
+msgstr "País"
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_empresa_registro__provincia
+msgid "Provincia"
+msgstr "Provincia"
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_empresa_registro__provincia_iso
+msgid "Provincia Iso"
+msgstr "Provincia ISO"
+
+#. module: zv_partner_autocomplete
+#. odoo-python
+#: code:addons/zv_partner_autocomplete/models/res_partner.py:0
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_res_partner__zv_empresa_registro_id
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_res_users__zv_empresa_registro_id
+msgid "Registro Mercantil"
+msgstr "Rexistro Mercantil"
+
+#. module: zv_partner_autocomplete
+#. odoo-python
+#: code:addons/zv_partner_autocomplete/models/res_partner.py:0
+msgid "Seleccione como máximo %s contactos cada vez."
+msgstr "Seleccione como máximo %s contactos de cada vez."
+
+#. module: zv_partner_autocomplete
+#: model_terms:ir.ui.view,arch_db:zv_partner_autocomplete.zv_partner_autocomplete_config_form
+msgid ""
+"Servicio de datos del Registro Mercantil y el BORME. Pida una\n"
+"                    clave al administrador del servicio."
+msgstr ""
+"Servizo de datos do Rexistro Mercantil e o BORME. Pida unha\n"
+"                    clave ao administrador do servizo."
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_partner_autocomplete_config__url
+msgid "URL de la API"
+msgstr "URL da API"
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,help:zv_partner_autocomplete.field_zv_partner_autocomplete_config__api_key
+msgid "Vacía: la clave común del servidor (odoo.conf), si la hay."
+msgstr "Baleira: a clave común do servidor (odoo.conf), se a hai."
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,help:zv_partner_autocomplete.field_zv_partner_autocomplete_config__url
+msgid ""
+"Vacía: la del servidor (odoo.conf) o, si no hay, "
+"https://empresas.z3r3v3r.com/api/v2."
+msgstr ""
+"Baleira: a do servidor (odoo.conf) ou, se non a hai, "
+"https://empresas.z3r3v3r.com/api/v2."
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_empresa_registro__vigente
+msgid "Vigente"
+msgstr "Vixente"
+
+#. module: zv_partner_autocomplete
+#: model:ir.model.fields,field_description:zv_partner_autocomplete.field_zv_empresa_registro__web
+msgid "Web"
+msgstr "Web"
+
+#. module: zv_partner_autocomplete
+#. odoo-python
+#: code:addons/zv_partner_autocomplete/models/res_partner.py:0
+msgid "Ya existe un contacto con el NIF %(nif)s: %(nombre)s."
+msgstr "Xa existe un contacto co NIF %(nif)s: %(nombre)s."
+
+#. module: zv_partner_autocomplete
+#: model_terms:ir.ui.view,arch_db:zv_partner_autocomplete.zv_partner_autocomplete_config_form
+msgid "https://empresas.z3r3v3r.com/api/v2"
+msgstr ""
