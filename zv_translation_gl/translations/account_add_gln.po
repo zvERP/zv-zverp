@@ -1,0 +1,28 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: account_add_gln\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: account_add_gln
+#: model:ir.model,name:account_add_gln.model_res_partner
+msgid "Contact"
+msgstr "Contacto"
+
+#. module: account_add_gln
+#: model:ir.model.fields,field_description:account_add_gln.field_res_partner__global_location_number
+#: model:ir.model.fields,field_description:account_add_gln.field_res_users__global_location_number
+msgid "GLN"
+msgstr "GLN"
+
+#. module: account_add_gln
+#: model:ir.model.fields,help:account_add_gln.field_res_partner__global_location_number
+#: model:ir.model.fields,help:account_add_gln.field_res_users__global_location_number
+msgid "Global Location Number"
+msgstr "Número global de localización"

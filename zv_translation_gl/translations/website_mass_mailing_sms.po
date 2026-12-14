@@ -1,0 +1,42 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: website_mass_mailing_sms\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: website_mass_mailing_sms
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing_sms.s_newsletter_block_sms_template
+msgid "<i class=\"fa fa-check-circle-o\" role=\"img\"/> Thanks for registering!"
+msgstr "<i class=\"fa fa-check-circle-o\" role=\"img\"/> Grazas por subscribirse!"
+
+#. module: website_mass_mailing_sms
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing_sms.s_newsletter_block_sms_template
+msgid "Always First."
+msgstr "Sempre primeiro."
+
+#. module: website_mass_mailing_sms
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing_sms.s_newsletter_block_sms_template
+msgid "Be the first to find out all the latest news, products, and trends."
+msgstr ""
+"Sexa o primeiro en decatarse das últimas novidades, produtos e tendencias."
+
+#. module: website_mass_mailing_sms
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing_sms.newsletter_subscribe_options
+msgid "SMS Newsletter"
+msgstr "Boletín de SMS"
+
+#. module: website_mass_mailing_sms
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing_sms.newsletter_subscribe_options
+msgid "SMS Subscription"
+msgstr "Subscrición a SMS"
+
+#. module: website_mass_mailing_sms
+#: model_terms:ir.ui.view,arch_db:website_mass_mailing_sms.s_newsletter_block_sms_template
+msgid "Subscribe"
+msgstr "Subscribirse"

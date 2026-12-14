@@ -1,0 +1,75 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: resource_mail\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: resource_mail
+#. odoo-javascript
+#: code:addons/resource_mail/static/src/components/avatar_card_resource/avatar_card_resource_popover.xml:0
+msgid "Bot"
+msgstr "Bot"
+
+#. module: resource_mail
+#: model:ir.model.fields,field_description:resource_mail.field_resource_resource__im_status
+msgid "IM Status"
+msgstr "Estado de mensaxería instantánea"
+
+#. module: resource_mail
+#. odoo-javascript
+#: code:addons/resource_mail/static/src/components/avatar_card_resource/avatar_card_resource_popover.xml:0
+msgid "Idle"
+msgstr "Inactivo"
+
+#. module: resource_mail
+#. odoo-javascript
+#: code:addons/resource_mail/static/src/components/avatar_card_resource/avatar_card_resource_popover.xml:0
+msgid "No IM status available"
+msgstr "Non hai ningún estado de mensaxería instantánea dispoñible"
+
+#. module: resource_mail
+#. odoo-javascript
+#: code:addons/resource_mail/static/src/components/avatar_card_resource/avatar_card_resource_popover.xml:0
+msgid "Offline"
+msgstr "Desconectado"
+
+#. module: resource_mail
+#. odoo-javascript
+#: code:addons/resource_mail/static/src/components/avatar_card_resource/avatar_card_resource_popover.xml:0
+msgid "Online"
+msgstr "En liña"
+
+#. module: resource_mail
+#: model:ir.model,name:resource_mail.model_resource_resource
+msgid "Resources"
+msgstr "Recursos"
+
+#. module: resource_mail
+#. odoo-javascript
+#: code:addons/resource_mail/static/src/components/avatar_card_resource/avatar_card_resource_popover.xml:0
+msgid "User is a bot"
+msgstr "O usuario é un bot"
+
+#. module: resource_mail
+#. odoo-javascript
+#: code:addons/resource_mail/static/src/components/avatar_card_resource/avatar_card_resource_popover.xml:0
+msgid "User is idle"
+msgstr "O usuario está inactivo"
+
+#. module: resource_mail
+#. odoo-javascript
+#: code:addons/resource_mail/static/src/components/avatar_card_resource/avatar_card_resource_popover.xml:0
+msgid "User is offline"
+msgstr "O usuario está desconectado"
+
+#. module: resource_mail
+#. odoo-javascript
+#: code:addons/resource_mail/static/src/components/avatar_card_resource/avatar_card_resource_popover.xml:0
+msgid "User is online"
+msgstr "O usuario está conectado"

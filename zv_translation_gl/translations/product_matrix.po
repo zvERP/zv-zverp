@@ -1,0 +1,141 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: product_matrix\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: product_matrix
+#: model_terms:ir.ui.view,arch_db:product_matrix.matrix
+msgid ""
+"<small>Switch to the \"else\" condition of this block to view or edit the "
+"table.</small>"
+msgstr ""
+"<small>Cambie a condición \"else\" deste bloque para ver ou editar a "
+"táboa.</small>"
+
+#. module: product_matrix
+#: model_terms:ir.ui.view,arch_db:product_matrix.matrix
+msgid "<strong>Product matrix block</strong>"
+msgstr "<strong>Bloque de matriz do produto</strong>"
+
+#. module: product_matrix
+#: model:product.attribute.value,name:product_matrix.product_attribute_value_color_1
+msgid "Blue"
+msgstr "Azul"
+
+#. module: product_matrix
+#: model_terms:ir.ui.view,arch_db:product_matrix.matrix
+msgid "Cell name"
+msgstr "Nome da cela"
+
+#. module: product_matrix
+#. odoo-javascript
+#: code:addons/product_matrix/static/src/xml/product_matrix_dialog.xml:0
+msgid "Choose Product Variants"
+msgstr "Seleccione variantes de produto"
+
+#. module: product_matrix
+#: model_terms:ir.ui.view,arch_db:product_matrix.matrix
+msgid "Column name"
+msgstr "Nome da columna"
+
+#. module: product_matrix
+#. odoo-javascript
+#: code:addons/product_matrix/static/src/xml/product_matrix_dialog.xml:0
+msgid "Confirm"
+msgstr "Confirmar"
+
+#. module: product_matrix
+#. odoo-javascript
+#: code:addons/product_matrix/static/src/xml/product_matrix_dialog.xml:0
+msgid "Discard"
+msgstr "Descartar"
+
+#. module: product_matrix
+#: model:product.attribute,name:product_matrix.product_attribute_gender
+msgid "Gender"
+msgstr "Xénero"
+
+#. module: product_matrix
+#: model:product.attribute.value,name:product_matrix.product_attribute_value_m
+msgid "Men"
+msgstr "Homes"
+
+#. module: product_matrix
+#: model:product.template,name:product_matrix.matrix_product_template_shirt
+msgid "My Company Tshirt (GRID)"
+msgstr "A miña camiseta de MiCompañía (TÁBOA)"
+
+#. module: product_matrix
+#. odoo-javascript
+#: code:addons/product_matrix/static/src/xml/product_matrix.xml:0
+msgid "Not available"
+msgstr "Non dispoñible"
+
+#. module: product_matrix
+#: model:product.attribute.value,name:product_matrix.product_attribute_value_color_2
+msgid "Pink"
+msgstr "Rosado"
+
+#. module: product_matrix
+#: model:ir.model,name:product_matrix.model_product_template
+msgid "Product"
+msgstr "Produto"
+
+#. module: product_matrix
+#: model:ir.model,name:product_matrix.model_product_template_attribute_value
+msgid "Product Template Attribute Value"
+msgstr "Valor do atributo do modelo de produto"
+
+#. module: product_matrix
+#: model:product.attribute.value,name:product_matrix.product_attribute_value_color_4
+msgid "Rainbow"
+msgstr "Arco da vella"
+
+#. module: product_matrix
+#: model:product.template,description_sale:product_matrix.matrix_product_template_shirt
+msgid "Show your company love around you =)."
+msgstr "Mostre á súa compañía o amor ao seu redor =)."
+
+#. module: product_matrix
+#: model:product.attribute,name:product_matrix.product_attribute_size
+msgid "Size"
+msgstr "Tamaño"
+
+#. module: product_matrix
+#: model_terms:ir.ui.view,arch_db:product_matrix.matrix
+msgid ""
+"The matrix of product variants of this order will be displayed here, if "
+"there are any."
+msgstr "Se hai unha matriz das variantes dun produto, mostrarase aquí."
+
+#. module: product_matrix
+#: model_terms:ir.ui.view,arch_db:product_matrix.extra_price
+msgid "Variant price"
+msgstr "Prezo da variante"
+
+#. module: product_matrix
+#: model:product.attribute.value,name:product_matrix.product_attribute_value_w
+msgid "Women"
+msgstr "Mulleres"
+
+#. module: product_matrix
+#: model:product.attribute.value,name:product_matrix.product_attribute_value_size_xl
+msgid "XL"
+msgstr "XL"
+
+#. module: product_matrix
+#: model:product.attribute.value,name:product_matrix.product_attribute_value_size_xs
+msgid "XS"
+msgstr "XS"
+
+#. module: product_matrix
+#: model:product.attribute.value,name:product_matrix.product_attribute_value_color_3
+msgid "Yellow"
+msgstr "Amarelo"

@@ -1,0 +1,2028 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: html_editor\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_description.xml:0
+msgid ""
+"'Alt tag' specifies an alternate text for an image, if the image cannot be "
+"displayed (slow connection, missing image, screen reader ...)."
+msgstr ""
+"A 'etiqueta Alt' especifica un texto alternativo para unha imaxe, se a imaxe"
+" non se pode mostrar (conexión lenta, imaxe faltante, lector de pantalla "
+"...)."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_description.xml:0
+msgid "'Title tag' is shown as a tooltip when you hover the picture."
+msgstr ""
+"A 'etiqueta de título' móstrase como información emerxente cando se sitúa o "
+"cursor sobre a imaxe."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_description.xml:0
+msgid "(ALT Tag)"
+msgstr "(Etiqueta ALT)"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_description.xml:0
+msgid "(TITLE Tag)"
+msgstr "(Etiqueta TÍTULO)"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/video_selector.xml:0
+msgid "(URL or Embed)"
+msgstr "(URL ou incrustación)"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/column_plugin.js:0
+msgid "2 columns"
+msgstr "2 columnas"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/star_plugin.js:0
+msgid "3 Stars"
+msgstr "3 estrelas"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/column_plugin.js:0
+msgid "3 columns"
+msgstr "3 columnas"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/column_plugin.js:0
+msgid "4 columns"
+msgstr "4 columnas"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/star_plugin.js:0
+msgid "5 Stars"
+msgstr "5 estrelas"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_plugin.js:0
+msgid "AI"
+msgstr "IA"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_alternatives_dialog.xml:0
+msgid "AI Copywriter"
+msgstr "Redacción con IA"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_plugin.js:0
+msgid "AI Tools"
+msgstr "Ferramentas de IA"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/video_selector.xml:0
+msgid "Accepts"
+msgstr "Acepta"
+
+#. module: html_editor
+#. odoo-python
+#: code:addons/html_editor/controllers/main.py:0
+msgid "Action %s is not a window action, link preview is not available"
+msgstr ""
+"A acción %s non é unha acción de xanela, a vista previa da ligazón non está "
+"dispoñible"
+
+#. module: html_editor
+#. odoo-python
+#: code:addons/html_editor/controllers/main.py:0
+msgid ""
+"Action %s not found, link preview is not available, please check your url is"
+" correct"
+msgstr ""
+"Non se atopou a acción %s, a vista previa da ligazón non está dispoñible, "
+"comprobe que a súa URL é correcta"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/media_dialog.xml:0
+msgid "Add"
+msgstr "Engadir"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/document_selector.js:0
+#: code:addons/html_editor/static/src/main/media/media_dialog/image_selector.js:0
+msgid "Add URL"
+msgstr "Engadir URL"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Add a blockquote section"
+msgstr "Engadir unha sección de bloque de cita"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_plugin.js:0
+msgid "Add a button"
+msgstr "Engadir un botón"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Add a code section"
+msgstr "Engadir unha sección de código"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/file_plugin.js:0
+msgid "Add a download box"
+msgstr "Engadir unha caixa de descarga"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_plugin.js:0
+msgid "Add a link"
+msgstr "Engadir unha ligazón"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/emoji_plugin.js:0
+msgid "Add an emoji"
+msgstr "Engadir un emoji"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/others/embedded_components/core/table_of_content/table_of_content.xml:0
+msgid "Add headings in this field to fill the Table of Content"
+msgstr "Engada encabezados neste campo para encher o índice."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/file_selector.js:0
+msgid "Alert"
+msgstr "Alerta"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/file_selector.xml:0
+msgid "All"
+msgstr "Todos"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/document_selector.js:0
+msgid "All documents have been loaded"
+msgstr "Todos os documentos foron cargados"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/image_selector.js:0
+msgid "All images have been loaded"
+msgstr "Todas as imaxes foron cargadas"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/file_selector.js:0
+msgid "An error occurred while fetching the entered URL."
+msgstr "Produciuse un erro ao recuperar a URL introducida."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/gradient_picker.xml:0
+msgid "Angle"
+msgstr "Ángulo"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/others/collaboration/collaboration_selection_avatar_plugin.js:0
+#: code:addons/html_editor/static/src/others/collaboration/collaboration_selection_plugin.js:0
+msgid "Anonymous"
+msgstr "Anónimo"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.xml:0
+#: code:addons/html_editor/static/src/main/media/image_crop.xml:0
+msgid "Apply"
+msgstr "Aplicar"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/file_selector.js:0
+msgid "Are you sure you want to delete this file?"
+msgstr "Está seguro de que desexa eliminar este ficheiro?"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_crop.xml:0
+msgid "Aspect Ratio"
+msgstr "Relación de aspecto"
+
+#. module: html_editor
+#: model:ir.model,name:html_editor.model_ir_attachment
+msgid "Attachment"
+msgstr "Anexo"
+
+#. module: html_editor
+#: model:ir.model.fields,field_description:html_editor.field_ir_attachment__local_url
+msgid "Attachment URL"
+msgstr "URL do anexo"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/video_selector.js:0
+msgid "Autoplay"
+msgstr "Reprodución automática"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/color_plugin.js:0
+#: code:addons/html_editor/static/src/main/media/icon_plugin.js:0
+msgid "Background Color"
+msgstr "Cor de fondo"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/banner_plugin.js:0
+msgid "Banner"
+msgstr "Banner"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/html_migrations/migration-1.2.js:0
+#: code:addons/html_editor/static/src/main/banner_plugin.js:0
+msgid "Banner Danger"
+msgstr "Banner de perigo"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/html_migrations/migration-1.2.js:0
+#: code:addons/html_editor/static/src/main/banner_plugin.js:0
+msgid "Banner Info"
+msgstr "Banner de información"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/html_migrations/migration-1.2.js:0
+#: code:addons/html_editor/static/src/main/banner_plugin.js:0
+msgid "Banner Success"
+msgstr "Banner de éxito"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/html_migrations/migration-1.2.js:0
+#: code:addons/html_editor/static/src/main/banner_plugin.js:0
+msgid "Banner Warning"
+msgstr "Banner de advertencia"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/signature_plugin.js:0
+msgid "Basic Bloc"
+msgstr "Bloque básico"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Big section heading"
+msgstr "Título de sección grande"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/list/list_plugin.js:0
+msgid "Bulleted list"
+msgstr "Lista de viñetas"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_plugin.js:0
+msgid "Button"
+msgstr "Botón"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.js:0
+msgid "Button Primary"
+msgstr "Botón primario"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.js:0
+msgid "Button Secondary"
+msgstr "Botón secundario"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_alternatives_dialog.xml:0
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_translate_dialog.xml:0
+#: code:addons/html_editor/static/src/others/embedded_components/plugins/video_plugin/video_selector_dialog/video_selector_dialog.xml:0
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_description.xml:0
+msgid "Change media description and tooltip"
+msgstr "Cambiar a descrición e o cadro de información do medio"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_plugin.js:0
+msgid "ChatGPT"
+msgstr "ChatGPT"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/list/list_plugin.js:0
+msgid "Checklist"
+msgstr "Lista de comprobación"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/others/x2many_image_field.xml:0
+msgid "Clear"
+msgstr "Limpar"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/upload_progress_toast/upload_progress_toast.xml:0
+#: code:addons/html_editor/static/src/others/embedded_components/core/file/readonly_file.js:0
+msgid "Close"
+msgstr "Pechar"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Code"
+msgstr "Código"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/fields/html_field.js:0
+msgid "Code view"
+msgstr "Vista de código"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/column_plugin.js:0
+msgid "Columnize"
+msgstr "Formatear en columnas"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/components/history_dialog/history_dialog.js:0
+msgid "Comparison"
+msgstr "Comparación"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/components/history_dialog/history_dialog.js:0
+msgid "Content"
+msgstr "Contido"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_dialog.js:0
+msgid "Content generated"
+msgstr "Contido xerado"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/column_plugin.js:0
+msgid "Convert columns to regular content"
+msgstr "Converter as columnas en contido normal"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/column_plugin.js:0
+msgid "Convert into 2 columns"
+msgstr "Converter en 2 columnas"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/column_plugin.js:0
+msgid "Convert into 3 columns"
+msgstr "Converter en 3 columnas"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/column_plugin.js:0
+msgid "Convert into 4 columns"
+msgstr "Converter en 4 columnas"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/column_plugin.js:0
+msgid "Convert into columns"
+msgstr "Converter en columnas"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.xml:0
+msgid "Copy Link"
+msgstr "Copiar ligazón"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/video_selector.xml:0
+msgid "Copy-paste your URL or embed code here"
+msgstr "Copie e pegue o seu URL ou incruste o seu código aquí"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_alternatives_dialog.js:0
+msgid "Correct"
+msgstr "Correcto"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/upload_progress_toast/upload_service.js:0
+msgid "Could not load the file \"%s\"."
+msgstr "Non foi posible subir o ficheiro %s."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/list/list_plugin.js:0
+msgid "Create a list with numbering"
+msgstr "Crear unha lista numerada"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/list/list_plugin.js:0
+msgid "Create a simple bulleted list"
+msgstr "Crear unha lista de viñetas sinxela"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_plugin.js:0
+msgid "Create an URL."
+msgstr "Crear un URL"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_crop_plugin.js:0
+msgid "Crop image"
+msgstr "Recortar imaxe"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/color_selector.xml:0
+#: code:addons/html_editor/static/src/main/link/link_popover.js:0
+msgid "Custom"
+msgstr "Personalizado"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/video_selector.xml:0
+msgid "Dailymotion"
+msgstr "Dailymotion"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_plugin.js:0
+msgid "Default"
+msgstr "Predeterminado"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/color_selector.xml:0
+msgid "Define a custom gradient"
+msgstr "Defina un gradiente personalizado"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/table/table_menu.js:0
+msgid "Delete"
+msgstr "Eliminar"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_description.xml:0
+msgid "Description"
+msgstr "Descrición"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/components/history_dialog/history_dialog.xml:0
+#: code:addons/html_editor/static/src/main/media/image_crop.xml:0
+#: code:addons/html_editor/static/src/main/media/image_description.xml:0
+#: code:addons/html_editor/static/src/main/media/media_dialog/media_dialog.xml:0
+msgid "Discard"
+msgstr "Descartar"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/image_selector.xml:0
+msgid ""
+"Discover a world of awesomeness in our copyright-free image haven. No legal "
+"drama, just nice images!"
+msgstr ""
+"Descubra un mundo incrible no noso paraíso de imaxes libres de dereitos de "
+"autor. Sen dramas legais! Só imaxes fermosas."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/file_plugin.js:0
+#: code:addons/html_editor/static/src/main/media/media_dialog/file_media_dialog.js:0
+msgid "Documents"
+msgstr "Documentos"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/others/dynamic_placeholder_plugin.js:0
+msgid "Dynamic Placeholder"
+msgstr "Marcador de posición dinámico"
+
+#. module: html_editor
+#. odoo-python
+#: code:addons/html_editor/controllers/main.py:0
+msgid "ERROR: couldn't get download urls from media library."
+msgstr ""
+"ERRO: non se puideron obter os URL de descarga da biblioteca de medios."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/others/x2many_image_field.xml:0
+msgid "Edit"
+msgstr "Editar"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.xml:0
+msgid "Edit Link"
+msgstr "Editar ligazón"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_plugin.js:0
+msgid "Edit media description"
+msgstr "Editar descrición do ficheiro multimedia"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_plugin.js:0
+msgid "Embed Image"
+msgstr "Incrustar imaxe"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/youtube_plugin.js:0
+msgid "Embed Youtube Video"
+msgstr "Incrustar vídeo de Youtube"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/others/embedded_components/plugins/video_plugin/video_selector_dialog/video_selector_dialog.xml:0
+msgid "Embed a video"
+msgstr "Incrustar un vídeo"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_plugin.js:0
+msgid "Embed the image in the document."
+msgstr "Incruste a imaxe no documento."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/youtube_plugin.js:0
+msgid "Embed the youtube video in the document."
+msgstr "Incruste o vídeo de YouTube no documento."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/emoji_plugin.js:0
+msgid "Emoji"
+msgstr "Emoji"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/column_plugin.js:0
+msgid "Empty column"
+msgstr "Columna baleira"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/file_selector.js:0
+msgid "Error"
+msgstr "Erro"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/gradient_picker.xml:0
+msgid "Extend to the closest corner"
+msgstr "Estender á esquina máis próxima"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/gradient_picker.xml:0
+msgid "Extend to the closest side"
+msgstr "Estender ao lado máis próximo"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/gradient_picker.xml:0
+msgid "Extend to the farthest corner"
+msgstr "Estender á esquina máis afastada"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/gradient_picker.xml:0
+msgid "Extend to the farthest side"
+msgstr "Estender ao lado máis afastado"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/others/embedded_components/plugins/file_plugin/file_plugin.js:0
+msgid "File"
+msgstr "Ficheiro"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/upload_progress_toast/upload_progress_toast.xml:0
+msgid "File has been uploaded"
+msgstr "Subiuse o ficheiro"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.js:0
+msgid "Fill"
+msgstr "Encher"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.js:0
+msgid "Fill + Rounded"
+msgstr "Encher + Redondeado"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/gradient_picker.xml:0
+msgid "First color %"
+msgstr "% da primeira cor"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_crop.js:0
+msgid "Flexible"
+msgstr "Flexible"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_crop.xml:0
+msgid "Flip Horizontal"
+msgstr "Virar horizontalmente"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_crop.xml:0
+msgid "Flip Vertical"
+msgstr "Virar verticalmente"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/color_plugin.js:0
+#: code:addons/html_editor/static/src/main/media/icon_plugin.js:0
+msgid "Font Color"
+msgstr "Cor da fonte"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Font size"
+msgstr "Tamaño da fonte"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Font style"
+msgstr "Estilo de letra"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Format"
+msgstr "Formato"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_alternatives_dialog.js:0
+msgid "Friendly"
+msgstr "Amigable"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_prompt_dialog.xml:0
+msgid "Generate Text with AI"
+msgstr "Xere texto con intelixencia artificial"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_plugin.js:0
+msgid "Generate or transform content with AI."
+msgstr "Xere ou transforme contido con IA."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_alternatives_dialog.xml:0
+msgid "Generating"
+msgstr "Xerando"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_alternatives_dialog.xml:0
+msgid "Generating an alternative..."
+msgstr "Xerando unha alternativa..."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/color_selector.xml:0
+msgid "Gradient"
+msgstr "Gradiente"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Header 1"
+msgstr "Cabeceira 1"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Header 1 Display 1"
+msgstr "Cabeceira 1 Pantalla 1"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Header 2"
+msgstr "Cabeceira 2"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Header 3"
+msgstr "Cabeceira 3"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Header 4"
+msgstr "Cabeceira 4"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Header 5"
+msgstr "Cabeceira 5"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Header 6"
+msgstr "Cabeceira 6"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Heading 1"
+msgstr "Título 1"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Heading 2"
+msgstr "Título 2"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Heading 3"
+msgstr "Título 3"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Heading 4"
+msgstr "Título 4"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Heading 5"
+msgstr "Título 5"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Heading 6"
+msgstr "Título 6"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/video_selector.js:0
+msgid "Hide fullscreen button"
+msgstr "Ocultar botón de pantalla completa"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/video_selector.js:0
+msgid "Hide player controls"
+msgstr "Ocultar controis do reprodutor"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/others/embedded_components/plugins/table_of_content_plugin/table_of_content_plugin.js:0
+msgid "Highlight the structure (headings) of this field"
+msgstr "Resalte a estrutura (cabeceiras) deste campo"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/components/history_dialog/history_dialog.js:0
+msgid "History"
+msgstr "Historial"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/fields/html_field.js:0
+msgid "Html"
+msgstr "Html"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_plugin.js:0
+msgid "Icon"
+msgstr "Icona"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/icon_plugin.js:0
+msgid "Icon size 1x"
+msgstr "Tamaño da icona 1x"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/icon_plugin.js:0
+msgid "Icon size 2x"
+msgstr "Tamaño da icona 2x"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/icon_plugin.js:0
+msgid "Icon size 3x"
+msgstr "Tamaño da icona 3x"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/icon_plugin.js:0
+msgid "Icon size 4x"
+msgstr "Tamaño da icona 4x"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/icon_plugin.js:0
+msgid "Icon size 5x"
+msgstr "Tamaño da icona 5x"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/media_dialog.js:0
+msgid "Icons"
+msgstr "Iconas"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/file_selector.xml:0
+msgid "Illustrations"
+msgstr "Ilustracións"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_plugin.js:0
+msgid "Image"
+msgstr "Imaxe"
+
+#. module: html_editor
+#: model:ir.model.fields,field_description:html_editor.field_ir_attachment__image_height
+msgid "Image Height"
+msgstr "Altura da imaxe"
+
+#. module: html_editor
+#: model:ir.model.fields,field_description:html_editor.field_ir_attachment__image_src
+msgid "Image Src"
+msgstr "Fonte da imaxe"
+
+#. module: html_editor
+#: model:ir.model.fields,field_description:html_editor.field_ir_attachment__image_width
+msgid "Image Width"
+msgstr "Ancho da imaxe"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_plugin.js:0
+msgid "Image padding"
+msgstr "Recheo da imaxe"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/media_dialog.js:0
+msgid "Images"
+msgstr "Imaxes"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_alternatives_dialog.xml:0
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_prompt_dialog.xml:0
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_translate_dialog.xml:0
+msgid "Insert"
+msgstr "Inserir"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/others/embedded_components/plugins/video_plugin/video_selector_dialog/video_selector_dialog.xml:0
+msgid "Insert Video"
+msgstr "Inserir vídeo"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/others/embedded_components/plugins/video_plugin/video_plugin.js:0
+msgid "Insert a Video"
+msgstr "Inserir un vídeo"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/banner_plugin.js:0
+msgid "Insert a danger banner"
+msgstr "Inserir un banner de perigo"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/others/dynamic_placeholder_plugin.js:0
+msgid "Insert a field"
+msgstr "Inserir un campo"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/core/dom_plugin.js:0
+msgid "Insert a horizontal rule separator"
+msgstr "Inserir un separador de regra horizontal"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/star_plugin.js:0
+msgid "Insert a rating"
+msgstr "Inserir unha valoración"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/star_plugin.js:0
+msgid "Insert a rating over 3 stars"
+msgstr "Inserir unha valoración de máis de 3 estrelas"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/star_plugin.js:0
+msgid "Insert a rating over 5 stars"
+msgstr "Inserir unha valoración de máis de 5 estrelas"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/banner_plugin.js:0
+msgid "Insert a success banner"
+msgstr "Inserir un banner de éxito"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/table/table_ui_plugin.js:0
+msgid "Insert a table"
+msgstr "Inserir unha táboa"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/banner_plugin.js:0
+msgid "Insert a warning banner"
+msgstr "Inserir un banner de advertencia"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/table/table_menu.js:0
+msgid "Insert above"
+msgstr "Inserir arriba"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/banner_plugin.js:0
+msgid "Insert an info banner"
+msgstr "Inserir un banner de información"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/table/table_menu.js:0
+msgid "Insert below"
+msgstr "Inserir abaixo"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_plugin.js:0
+msgid "Insert image or icon"
+msgstr "Inserir imaxe ou icona"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/table/table_menu.js:0
+msgid "Insert left"
+msgstr "Inserir á esquerda"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/table/table_menu.js:0
+msgid "Insert right"
+msgstr "Inserir á dereita"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/signature_plugin.js:0
+msgid "Insert your signature"
+msgstr "Inserir a súa sinatura"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/video_selector.xml:0
+msgid "Instagram"
+msgstr "Instagram"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.xml:0
+msgid "Label"
+msgstr "Etiqueta"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.js:0
+msgid "Large"
+msgstr "Grande"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_alternatives_dialog.js:0
+msgid "Lengthen"
+msgstr "Alongar"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/gradient_picker.xml:0
+msgid "Linear"
+msgstr "Lineal"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_plugin.js:0
+#: code:addons/html_editor/static/src/main/link/link_popover.js:0
+msgid "Link"
+msgstr "Ligazón"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.js:0
+msgid "Link copied to clipboard."
+msgstr "Ligazón copiada ao portapapeis."
+
+#. module: html_editor
+#. odoo-python
+#: code:addons/html_editor/controllers/main.py:0
+msgid ""
+"Link preview is not available because %s, please check if your url is "
+"correct"
+msgstr ""
+"A vista previa da ligazón non está dispoñible debido a %s, comprobe que o "
+"seu URL é correcto"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/list/list_plugin.js:0
+msgid "List"
+msgstr "Lista"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/file_selector.xml:0
+msgid "Load more..."
+msgstr "Cargar máis..."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_alternatives_dialog.xml:0
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_prompt_dialog.xml:0
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_translate_dialog.xml:0
+#: code:addons/html_editor/static/src/main/media/media_dialog/file_selector.xml:0
+msgid "Loading..."
+msgstr "Cargando…"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/video_selector.js:0
+msgid "Loop"
+msgstr "Bucle"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/others/dynamic_placeholder_plugin.js:0
+msgid "Marketing Tools"
+msgstr "Ferramentas de márketing"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_plugin.js:0
+msgid "Media"
+msgstr "Medios"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.js:0
+msgid "Medium"
+msgstr "Medio"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Medium section heading"
+msgstr "Título de sección mediano"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/others/embedded_components/core/file/readonly_file.js:0
+msgid "Missing File"
+msgstr "Ficheiro faltante"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/powerbox/search_powerbox_plugin.js:0
+msgid "More options"
+msgstr "Máis opcións"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/table/table_menu.js:0
+msgid "Move down"
+msgstr "Mover cara abaixo"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/table/table_menu.js:0
+msgid "Move left"
+msgstr "Mover cara á esquerda"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/table/table_menu.js:0
+msgid "Move right"
+msgstr "Mover cara á dereita"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/table/table_menu.js:0
+msgid "Move up"
+msgstr "Mover cara arriba"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/file_selector.xml:0
+msgid "My Images"
+msgstr "As miñas imaxes"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_plugin.js:0
+msgid "Navigation"
+msgstr "Navegación"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.js:0
+msgid "No URL specified"
+msgstr "URL non especificada"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/document_selector.xml:0
+msgid "No documents found."
+msgstr "Non se atoparon documentos."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/components/history_dialog/history_dialog.xml:0
+msgid "No history"
+msgstr "Sen historial"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/image_selector.xml:0
+msgid "No images found."
+msgstr "Non se atoparon imaxes."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/icon_selector.xml:0
+msgid "No pictograms found."
+msgstr "Non se atoparon pictogramas."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Normal"
+msgstr "Normal"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/list/list_plugin.js:0
+msgid "Numbered list"
+msgstr "Lista numerada"
+
+#. module: html_editor
+#. odoo-python
+#: code:addons/html_editor/controllers/main.py:0
+msgid "Only internal users can use AI text generation."
+msgstr "Só os usuarios internos poden usar a xeración de texto con IA."
+
+#. module: html_editor
+#. odoo-python
+#: code:addons/html_editor/controllers/main.py:0
+msgid "Oops, it looks like our AI is unreachable!"
+msgstr "Vaites! parece que non podemos acceder á nosa IA"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/others/embedded_components/core/file/readonly_file.js:0
+msgid ""
+"Oops, the file %s could not be found. Please replace this file box by a new "
+"one to re-upload the file."
+msgstr ""
+"Vaites, non puidemos atopar o ficheiro %s; substitúa este cadro de ficheiro "
+"por un novo para volver cargar o ficheiro."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.xml:0
+msgid "Open in a new tab"
+msgstr "Abrir nunha pestana nova"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/image_selector.xml:0
+msgid "Optimized"
+msgstr "Optimizado"
+
+#. module: html_editor
+#: model:ir.model.fields,field_description:html_editor.field_ir_attachment__original_id
+msgid "Original (unoptimized, unresized) attachment"
+msgstr "Anexo orixinal (non optimizado, sen tamaño axustado)"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.js:0
+msgid "Outline"
+msgstr "Esquema"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.js:0
+msgid "Outline + Rounded"
+msgstr "Contorno + Redondeado"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Paragraph"
+msgstr "Parágrafo"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Paragraph block"
+msgstr "Bloque de parágrafo"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_plugin.js:0
+msgid "Paste as URL"
+msgstr "Pegar como URL"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_alternatives_dialog.js:0
+msgid "Persuasive"
+msgstr "Convincente"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/gradient_picker.xml:0
+msgid "Position X"
+msgstr "Posición X"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/gradient_picker.xml:0
+msgid "Position Y"
+msgstr "Posición Y"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.xml:0
+#: code:addons/html_editor/static/src/main/media/media_dialog/video_selector.xml:0
+msgid "Preview"
+msgstr "Vista previa"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_plugin.js:0
+msgid "Preview image"
+msgstr "Vista previa da imaxe"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_alternatives_dialog.js:0
+msgid "Professional"
+msgstr "Profesional"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/upload_progress_toast/upload_progress_toast.xml:0
+msgid "Progress bar"
+msgstr "Barra de progreso"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Quote"
+msgstr "Cita"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/gradient_picker.xml:0
+msgid "Radial"
+msgstr "Radial"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_plugin.js:0
+msgid "Remove (DELETE)"
+msgstr "Borrar (ELIMINAR)"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/core/format_plugin.js:0
+msgid "Remove Format"
+msgstr "Eliminar formato"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_plugin.js:0
+#: code:addons/html_editor/static/src/main/link/link_popover.xml:0
+msgid "Remove Link"
+msgstr "Eliminar a ligazón"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/column_plugin.js:0
+msgid "Remove column layout"
+msgstr "Retirar o deseño de columnas"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.xml:0
+msgid "Replace URL with its title?"
+msgstr "Substituír o URL polo título?"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_plugin.js:0
+msgid "Replace media"
+msgstr "Substituír contido multimedia"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/color_selector.xml:0
+msgid "Reset"
+msgstr "Restablecer"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_crop.xml:0
+msgid "Reset Image"
+msgstr "Restablecer a imaxe"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/table/table_menu.js:0
+msgid "Reset Size"
+msgstr "Restablecer o tamaño"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_plugin.js:0
+msgid "Resize Default"
+msgstr "Redimensionar ao tamaño predeterminado"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_plugin.js:0
+msgid "Resize Full"
+msgstr "Redimensionar ao tamaño completo"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_plugin.js:0
+msgid "Resize Half"
+msgstr "Redimensionar á metade"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_plugin.js:0
+msgid "Resize Quarter"
+msgstr "Redimensionar a un cuarto"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/components/history_dialog/history_dialog.xml:0
+msgid "Restore history"
+msgstr "Restaurar o historial"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_crop.xml:0
+msgid "Rotate Left"
+msgstr "Xirar á esquerda"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_crop.xml:0
+msgid "Rotate Right"
+msgstr "Xirar á dereita"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_description.xml:0
+msgid "Save"
+msgstr "Gardar"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/document_selector.js:0
+msgid "Search a document"
+msgstr "Buscar un documento"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/icon_selector.xml:0
+msgid "Search a pictogram"
+msgstr "Buscar un pictograma"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/image_selector.js:0
+msgid "Search an image"
+msgstr "Buscar unha imaxe"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/gradient_picker.xml:0
+msgid "Second color %"
+msgstr "% da segunda cor"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/media_dialog.js:0
+msgid "Select a media"
+msgstr "Seleccionar un medio"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_prompt_dialog.xml:0
+msgid "Send a message"
+msgstr "Enviar unha mensaxe"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/core/dom_plugin.js:0
+msgid "Separator"
+msgstr "Separador"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_plugin.js:0
+msgid "Shape: Circle"
+msgstr "Forma: Círculo"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_plugin.js:0
+msgid "Shape: Rounded"
+msgstr "Forma: Redondeada"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_plugin.js:0
+msgid "Shape: Shadow"
+msgstr "Forma: Sombra"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_plugin.js:0
+msgid "Shape: Thumbnail"
+msgstr "Forma: Miniatura"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_alternatives_dialog.js:0
+msgid "Shorten"
+msgstr "Acortar"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/file_selector.xml:0
+msgid "Show optimized images"
+msgstr "Mostrar imaxes optimizadas"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/signature_plugin.js:0
+msgid "Signature"
+msgstr "Sinatura"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/gradient_picker.xml:0
+msgid "Size"
+msgstr "Tamaño"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.js:0
+msgid "Small"
+msgstr "Pequeno"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Small section heading"
+msgstr "Título de sección pequeno"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/color_selector.xml:0
+msgid "Solid"
+msgstr "Sólido"
+
+#. module: html_editor
+#. odoo-python
+#: code:addons/html_editor/controllers/main.py:0
+msgid "Sorry, we could not generate a response. Please try again later."
+msgstr "Non puidemos xerar unha resposta. Inténteo de novo máis tarde."
+
+#. module: html_editor
+#. odoo-python
+#: code:addons/html_editor/controllers/main.py:0
+msgid "Sorry, your prompt is too long. Try to say it in fewer words."
+msgstr "A súa solicitude é moi longa. Intente resumila."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/star_plugin.js:0
+msgid "Stars"
+msgstr "Estrelas"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/powerbox/powerbox_plugin.js:0
+msgid "Structure"
+msgstr "Estrutura"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/video_selector.xml:0
+msgid "Suggestions"
+msgstr "Suxestións"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/text_direction_plugin.js:0
+msgid "Switch direction"
+msgstr "Cambiar de dirección"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/text_direction_plugin.js:0
+msgid "Switch the text's direction"
+msgstr "Cambiar a dirección do texto"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/table/table_ui_plugin.js:0
+msgid "Table"
+msgstr "Táboa"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/others/embedded_components/plugins/table_of_content_plugin/table_of_content_plugin.js:0
+msgid "Table Of Content"
+msgstr "Índice"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/font_plugin.js:0
+msgid "Text"
+msgstr "Texto"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/file_selector.xml:0
+msgid "The URL does not seem to work."
+msgstr "A URL non parece funcionar."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/file_selector.xml:0
+msgid "The URL seems valid."
+msgstr "A URL parece válida."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/video_selector.js:0
+msgid "The provided url does not reference any supported video"
+msgstr "A URL proporcionada non fai referencia a ningún vídeo admitido"
+
+#. module: html_editor
+#. odoo-python
+#: code:addons/html_editor/tools.py:0
+msgid "The provided url is invalid"
+msgstr "A URL proporcionada non é válida"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/video_selector.js:0
+msgid "The provided url is not valid"
+msgstr "A URL proporcionada non é válida"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_prompt_dialog.xml:0
+msgid "Thinking..."
+msgstr "Pensando..."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.js:0
+msgid "This URL is invalid. Preview couldn't be updated."
+msgstr "Este URL non é válido. Non se puido actualizar a vista previa."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/file_selector.js:0
+msgid "This file is a public view attachment."
+msgstr "Este ficheiro é un anexo de vista pública."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/file_selector.js:0
+msgid "This file is attached to the current record."
+msgstr "Este ficheiro está adxunto ao rexistro actual."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_crop.js:0
+msgid "This image is an external image"
+msgstr "Esta imaxe é unha imaxe externa."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_crop.js:0
+msgid ""
+"This type of image is not supported for cropping.<br/>If you want to crop "
+"it, please first download it from the original source and upload it in Odoo."
+msgstr ""
+"Non se pode recortar este tipo de imaxe.<br/>Se desexa recortala, primeiro "
+"descárguea da súa orixe e súbaa a Odoo."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/core/format_plugin.js:0
+msgid "Toggle bold"
+msgstr "Alternar negriña"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/icon_plugin.js:0
+msgid "Toggle icon spin"
+msgstr "Alternar o xiro da icona"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/core/format_plugin.js:0
+msgid "Toggle italic"
+msgstr "Alternar cursiva"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/core/format_plugin.js:0
+msgid "Toggle strikethrough"
+msgstr "Alternar tachado"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/core/format_plugin.js:0
+msgid "Toggle underline"
+msgstr "Alternar subliñado"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_description.xml:0
+msgid "Tooltip"
+msgstr "Información emerxente"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/list/list_plugin.js:0
+msgid "Track tasks with a checklist"
+msgstr "Facer seguimento das tarefas cunha lista de comprobación"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_plugin.js:0
+msgid "Transform the picture (click twice to reset transformation)"
+msgstr ""
+"Transforme a imaxe (faga clic dúas veces para restablecer a transformación)"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/language_selector.xml:0
+msgid "Translate"
+msgstr "Traducir"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_plugin.js:0
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_translate_dialog.xml:0
+msgid "Translate with AI"
+msgstr "Traducir con IA"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_translate_dialog.xml:0
+msgid "Translating..."
+msgstr "Traducindo..."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/icon_selector.xml:0
+msgid "Try searching with other keywords."
+msgstr "Tente buscar con outras palabras clave."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/gradient_picker.xml:0
+msgid "Type"
+msgstr "Tipo"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/powerbox/powerbox_plugin.js:0
+msgid "Type \"/\" for commands"
+msgstr "Escriba \"/\" para comandos"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.xml:0
+msgid "Type your URL"
+msgstr "Escriba o seu URL"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.xml:0
+msgid "Type your link label"
+msgstr "Escriba a etiqueta da súa ligazón"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.xml:0
+msgid "URL"
+msgstr "URL"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.xml:0
+msgid "Upload File"
+msgstr "Subir ficheiro"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/document_selector.js:0
+msgid "Upload a document"
+msgstr "Subir un documento"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/file_plugin.js:0
+#: code:addons/html_editor/static/src/others/embedded_components/plugins/file_plugin/file_plugin.js:0
+msgid "Upload a file"
+msgstr "Subir un ficheiro"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/image_selector.js:0
+msgid "Upload an image"
+msgstr "Subir unha imaxe"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/image_selector.js:0
+msgid "Uploaded image's format is not supported. Try with: "
+msgstr "O formato da imaxe subida non é compatible. Tente con: "
+
+#. module: html_editor
+#. odoo-python
+#: code:addons/html_editor/controllers/main.py:0
+msgid "Uploaded image's format is not supported. Try with: %s"
+msgstr "O formato da imaxe subida non é compatible. Tente con: %s"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/others/embedded_components/plugins/video_plugin/video_plugin.js:0
+msgid "Video Link"
+msgstr "Ligazón de vídeo"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/video_selector.xml:0
+msgid "Video code"
+msgstr "Código de vídeo"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/others/embedded_components/core/video/video.xml:0
+msgid "Video player"
+msgstr "Reprodutor de vídeo"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/media_dialog.js:0
+msgid "Videos"
+msgstr "Vídeos"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/video_selector.js:0
+msgid "Videos are muted when autoplay is enabled"
+msgstr "Os vídeos siléncianse cando a reprodución automática está activada"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/video_selector.xml:0
+msgid "Vimeo"
+msgstr "Vimeo"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/powerbox/powerbox_plugin.js:0
+msgid "Widget"
+msgstr "Widget"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/image_selector.xml:0
+msgid ""
+"Wow, it feels a bit empty in here. Upload from the button in the top right "
+"corner!"
+msgstr ""
+"Vaia, parece que isto está un pouco baleiro. Suba contido desde o botón da "
+"esquina superior dereita!"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.xml:0
+msgid "Yes"
+msgstr "Si"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/document_selector.xml:0
+msgid ""
+"You can upload documents with the button located in the top left of the "
+"screen."
+msgstr ""
+"Pode subir documentos co botón situado na esquina superior esquerda da "
+"pantalla."
+
+#. module: html_editor
+#. odoo-python
+#: code:addons/html_editor/controllers/main.py:0
+msgid ""
+"You have reached the maximum number of requests for this service. Try again "
+"later."
+msgstr ""
+"Acadou o número máximo de solicitudes para este servizo. Inténteo de novo "
+"máis tarde."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/others/dynamic_placeholder_plugin.js:0
+msgid ""
+"You need to select a model before opening the dynamic placeholder selector."
+msgstr ""
+"Debe seleccionar un modelo antes de abrir o selector de marcador de posición"
+" dinámico."
+
+#. module: html_editor
+#. odoo-python
+#: code:addons/html_editor/controllers/main.py:0
+msgid "You need to specify either data or url to create an attachment."
+msgstr "Debe especificar datos ou url para crear un anexo."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/others/embedded_components/core/video/video.xml:0
+msgid "Your browser does not support iframe."
+msgstr "O seu navegador non admite iframe."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_dialog.js:0
+msgid "Your content was successfully generated."
+msgstr "O seu contido xerouse correctamente."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/video_selector.xml:0
+msgid "Youtube"
+msgstr "Youtube"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_crop.xml:0
+msgid "Zoom In"
+msgstr "Ampliar"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/image_crop.xml:0
+msgid "Zoom Out"
+msgstr "Reducir"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/chatgpt/chatgpt_alternatives_dialog.xml:0
+msgid "alternatives..."
+msgstr "alternativas..."
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/video_selector.xml:0
+msgid "and"
+msgstr "e"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/font/gradient_picker.xml:0
+msgid "deg"
+msgstr "graos"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/file_plugin.js:0
+msgid "document"
+msgstr "documento"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/file_plugin.js:0
+msgid "file"
+msgstr "ficheiro"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/link/link_popover.xml:0
+msgid "or"
+msgstr "ou"
+
+#. module: html_editor
+#. odoo-javascript
+#: code:addons/html_editor/static/src/main/media/media_dialog/video_selector.xml:0
+msgid "videos"
+msgstr "vídeos"

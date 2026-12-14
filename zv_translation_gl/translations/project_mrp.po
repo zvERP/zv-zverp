@@ -1,0 +1,70 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: project_mrp\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: project_mrp
+#: model:ir.model,name:project_mrp.model_mrp_bom
+msgid "Bill of Material"
+msgstr "Lista de materiais"
+
+#. module: project_mrp
+#. odoo-python
+#: code:addons/project_mrp/models/project_project.py:0
+#: model:ir.embedded.actions,name:project_mrp.project_embedded_action_bills_of_materials
+msgid "Bills of Materials"
+msgstr "Listas de materiais"
+
+#. module: project_mrp
+#. odoo-python
+#: code:addons/project_mrp/models/project_project.py:0
+msgid ""
+"Bills of materials allow you to define the list of required raw materials "
+"used to make a finished product; through a manufacturing order or a pack of "
+"products."
+msgstr ""
+"As listas de materiais permítenlle definir a lista de materias primas "
+"necesarias para fabricar o produto terminado, mediante unha orde de "
+"fabricación ou un paquete de produtos."
+
+#. module: project_mrp
+#: model:ir.model,name:project_mrp.model_mrp_production
+msgid "Manufacturing Order"
+msgstr "Orde de fabricación"
+
+#. module: project_mrp
+#. odoo-python
+#: code:addons/project_mrp/models/project_project.py:0
+#: model:ir.embedded.actions,name:project_mrp.project_embedded_action_manufacturing_orders
+msgid "Manufacturing Orders"
+msgstr "Ordes de fabricación"
+
+#. module: project_mrp
+#. odoo-python
+#: code:addons/project_mrp/models/project_project.py:0
+msgid "No bill of materials found. Let's create one."
+msgstr "Non se atopou ningunha lista de materiais. Imos crear unha!"
+
+#. module: project_mrp
+#: model:ir.model,name:project_mrp.model_project_project
+#: model:ir.model.fields,field_description:project_mrp.field_mrp_bom__project_id
+#: model:ir.model.fields,field_description:project_mrp.field_mrp_production__project_id
+msgid "Project"
+msgstr "Proxecto"
+
+#. module: project_mrp
+#: model:ir.model,name:project_mrp.model_stock_move
+msgid "Stock Move"
+msgstr "Movemento de existencias"
+
+#. module: project_mrp
+#: model:ir.model,name:project_mrp.model_stock_rule
+msgid "Stock Rule"
+msgstr "Regra de inventario"

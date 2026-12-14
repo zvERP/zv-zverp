@@ -1,0 +1,18 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: import_ignore_error\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: import_ignore_error
+#. openerp-web
+#: code:addons/import_ignore_error/static/src/xml/import.xml:7
+#, python-format
+msgid "Import data ignore error"
+msgstr "Ignorar erros ao importar datos"

@@ -1,0 +1,1117 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: l10n_es_edi_facturae\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__27
+msgid "6-Packs"
+msgstr "Paquetes de 6"
+
+#. module: l10n_es_edi_facturae
+#: model_terms:ir.ui.view,arch_db:l10n_es_edi_facturae.view_partner_form_inherit_l10n_es_edi_facturae
+msgid ""
+"<span>Administrative Center for Spain Public Administrations. Used in "
+"Spanish electronic invoices.</span>"
+msgstr ""
+"<span>Centro Administrativo das Administracións Públicas de España. "
+"Utilizado en facturas electrónicas españolas.</span>"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_payment_means__05
+msgid "Accepted bill of exchange"
+msgstr "Letra aceptada"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model,name:l10n_es_edi_facturae.model_account_chart_template
+msgid "Account Chart Template"
+msgstr "Modelo de plan de contas"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model,name:l10n_es_edi_facturae.model_account_move_reversal
+msgid "Account Move Reversal"
+msgstr "Reversión de movemento de conta"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model,name:l10n_es_edi_facturae.model_account_move_send
+msgid "Account Move Send"
+msgstr "Enviar movemento de conta"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model,name:l10n_es_edi_facturae.model_account_move_send_wizard
+msgid "Account Move Send Wizard"
+msgstr "Asistente de envío de asentos contables"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_res_partner__type
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_res_users__type
+msgid "Address Type"
+msgstr "Tipo de enderezo"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model,name:l10n_es_edi_facturae.model_l10n_es_edi_facturae_ac_role_type
+msgid "Administrative Center Role Type"
+msgstr "Tipo do rol do centro administrativo"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_edi_facturae_reason_code__13
+msgid "Applicable Date/Period"
+msgstr "Data/Período a aplicar"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_edi_facturae_reason_code__12
+msgid "Applicable Tax Amount"
+msgstr "Cota tributaria a aplicar"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_edi_facturae_reason_code__11
+msgid "Applicable Tax Rate"
+msgstr "Porcentaxe impositiva a aplicar"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__10
+msgid "Bags"
+msgstr "Bolsas"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_payment_means__17
+msgid "Banker’s draft"
+msgstr "Cheque bancario"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__08
+msgid "Barrels"
+msgstr "Barrís"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_payment_means__08
+msgid "Bill of exchange"
+msgstr "Letra de cambio"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__17
+msgid "Bins"
+msgstr "Colectores"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__12
+msgid "Bottles, non-protected, cylindrical"
+msgstr "Botellas"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__06
+msgid "Boxes"
+msgstr "Caixas"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__24
+msgid "Bunches"
+msgstr "Mollos"
+
+#. module: l10n_es_edi_facturae
+#: model:l10n_es_edi_facturae.ac_role_type,name:l10n_es_edi_facturae.ac_role_type_04
+msgid "Buyer"
+msgstr "Comprador"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_edi_facturae_reason_code__81
+msgid "Calculation of tax inputs"
+msgstr "Cálculo de cotas retidas"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_edi_facturae_reason_code__80
+msgid "Calculation of tax outputs"
+msgstr "Cálculo de cotas repercutidas"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__13
+msgid "Canisters"
+msgstr "Botes"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__23
+msgid "Cans, rectangular"
+msgstr "Latas"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__11
+msgid "Carboys, non-protected"
+msgstr "Bombonas"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__19
+msgid "Cases"
+msgstr "Estoxos"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_payment_means__18
+msgid "Cash on delivery"
+msgstr "Pagamento contra reembolso"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__15
+msgid "Centiliters"
+msgstr "Centilitros"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__16
+msgid "Centimeters"
+msgstr "Centímetros"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model,name:l10n_es_edi_facturae.model_certificate_certificate
+msgid "Certificate"
+msgstr "Certificado"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_certificate_certificate__scope
+msgid "Certificate scope"
+msgstr "Alcance do certificado"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.ui.menu,name:l10n_es_edi_facturae.menu_l10n_es_edi_facturae_root_certificates
+msgid "Certificates"
+msgstr "Certificados"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.actions.act_window,name:l10n_es_edi_facturae.l10n_es_edi_facturae_certificate_action
+msgid "Certificates for Facturae EDI invoices on Spain"
+msgstr "Certificados para facturas EDI Facturae de España"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_payment_means__16
+msgid "Certified cheque"
+msgstr "Cheque conformado"
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/res_company.py:0
+msgid "Check Company Data"
+msgstr "Comprobar os datos da empresa"
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/res_partner.py:0
+msgid "Check Partner(s)"
+msgstr "Verificar contacto(s)"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_payment_means__11
+msgid "Cheque"
+msgstr "Cheque"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_l10n_es_edi_facturae_ac_role_type__code
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_res_partner__l10n_es_edi_facturae_ac_center_code
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_res_users__l10n_es_edi_facturae_ac_center_code
+msgid "Code"
+msgstr "Código"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,help:l10n_es_edi_facturae.field_res_partner__l10n_es_edi_facturae_ac_logical_operational_point
+#: model:ir.model.fields,help:l10n_es_edi_facturae.field_res_users__l10n_es_edi_facturae_ac_logical_operational_point
+msgid ""
+"Code identifying the company. Barcode of 13 standard positions. Codes are "
+"registered in Spain by AECOC. The code is made up of the country code (2 "
+"positions) Spain is '84' + Company code (5 positions) + the remaining "
+"positions. The last one is the product + check digit."
+msgstr ""
+"Código identificativo da empresa. Código de barras de 13 posicións estándar."
+" Os códigos están rexistrados pola AECOC en España. Componse do código de "
+"país de 2 posicións, sendo España ’84’, + o código da empresa de 5 posicións"
+" + os restantes. O último é o produto + o díxito de control."
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,help:l10n_es_edi_facturae.field_res_partner__l10n_es_edi_facturae_ac_center_code
+#: model:ir.model.fields,help:l10n_es_edi_facturae.field_res_users__l10n_es_edi_facturae_ac_center_code
+msgid "Code of the issuing department."
+msgstr "Número do departamento emisor."
+
+#. module: l10n_es_edi_facturae
+#: model:l10n_es_edi_facturae.ac_role_type,name:l10n_es_edi_facturae.ac_role_type_08
+msgid "Collection Receiver"
+msgstr "Receptor do cobro"
+
+#. module: l10n_es_edi_facturae
+#: model:l10n_es_edi_facturae.ac_role_type,name:l10n_es_edi_facturae.ac_role_type_05
+msgid "Collector"
+msgstr "Cobrador"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model,name:l10n_es_edi_facturae.model_res_company
+msgid "Companies"
+msgstr "Empresas"
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/res_company.py:0
+msgid "Company must have a valid Factura-e certificate configured."
+msgstr "A empresa debe ter configurado un certificado Factura-e válido."
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model,name:l10n_es_edi_facturae.model_res_partner
+msgid "Contact"
+msgstr "Contacto"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_payment_means__07
+msgid "Contract award"
+msgstr "Contrato de adxudicación"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__29
+msgid "Corporation Tax"
+msgstr "Imposto sobre Sociedades"
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/account_move.py:0
+msgid ""
+"Could not retrieve currency: %s. Did you enable the multicurrency option and"
+" activate the currency?"
+msgstr ""
+"Non se puido recuperar a moeda: %s. Habilitou a opción multimoneda e activou"
+" a moeda?"
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/account_move.py:0
+msgid "Could not retrieve the tax: %(tax_rate)s %% for line '%(line)s'."
+msgstr ""
+"Non se puido recuperar o imposto: %(tax_rate)s %% para a liña ‘%(line)s’."
+
+#. module: l10n_es_edi_facturae
+#: model_terms:ir.actions.act_window,help:l10n_es_edi_facturae.l10n_es_edi_facturae_certificate_action
+msgid "Create the first certificate"
+msgstr "Crear o primeiro certificado"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_l10n_es_edi_facturae_ac_role_type__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/account_move.py:0
+msgid "Created from attachment in %s"
+msgstr "Creado desde o ficheiro adxunto en %s"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_l10n_es_edi_facturae_ac_role_type__create_date
+msgid "Created on"
+msgstr "Creado o"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_payment_means__04
+msgid "Credit transfer"
+msgstr "Transferencia"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__33
+msgid "Cubic meter"
+msgstr "Metro cúbico"
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/account_move.py:0
+msgid ""
+"Customer/Vendor could not be found and could not be created due to missing "
+"data in the XML."
+msgstr ""
+"Non se puido atopar o cliente/provedor e non se puido crear porque faltan "
+"datos no XML"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__20
+msgid "Demijohns, non-protected"
+msgstr "Garrafas"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_payment_means__02
+msgid "Direct debit"
+msgstr "Recibo domiciliado"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_l10n_es_edi_facturae_ac_role_type__display_name
+msgid "Display Name"
+msgstr "Nome para mostrar"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_payment_means__06
+msgid "Documentary credit"
+msgstr "Crédito documentario"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__18
+msgid "Dozens"
+msgstr "Ducias"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model,name:l10n_es_edi_facturae.model_account_tax
+msgid "ETA tax codes mixin"
+msgstr "Mixin de códigos de impostos ETA"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__31
+msgid "Envelopes"
+msgstr "Sobres"
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/account_move_send.py:0
+msgid "Errors occurred while creating the EDI document (format: %s):"
+msgstr "Ocorreron algúns erros ao crear o documento EDI (formato: %s):"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__26
+msgid "Excise duty applied to manufactured tobacco in Canaries"
+msgstr "Imposto sobre as labores do tabaco na Comunidade Autónoma de Canarias"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__res_partner__type__facturae_ac
+msgid "FACe Center"
+msgstr "Centro FACe"
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/account_move_send.py:0
+#: model_terms:ir.ui.view,arch_db:l10n_es_edi_facturae.view_move_form
+msgid "Factura-e"
+msgstr "Facturae"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__certificate_certificate__scope__facturae
+#: model_terms:ir.ui.view,arch_db:l10n_es_edi_facturae.certificate_certificate_view_search
+msgid "Facturae"
+msgstr "Facturae"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_account_bank_statement_line__l10n_es_edi_facturae_xml_id
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_account_move__l10n_es_edi_facturae_xml_id
+msgid "Facturae Attachment"
+msgstr "Anexo de Facturae"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_res_company__l10n_es_edi_facturae_residence_type
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_res_partner__l10n_es_edi_facturae_residence_type
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_res_users__l10n_es_edi_facturae_residence_type
+msgid "Facturae EDI Residency Type Code"
+msgstr "Código do tipo de residencia EDI de Facturae"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_res_company__l10n_es_edi_facturae_certificate_ids
+msgid "Facturae EDI signing certificate"
+msgstr "Certificado de sinatura EDI de Facturae"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_account_bank_statement_line__l10n_es_edi_facturae_xml_file
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_account_move__l10n_es_edi_facturae_xml_file
+msgid "Facturae File"
+msgstr "Ficheiro Facturae"
+
+#. module: l10n_es_edi_facturae
+#: model_terms:ir.ui.view,arch_db:l10n_es_edi_facturae.certificate_certificate_view_search
+msgid "Facturae certificates"
+msgstr "Certificados para facturae"
+
+#. module: l10n_es_edi_facturae
+#: model:l10n_es_edi_facturae.ac_role_type,name:l10n_es_edi_facturae.ac_role_type_01
+msgid "Fiscal"
+msgstr "Fiscal"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__21
+msgid "Grams"
+msgstr "Gramos"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__02
+msgid "Hours"
+msgstr "Horas"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__12
+msgid "ICIO: Tax on construction, installation and works"
+msgstr "ICIO: Imposto sobre as construcións, instalacións e obras"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_l10n_es_edi_facturae_ac_role_type__id
+msgid "ID"
+msgstr "ID"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__25
+msgid "IDEC: Tax on bank deposits"
+msgstr "IDEC: Imposto sobre os Depósitos nas Entidades de Crédito"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__07
+msgid "IE: Excise duties and consumption taxes"
+msgstr "IE: Impostos especiais"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__10
+msgid "IECDPCAC: Excise duties on oil derivates in Canaries"
+msgstr ""
+"IECDPCAC: Imposto especial sobre os combustibles derivados do petróleo na "
+"Comunidade Autónoma Canaria"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__27
+msgid "IGFEI: Tax on Fluorinated Greenhouse Gases"
+msgstr "IGFEI: Imposto sobre os Gases Fluorados de Efecto Invernadoiro"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__03
+msgid "IGIC: Canaries General Indirect Tax"
+msgstr "IGIC: Imposto xeral indirecto de Canarias"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__09
+msgid "IGTECM: Sales tax in Ceuta and Melilla"
+msgstr ""
+"IGTECM: Imposto xeral sobre o tráfico de empresas que se aplica en Ceuta e "
+"Melilla"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__11
+msgid ""
+"IIIMAB: Tax on premises that affect the environment in the Balearic Islands"
+msgstr ""
+"IIIMAB: Imposto sobre as instalacións que inciden sobre o medio ambiente nas"
+" Baleares"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__15
+msgid "IMGSN: Local sumptuary tax in Navarre"
+msgstr "IMGSN: Imposto municipal sobre gastos suntuarios en Navarra"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__16
+msgid "IMPN: Local tax on advertising in Navarre"
+msgstr "IMPN: Imposto municipal sobre publicidade en Navarra"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__14
+msgid "IMSN: Local tax on building plots in Navarre"
+msgstr "IMSN: Imposto municipal sobre solares en Navarra"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__13
+msgid "IMVDN: Local tax on unoccupied homes in Navarre"
+msgstr "IMVDN: Imposto municipal sobre as vivendas desocupadas en Navarra"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__20
+msgid "IPS: Insurance premiums Tax"
+msgstr "IPS: Impostos sobre as primas de seguros"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__28
+msgid "IRNR: Non-resident Income Tax"
+msgstr "IRNR: Imposto sobre a Renda de Non Residentes"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__04
+msgid "IRPF: Personal Income Tax"
+msgstr "IRPF: Imposto sobre a Renda das persoas físicas"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__06
+msgid "ITPAJD: Tax on wealth transfers and stamp duty"
+msgstr ""
+"ITPAJD: Imposto sobre transmisións patrimoniais e actos xurídicos "
+"documentados"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__22
+msgid "IVPEE: Tax on the value of electricity generation"
+msgstr "IVPEE: Imposto sobre o valor da produción da enerxía eléctrica"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,help:l10n_es_edi_facturae.field_res_partner__l10n_es_edi_facturae_ac_physical_gln
+#: model:ir.model.fields,help:l10n_es_edi_facturae.field_res_users__l10n_es_edi_facturae_ac_physical_gln
+msgid ""
+"Identification of the connection point to the VAN EDI (Global Location "
+"Number). Barcode of 13 standard positions. Codes are registered in Spain by "
+"AECOC. The code is made up of the country code (2 positions) Spain is '84' +"
+" Company code (5 positions) + the remaining positions. The last one is the "
+"product + check digit."
+msgstr ""
+"Identificación do punto de conexión á VAN EDI (Global Location Number). "
+"Código de barras de 13 posicións estándar. Os códigos están rexistrados pola"
+" AECOC en España. O código está formado polo código de país (2 posicións), "
+"España é ’84’, + o código da empresa (5 posicións) + as posicións restantes."
+" A última é o produto + o díxito de control."
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_payment_means__01
+msgid "In cash"
+msgstr "Ao contado"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_edi_facturae_reason_code__14
+msgid "Invoice Class"
+msgstr "Clase de factura"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_account_bank_statement_line__l10n_es_invoicing_period_end_date
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_account_move__l10n_es_invoicing_period_end_date
+msgid "Invoice Period End Date"
+msgstr "Data final do período de facturación"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_account_bank_statement_line__l10n_es_invoicing_period_start_date
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_account_move__l10n_es_invoicing_period_start_date
+msgid "Invoice Period Start Date"
+msgstr "Data de inicio do período de facturación"
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/account_move.py:0
+msgid "Invoice imported from Factura-E XML file."
+msgstr "Factura importada desde o ficheiro XML de Facturae"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_edi_facturae_reason_code__01
+msgid "Invoice number"
+msgstr "Número da factura"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_edi_facturae_reason_code__02
+msgid "Invoice serial number"
+msgstr "Serie da factura"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_edi_facturae_reason_code__03
+msgid "Issue date"
+msgstr "Data de expedición"
+
+#. module: l10n_es_edi_facturae
+#: model:l10n_es_edi_facturae.ac_role_type,name:l10n_es_edi_facturae.ac_role_type_09
+msgid "Issuer"
+msgstr "Emisor"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_edi_facturae_reason_code__06
+msgid "Issuer's Tax Identification Number"
+msgstr "Identificación fiscal do emisor/obrigado"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_edi_facturae_reason_code__08
+msgid "Issuer's address"
+msgstr "Domicilio do emisor/obrigado"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,help:l10n_es_edi_facturae.field_res_partner__l10n_es_edi_facturae_ac_role_type_ids
+#: model:ir.model.fields,help:l10n_es_edi_facturae.field_res_users__l10n_es_edi_facturae_ac_role_type_ids
+msgid ""
+"It indicates the role played by the Operational Point defined as a Workplace/Department.\n"
+"These functions are:\n"
+"- Receiver: Workplace associated to the recipient's tax identification number where the invoice will be received.\n"
+"- Payer: Workplace associated to the recipient's tax identification number responsible for paying the invoice.\n"
+"- Buyer: Workplace associated to the recipient's tax identification number who issued the purchase order.\n"
+"- Collector: Workplace associated to  the issuer's tax identification number responsible for handling the collection.\n"
+"- Fiscal: Workplace associated to the recipient's tax identification number, where an Operational Point mailbox is shared by different client companies with different tax identification numbers and it is necessary to differentiate between where the message is received (shared letterbox) and the workplace where it must be stored (recipient company)."
+msgstr ""
+"Indica a función dun Punto Operacional (P.O.) definido como Centro/Departamento.\n"
+"Estas funcións son:\n"
+"- Receptor: centro do NIF receptor destinatario da factura.\n"
+"- Pagador: centro do NIF receptor responsable de pagar a factura.\n"
+"- Comprador: centro do NIF receptor que emitiu o pedido.\n"
+"- Cobrador: centro do NIF emisor responsable de xestionar o cobro.\n"
+"- Fiscal: centro do NIF receptor das facturas, cando un buzón de P.O. é compartido por varias empresas clientes con diferentes NIF e é necesario diferenciar o receptor da mensaxe, o buzón común, do lugar onde debe depositarse, a empresa destinataria."
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_edi_facturae_reason_code__10
+msgid "Item line"
+msgstr "Detalle da operación"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__09
+msgid "Jerricans, cylindrical"
+msgstr "Bidóns"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model,name:l10n_es_edi_facturae.model_account_move
+msgid "Journal Entry"
+msgstr "Asento contable"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__03
+msgid "Kilograms"
+msgstr "Quilogramos"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__22
+msgid "Kilometers"
+msgstr "Quilómetros"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__36
+msgid "Kilowatt-hour"
+msgstr "Quilovatio por hora"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_l10n_es_edi_facturae_ac_role_type__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_l10n_es_edi_facturae_ac_role_type__write_date
+msgid "Last Updated on"
+msgstr "Última actualización o"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_edi_facturae_reason_code__15
+msgid "Legal literals"
+msgstr "Literais legais"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__04
+msgid "Liters"
+msgstr "Litros"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_res_partner__l10n_es_edi_facturae_ac_logical_operational_point
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_res_users__l10n_es_edi_facturae_ac_logical_operational_point
+msgid "Logical Operational Point"
+msgstr "Punto lóxico operacional"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__25
+msgid "Meters"
+msgstr "Metros"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__26
+msgid "Millimeters"
+msgstr "Milímetros"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_l10n_es_edi_facturae_ac_role_type__name
+msgid "Name"
+msgstr "Nome"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_edi_facturae_reason_code__04
+msgid "Name and surnames/Corporate name - Issuer (Sender)"
+msgstr "Nome e apelidos/Razón social - Emisor"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_edi_facturae_reason_code__05
+msgid "Name and surnames/Corporate name - Receiver"
+msgstr "Nome e apelidos/Razón social - Receptor"
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/account_move.py:0
+msgid "No valid certificate found"
+msgstr "Non se atopou ningún certificado válido"
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/account_move.py:0
+msgid ""
+"No valid certificate found for this company, Facturae EDI file will not be "
+"signed.\n"
+msgstr ""
+"Non se atopou ningún certificado válido para esta empresa, o ficheiro EDI de"
+" Facturae non se asinará.\n"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_payment_means__10
+msgid "Non transferable promissory note"
+msgstr "Pagaré non á orde"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_payment_means__12
+msgid "Open account reimbursement"
+msgstr "Reposición"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__05
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__05
+msgid "Other"
+msgstr "Outro"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__28
+msgid "Packages"
+msgstr "Paquetes"
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/res_partner.py:0
+msgid "Partner must be a company or have a VAT number"
+msgstr "O contacto debe ser unha empresa ou ter un NIF"
+
+#. module: l10n_es_edi_facturae
+#: model:l10n_es_edi_facturae.ac_role_type,name:l10n_es_edi_facturae.ac_role_type_03
+msgid "Payer"
+msgstr "Pagador"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_account_bank_statement_line__l10n_es_payment_means
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_account_move__l10n_es_payment_means
+msgid "Payment Means"
+msgstr "Métodos de pagamento"
+
+#. module: l10n_es_edi_facturae
+#: model:l10n_es_edi_facturae.ac_role_type,name:l10n_es_edi_facturae.ac_role_type_07
+msgid "Payment Receiver"
+msgstr "Receptor do pagamento"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_payment_means__19
+msgid "Payment by card"
+msgstr "Pagamento mediante tarxeta"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_payment_means__15
+msgid "Payment by postgiro"
+msgstr "Xiro postal"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_res_partner__l10n_es_edi_facturae_ac_physical_gln
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_res_users__l10n_es_edi_facturae_ac_physical_gln
+msgid "Physical GLN"
+msgstr "GLN físico"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__29
+msgid "Portions"
+msgstr "Racións"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model,name:l10n_es_edi_facturae.model_uom_uom
+msgid "Product Unit of Measure"
+msgstr "Unidade de medida do produto"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__08
+msgid "RA: Customs duties"
+msgstr "Ra: Renda de aduanas"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__18
+msgid "REIGIC: Special IGIC: for travel agencies"
+msgstr "REIGIC: Réxime especial de IGIC: para axencias de viaxes"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__19
+msgid "REIPSI: Special IPSI for travel agencies"
+msgstr "REIPSI: Réxime especial de IPSI para axencias de viaxes"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__17
+msgid "REIVA: Special VAT for travel agencies"
+msgstr "REIVA: Réxime especial de IVE para axencias de viaxes"
+
+#. module: l10n_es_edi_facturae
+#: model_terms:ir.ui.view,arch_db:l10n_es_edi_facturae.view_account_move_reversal_inherit_l10n_es_edi_facturae
+msgid "Reason"
+msgstr "Motivo"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_payment_means__03
+msgid "Receipt"
+msgstr "Recibo"
+
+#. module: l10n_es_edi_facturae
+#: model:l10n_es_edi_facturae.ac_role_type,name:l10n_es_edi_facturae.ac_role_type_02
+msgid "Receiver"
+msgstr "Receptor"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_edi_facturae_reason_code__07
+msgid "Receiver's Tax Identification Number"
+msgstr "Identificación fiscal do receptor"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_edi_facturae_reason_code__09
+msgid "Receiver's address"
+msgstr "Domicilio do receptor"
+
+#. module: l10n_es_edi_facturae
+#: model_terms:ir.ui.view,arch_db:l10n_es_edi_facturae.corrective_type
+msgid "Rectificación íntegra"
+msgstr "Rectificación íntegra"
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/wizard/account_move_reversal.py:0
+msgid "Reversal of: %(move_name)s - %(reason)s"
+msgstr "Reversión de: %(move_name)s - %(reason)s"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_res_partner__l10n_es_edi_facturae_ac_role_type_ids
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_res_users__l10n_es_edi_facturae_ac_role_type_ids
+msgid "Roles"
+msgstr "Roles"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__30
+msgid "Rolls"
+msgstr "Rolos"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__21
+msgid "SWUA: Surcharge for Winding Up Activity"
+msgstr ""
+"RLEA: Recargo destinado a financiar as funcións de liquidación de entidades "
+"aseguradoras"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__34
+msgid "Second"
+msgstr "Segundo"
+
+#. module: l10n_es_edi_facturae
+#: model:l10n_es_edi_facturae.ac_role_type,name:l10n_es_edi_facturae.ac_role_type_06
+msgid "Seller"
+msgstr "Vendedor"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_payment_means__14
+msgid "Set-off by reciprocal credits"
+msgstr "Compensación"
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/res_company.py:0
+msgid "Settings"
+msgstr "Axustes"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__res_partner__invoice_edi_format__es_facturae
+msgid "Spain (FacturaE)"
+msgstr "España (FacturaE)"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.ui.menu,name:l10n_es_edi_facturae.menu_l10n_es_edi_facturae_root
+msgid "Spain Facturae EDI"
+msgstr "EDI de Facturae para España"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_uom_uom__l10n_es_edi_facturae_uom_code
+msgid "Spanish EDI Units"
+msgstr "Unidades EDI españolas"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_account_bank_statement_line__l10n_es_edi_facturae_reason_code
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_account_move__l10n_es_edi_facturae_reason_code
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_account_move_reversal__l10n_es_edi_facturae_reason_code
+msgid "Spanish Facturae EDI Reason Code"
+msgstr "Motivos de rectificación EDI de Facturae en España"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_account_tax__l10n_es_edi_facturae_tax_type
+msgid "Spanish Facturae EDI Tax Type"
+msgstr "Tipo de imposto EDI de Facturae en España"
+
+#. module: l10n_es_edi_facturae
+#: model_terms:ir.ui.view,arch_db:l10n_es_edi_facturae.product_uom_categ_form_view_inherit_l10n_es_edi_facturae
+#: model_terms:ir.ui.view,arch_db:l10n_es_edi_facturae.product_uom_form_view_inherit_l10n_es_edi_facturae
+#: model_terms:ir.ui.view,arch_db:l10n_es_edi_facturae.product_uom_tree_view_inherit_l10n_es_edi_facturae
+msgid "Spanish Facturae EDI type"
+msgstr "Tipo EDI de Facturae en España"
+
+#. module: l10n_es_edi_facturae
+#: model_terms:ir.ui.view,arch_db:l10n_es_edi_facturae.view_tax_tree_inherit_l10n_es_edi_facturae
+msgid "Spanish Tax Type"
+msgstr "Tipo de imposto español"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_payment_means__13
+msgid "Special payment"
+msgstr "Especiais"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__23
+msgid ""
+"Tax on the production of spent nuclear fuel and radioactive waste from the "
+"generation of nuclear electric power"
+msgstr ""
+"Imposto sobre a produción de combustible nuclear gastado e residuos "
+"radioactivos resultantes da xeración de enerxía nucleoeléctrica"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__24
+msgid ""
+"Tax on the storage of spent nuclear energy and radioactive waste in "
+"centralised facilities"
+msgstr ""
+"Imposto sobre o almacenamento de combustible nuclear gastado e residuos "
+"radioactivos en instalacións centralizadas"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_edi_facturae_reason_code__16
+msgid "Taxable Base"
+msgstr "Base impoñible"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_edi_facturae_reason_code__83
+msgid "Taxable Base modified due to discounts and rebates"
+msgstr "Base impoñible modificada por descontos e bonificacións"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_edi_facturae_reason_code__84
+msgid ""
+"Taxable Base modified due to firm court ruling or administrative decision"
+msgstr ""
+"Base impoñible modificada por resolución firme, xudicial ou administrativa"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_edi_facturae_reason_code__82
+msgid ""
+"Taxable Base modified due to return of packages and packaging materials"
+msgstr "Base impoñible modificada por devolución de envases/embalaxes"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_edi_facturae_reason_code__85
+msgid ""
+"Taxable Base modified due to unpaid outputs where there is a judgement "
+"opening insolvency proceedings"
+msgstr ""
+"Base impoñible modificada por cotas repercutidas non satisfeitas. Auto de "
+"declaración de concurso"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__02
+msgid "Taxes on production, services and imports in Ceuta and Melilla"
+msgstr "Imposto sobre a produción, os servizos e a importación"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__14
+msgid "Tetra Briks"
+msgstr "Tetra Briks"
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/res_partner.py:0
+msgid "The Logical Operational Point entered is not valid."
+msgstr "O Punto Lóxico Operacional introducido non é válido."
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/res_partner.py:0
+msgid "The Physical GLN entered is not valid."
+msgstr "O GLN físico introducido non é válido."
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/account_move.py:0
+msgid "The company needs a set tax identification number or VAT number"
+msgstr ""
+"A compañía necesita un número de identificación fiscal ou un número de IVE "
+"establecidos."
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/res_company.py:0
+msgid "The company's currency must be set to Euro (€)."
+msgstr "A moeda da compañía debe estar configurada en euros (€)."
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/account_move.py:0
+msgid ""
+"The credit note/refund appears to have been issued manually. For the purpose"
+" of generating a Facturae document, it's necessary that the credit "
+"note/refund is created directly from the associated invoice/bill."
+msgstr ""
+"Parece que a factura rectificativa ou o reembolso se emitiu manualmente. "
+"Para xerar un documento Facturae, é necesario que a factura rectificativa ou"
+" o reembolso se cree directamente desde a factura asociada."
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/account_move.py:0
+msgid "The partner needs a set country"
+msgstr "O contacto necesita un país establecido"
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/account_move.py:0
+msgid "The partner needs a set tax identification number or VAT number"
+msgstr ""
+"O contacto necesita un número de identificación fiscal ou un número de IVE "
+"establecidos."
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/account_move.py:0
+msgid "The product '%s' could not be found."
+msgstr "Non se puido atopar o produto '%s'."
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_move__l10n_es_payment_means__09
+msgid "Transferable promissory note"
+msgstr "Pagaré á orde"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__07
+msgid "Trays, one layer no cover, plastic"
+msgstr "Bandexas"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__32
+msgid "Tubs"
+msgstr "Tarrinas"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__01
+msgid "Units"
+msgstr "Unidades"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__account_tax__l10n_es_edi_facturae_tax_type__01
+msgid "Value-Added Tax"
+msgstr "Imposto sobre o valor engadido"
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/res_company.py:0
+msgid "View Certificate(s)"
+msgstr "Ver certificado(s)"
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/res_company.py:0
+msgid "View Company(s)"
+msgstr "Ver compañía(s)"
+
+#. module: l10n_es_edi_facturae
+#. odoo-python
+#: code:addons/l10n_es_edi_facturae/models/res_partner.py:0
+msgid "View Partner(s)"
+msgstr "Ver contacto(s)"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields.selection,name:l10n_es_edi_facturae.selection__uom_uom__l10n_es_edi_facturae_uom_code__35
+msgid "Watt"
+msgstr "Vatio"
+
+#. module: l10n_es_edi_facturae
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_res_partner__invoice_edi_format
+#: model:ir.model.fields,field_description:l10n_es_edi_facturae.field_res_users__invoice_edi_format
+msgid "eInvoice format"
+msgstr "Formato eInvoice"
+
+#. module: l10n_es_edi_facturae
+#: model_terms:ir.ui.view,arch_db:l10n_es_edi_facturae.template_xades_signature
+msgid "text/xml"
+msgstr "text/xml"
+
+#. module: l10n_es_edi_facturae
+#: model_terms:ir.ui.view,arch_db:l10n_es_edi_facturae.template_xades_signature
+msgid "urn:oid:1.2.840.10003.5.109.10"
+msgstr "urn:oid:1.2.840.10003.5.109.10"
