@@ -1,0 +1,86 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: website_sale_digital\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: website_sale_digital
+#. odoo-python
+#: code:addons/website_sale_digital/models/product.py:0
+#: code:addons/website_sale_digital/models/product.py:0
+#, python-format
+msgid "Add attachments for this digital product"
+msgstr "Engadir anexos para este produto dixital"
+
+#. module: website_sale_digital
+#: model:ir.model,name:website_sale_digital.model_ir_attachment
+msgid "Attachment"
+msgstr "Anexo"
+
+#. module: website_sale_digital
+#. odoo-python
+#: code:addons/website_sale_digital/models/product.py:0
+#: code:addons/website_sale_digital/models/product.py:0
+#, python-format
+msgid "Digital Attachments"
+msgstr "Anexos dixitais"
+
+#. module: website_sale_digital
+#: model_terms:ir.ui.view,arch_db:website_sale_digital.product_product_view_form_inherit_digital
+#: model_terms:ir.ui.view,arch_db:website_sale_digital.product_template_view_form_inherit_digital
+msgid "Digital Files"
+msgstr "Ficheiros dixitais"
+
+#. module: website_sale_digital
+#: model:ir.model.fields,field_description:website_sale_digital.field_ir_attachment__product_downloadable
+#: model:ir.model.fields,field_description:website_sale_digital.field_mrp_document__product_downloadable
+msgid "Downloadable from product portal"
+msgstr "Pódese descargar desde o portal de produtos"
+
+#. module: website_sale_digital
+#: model_terms:ir.ui.view,arch_db:website_sale_digital.sale_order_portal_content_inherit_website_sale_digital
+msgid "Downloads"
+msgstr "Descargas"
+
+#. module: website_sale_digital
+#: model:ir.model.fields,field_description:website_sale_digital.field_product_product__attachment_count
+#: model:ir.model.fields,field_description:website_sale_digital.field_product_template__attachment_count
+msgid "File"
+msgstr "Ficheiro"
+
+#. module: website_sale_digital
+#: model:ir.model,name:website_sale_digital.model_account_move_line
+msgid "Journal Item"
+msgstr "Apunte contable"
+
+#. module: website_sale_digital
+#: model:ir.model,name:website_sale_digital.model_product_template
+msgid "Product"
+msgstr "Produto"
+
+#. module: website_sale_digital
+#: model:ir.model,name:website_sale_digital.model_product_product
+msgid "Product Variant"
+msgstr "Variante de produto"
+
+#. module: website_sale_digital
+#. odoo-python
+#: code:addons/website_sale_digital/models/product.py:0
+#: code:addons/website_sale_digital/models/product.py:0
+#, python-format
+msgid ""
+"The attached files are the ones that will be purchased and sent to the "
+"customer."
+msgstr ""
+"Os ficheiros adxuntos son os que se comprarán e se enviarán ao cliente."
+
+#. module: website_sale_digital
+#: model:product.template,name:website_sale_digital.product_1
+msgid "eBook: Office Renovation for Dummies"
+msgstr "eBook: Renovación de Oficina para Torpes"

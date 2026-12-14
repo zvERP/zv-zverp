@@ -1,0 +1,129 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: transifex\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: transifex
+#: model:ir.model,name:transifex.model_base
+msgid "Base"
+msgstr "Base"
+
+#. module: transifex
+#: model:ir.model.fields,field_description:transifex.field_transifex_code_translation__source
+msgid "Code"
+msgstr "Código"
+
+#. module: transifex
+#: model:ir.model,name:transifex.model_transifex_code_translation
+msgid "Code Translation"
+msgstr "Tradución de códigos"
+
+#. module: transifex
+#. odoo-javascript
+#: code:addons/transifex/static/src/views/fields/translation_dialog.xml:0
+#: model_terms:ir.ui.view,arch_db:transifex.transifex_code_translation_tree_view
+#, python-format
+msgid "Contribute"
+msgstr "Contribuír"
+
+#. module: transifex
+#: model:ir.model.fields,field_description:transifex.field_transifex_code_translation__display_name
+msgid "Display Name"
+msgstr "Nome para mostrar"
+
+#. module: transifex
+#: model_terms:ir.ui.view,arch_db:transifex.transifex_code_translation_view_search
+msgid "Group By"
+msgstr "Agrupar por"
+
+#. module: transifex
+#: model:ir.model.fields,field_description:transifex.field_transifex_code_translation__id
+msgid "ID"
+msgstr "ID"
+
+#. module: transifex
+#: model:ir.model.fields,field_description:transifex.field_transifex_code_translation__lang
+msgid "Language"
+msgstr "Idioma"
+
+#. module: transifex
+#: model:ir.model.fields,field_description:transifex.field_transifex_code_translation____last_update
+msgid "Last Modified on"
+msgstr "Última modificación o"
+
+#. module: transifex
+#: model:ir.model.fields,field_description:transifex.field_transifex_code_translation__module
+#: model_terms:ir.ui.view,arch_db:transifex.transifex_code_translation_view_search
+msgid "Module"
+msgstr "Módulo"
+
+#. module: transifex
+#: model:ir.model.fields,help:transifex.field_transifex_code_translation__module
+msgid "Module this term belongs to"
+msgstr "Módulo ao que pertence este termo"
+
+#. module: transifex
+#: model_terms:ir.ui.view,arch_db:transifex.transifex_code_translation_view_search
+msgid "Not Translated"
+msgstr "Non traducido"
+
+#. module: transifex
+#: model:ir.model.fields,help:transifex.field_transifex_code_translation__transifex_url
+msgid "Propose a modification in the official version of Odoo"
+msgstr "Propoñer unha modificación na versión oficial de Odoo"
+
+#. module: transifex
+#. odoo-javascript
+#: code:addons/transifex/static/src/views/reload_code_translations_views.xml:0
+#, python-format
+msgid "Reload"
+msgstr "Recargar"
+
+#. module: transifex
+#: model_terms:ir.ui.view,arch_db:transifex.transifex_code_translation_view_search
+msgid "Search Code Translations"
+msgstr "Buscar traducións de códigos"
+
+#. module: transifex
+#: model_terms:ir.ui.view,arch_db:transifex.transifex_code_translation_tree_view
+msgid "Transifex"
+msgstr "Transifex"
+
+#. module: transifex
+#: model_terms:ir.ui.view,arch_db:transifex.transifex_code_translation_tree_view
+msgid "Transifex Code Translation"
+msgstr "Tradución de códigos de Transifex"
+
+#. module: transifex
+#: model:ir.actions.server,name:transifex.action_code_translations
+#: model:ir.ui.menu,name:transifex.menu_transifex_code_translations
+msgid "Transifex Code Translations"
+msgstr "Traducións de códigos de Transifex"
+
+#. module: transifex
+#: model:ir.model,name:transifex.model_transifex_translation
+msgid "Transifex Translation"
+msgstr "Tradución de Transifex"
+
+#. module: transifex
+#: model:ir.model.fields,field_description:transifex.field_transifex_code_translation__transifex_url
+msgid "Transifex URL"
+msgstr "URL de Transifex"
+
+#. module: transifex
+#: model:ir.actions.server,name:transifex.transifex_code_translation_reload_ir_actions_server
+#: model:ir.cron,cron_name:transifex.transifex_code_translation_reload
+msgid "Transifex: Reload code translations"
+msgstr "Transifex: recargar as traducións de códigos"
+
+#. module: transifex
+#: model:ir.model.fields,field_description:transifex.field_transifex_code_translation__value
+msgid "Translation Value"
+msgstr "Valor de tradución"

@@ -1,0 +1,806 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: odoo_2_odoo_data_transfer\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: odoo_2_odoo_data_transfer
+#: model_terms:ir.ui.view,arch_db:odoo_2_odoo_data_transfer.odoo_data_transfer_wizard_form
+msgid "Accept"
+msgstr "Aceptar"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_log_record__error_type__already_transfered
+msgid "Already Transfered"
+msgstr "Xa transferido"
+
+#. module: odoo_2_odoo_data_transfer
+#: model_terms:ir.ui.view,arch_db:odoo_2_odoo_data_transfer.odoo_data_transfer_log_form
+msgid "Already Transfered Records"
+msgstr "Rexistros xa transferidos"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__already_transfered_record_ids
+msgid "Already transfered records"
+msgstr "Rexistros xa transferidos"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__auto_id_mappings
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__auto_id_mappings
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line_mixin__auto_id_mappings
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__auto_id_mappings
+msgid "Auto Id Mappings"
+msgstr "Mapeos automáticos de ID"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model,name:odoo_2_odoo_data_transfer.model_odoo_data_transfer_template_mixin
+msgid "Basic Fields for a data transfer between Odoos"
+msgstr "Campos básicos para unha transferencia de datos entre Odoos"
+
+#. module: odoo_2_odoo_data_transfer
+#: model_terms:ir.ui.view,arch_db:odoo_2_odoo_data_transfer.odoo_data_transfer_wizard_form
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: odoo_2_odoo_data_transfer
+#. odoo-python
+#: code:addons/odoo_2_odoo_data_transfer/models/odoo_data_transfer_template_line_mixin.py:0
+#: code:addons/odoo_2_odoo_data_transfer/models/odoo_data_transfer_template_line_mixin.py:0
+#: code:addons/odoo_2_odoo_data_transfer/models/odoo_data_transfer_template_line_mixin.py:0
+#, python-format
+msgid ""
+"Could not find in the local database the remote record of model '{model2}' "
+"with '{value}' values, asociated to the '{model1}' record to be imported in "
+"the '{field}' field"
+msgstr ""
+"Non se puido atopar na base de datos local o rexistro do modelo '{model2}' "
+"cos valores '{value}', asociado ao rexistro de '{model1}' que se vai "
+"importar no campo '{field}'"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_record__local_id
+msgid "Created Record"
+msgstr "Rexistro creado"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__create_uid
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__create_uid
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_record__create_uid
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template__create_uid
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__create_uid
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__create_uid
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__create_date
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__create_date
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_record__create_date
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template__create_date
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__create_date
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__create_date
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__create_date
+msgid "Created on"
+msgstr "Creado o"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__template_id
+msgid "Data transfer template"
+msgstr "Modelo de transferencia de datos"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model,name:odoo_2_odoo_data_transfer.model_odoo_data_transfer_log_field
+msgid "Data transference wizard event field mappings log"
+msgstr "Rexistro de mapeos de campos de eventos de transferencia de datos"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model,name:odoo_2_odoo_data_transfer.model_odoo_data_transfer_log
+msgid "Data transference wizard event log"
+msgstr "Rexistro de eventos de transferencia de campos"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__date_end
+msgid "Date End"
+msgstr "Data de finalización"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__date_start
+msgid "Date Start"
+msgstr "Data de inicio"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__db_name
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__db_name
+msgid "Db Name"
+msgstr "Nome da BD"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__db_password
+msgid "Db Password"
+msgstr "Contrasinal da BD"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__db_user
+msgid "Db User"
+msgstr "Usuario da BD"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template__description
+msgid "Description"
+msgstr "Descrición"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__domain
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template__domain
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_mixin__domain
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__domain
+msgid "Determines the records of the remote Odoo that will be migrated"
+msgstr "Determina os rexistros do Odoo remoto que se migrarán"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__auto_id_mappings
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__auto_id_mappings
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line_mixin__auto_id_mappings
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__auto_id_mappings
+msgid ""
+"Dictionaty with {old_id: new_id,} format for relational record matching. "
+"This has max. priority even using 'match_keys' method"
+msgstr ""
+"Dicionario co formato {old_id: new_id,} para o emparellamento de rexistros "
+"relacionais. Ten prioridade máxima mesmo usando o método 'match_keys'"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__display_name
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__display_name
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_record__display_name
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template__display_name
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__display_name
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__display_name
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__display_name
+msgid "Display Name"
+msgstr "Nome para mostrar"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__domain
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template__domain
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_mixin__domain
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__domain
+msgid "Domain"
+msgstr "Dominio"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_log__state__error
+msgid "Error"
+msgstr "Erro"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_record__error_msg
+msgid "Error Msg"
+msgstr "Mensaxe de erro"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_record__error_type
+msgid "Error Type"
+msgstr "Tipo de erro"
+
+#. module: odoo_2_odoo_data_transfer
+#. odoo-python
+#: code:addons/odoo_2_odoo_data_transfer/wizards/odoo_xmlrpc_wrapper.py:0
+#, python-format
+msgid "Error creating conection with remote Odoo. Bad Database\n"
+msgstr "Error creando a conexión co Odoo remoto. A base de datos está mal\n"
+
+#. module: odoo_2_odoo_data_transfer
+#. odoo-python
+#: code:addons/odoo_2_odoo_data_transfer/wizards/odoo_xmlrpc_wrapper.py:0
+#, python-format
+msgid "Error creating conection with remote Odoo. Bad URL:\n"
+msgstr "Error creando a conexión co Odoo remoto. A URL está mal\n"
+
+#. module: odoo_2_odoo_data_transfer
+#. odoo-python
+#: code:addons/odoo_2_odoo_data_transfer/wizards/odoo_xmlrpc_wrapper.py:0
+#, python-format
+msgid "Error creating conection with remote Odoo. Bad Username or Password\n"
+msgstr ""
+"Error creando a conexión co Odoo remoto. O usuario ou o contrasinal están "
+"mal\n"
+
+#. module: odoo_2_odoo_data_transfer
+#. odoo-python
+#: code:addons/odoo_2_odoo_data_transfer/models/odoo_data_transfer_template_mixin.py:0
+#, python-format
+msgid ""
+"Error validating key matching fields of related remote '{rmodel}' model through '{rfield}' related field.\n"
+"\n"
+msgstr ""
+"Error validando o emparellamento de campos clave para o modelo relacionado '{rmodel}' a través do campo relacionado '{rfield}'\n"
+"\n"
+
+#. module: odoo_2_odoo_data_transfer
+#. odoo-python
+#: code:addons/odoo_2_odoo_data_transfer/models/odoo_data_transfer_template_mixin.py:0
+#, python-format
+msgid ""
+"Error validating remote {} model's fields:\n"
+"\n"
+msgstr ""
+"Error validando os campos do modelo remoto {}:\n"
+"\n"
+
+#. module: odoo_2_odoo_data_transfer
+#: model_terms:ir.ui.view,arch_db:odoo_2_odoo_data_transfer.odoo_data_transfer_template_view_form
+msgid "Field Mappings"
+msgstr "Correspondencias de campos"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__local_target_field_type
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__local_target_field_type
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line_mixin__local_target_field_type
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__local_target_field_type
+msgid "Field Type"
+msgstr "Tipo de campo"
+
+#. module: odoo_2_odoo_data_transfer
+#: model_terms:ir.ui.view,arch_db:odoo_2_odoo_data_transfer.odoo_data_transfer_log_form
+msgid "Field mappings"
+msgstr "Mapeos de campos"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model,name:odoo_2_odoo_data_transfer.model_odoo_data_transfer_template_line
+#: model:ir.model,name:odoo_2_odoo_data_transfer.model_odoo_data_transfer_template_line_mixin
+#: model:ir.model,name:odoo_2_odoo_data_transfer.model_odoo_data_transfer_wizard_line
+msgid "Field mappings for a data transfer between Odoos"
+msgstr "Mapeos de campos para unha transferencia de datos entre Odoos"
+
+#. module: odoo_2_odoo_data_transfer
+#. odoo-python
+#: code:addons/odoo_2_odoo_data_transfer/models/odoo_data_transfer_template_mixin.py:0
+#, python-format
+msgid ""
+"Field not found in remote Odoo: '{}'\n"
+"\n"
+msgstr ""
+"Campo non atopado no Odoo remoto: '{}'\n"
+"\n"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__local_target_field_id
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__local_target_field_id
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line_mixin__local_target_field_id
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__local_target_field_id
+msgid "Field of the local model where the data will be created / updated"
+msgstr "Campo do modelo local onde se crearán / actualizarán os datos"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__remote_source_field
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__remote_source_field
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line_mixin__remote_source_field
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__remote_source_field
+msgid "Field of the remote model that will be transfered"
+msgstr "Campo do modelo remoto que se transferirá"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model,name:odoo_2_odoo_data_transfer.model_ir_model_fields
+msgid "Fields"
+msgstr "Campos"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__transfer_line_ids
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template__transfer_line_ids
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_mixin__transfer_line_ids
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__transfer_line_ids
+msgid "Fields that will be transfered"
+msgstr "Campos que se transferirán"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model,name:odoo_2_odoo_data_transfer.model_odoo_data_transfer_wizard
+msgid "Generic wizard to transfer data between Odoos"
+msgstr "Asistente xenérico para transferir datos entre Odoos"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__id
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__id
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_record__id
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template__id
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__id
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__id
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__id
+msgid "ID"
+msgstr "ID"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__id_mappings
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__id_mappings
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line_mixin__id_mappings
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__id_mappings
+msgid "Id Mappings"
+msgstr "Correspondencias de ID"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__local_identifier_field_id
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__local_identifier_field_id
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line_mixin__local_identifier_field_id
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__local_identifier_field_id
+msgid ""
+"Identifier field to match local related records with remote ones. For each "
+"relared record the field value must be equal"
+msgstr ""
+"Campo identificador para emparellar rexistros relacionais locais con "
+"remotos. Para cada rexistro relacionado o valor debe ser o mesmo"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__remote_identifier_field
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__remote_identifier_field
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line_mixin__remote_identifier_field
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__remote_identifier_field
+msgid ""
+"Identifier field to match remote related records with local ones. For each "
+"relared record the field value must be equal"
+msgstr ""
+"Campo identificador para emparellar rexistros relacionais remotos con "
+"locais. Para cada rexistro relacionado o valor debe ser o mesmo"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template__is_many2one_template
+msgid "Is Many2One Template"
+msgstr "É un modelo One2Many"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__migration_lang
+msgid "Language"
+msgstr "Idioma"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log____last_update
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field____last_update
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_record____last_update
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template____last_update
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line____last_update
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard____last_update
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line____last_update
+msgid "Last Modified on"
+msgstr "Última modificación o"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__write_uid
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__write_uid
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_record__write_uid
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template__write_uid
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__write_uid
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__write_uid
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__write_date
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__write_date
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_record__write_date
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template__write_date
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__write_date
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__write_date
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__write_date
+msgid "Last Updated on"
+msgstr "Última actualización o"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__local_identifier_field_id
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__local_identifier_field_id
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line_mixin__local_identifier_field_id
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__local_identifier_field_id
+msgid "Local Record Identifier Field"
+msgstr "Campo identificador de rexistro local"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__local_target_field_id
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__local_target_field_id
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line_mixin__local_target_field_id
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__local_target_field_id
+msgid "Local Target Field"
+msgstr "Campo destino local"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__local_target_model_id
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template__local_target_model_id
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_mixin__local_target_model_id
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__local_target_model_id
+msgid "Local Target Model"
+msgstr "Modelo destino local"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__log_id
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_record__log_id
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__log_id
+msgid "Log"
+msgstr "Rexistrar"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__manual_id_mappings
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__manual_id_mappings
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line_mixin__manual_id_mappings
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__manual_id_mappings
+msgid "Manual Id Mappings"
+msgstr "Correspondencias manuais de ID"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_log_field__relational_migration_method__map_ids
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_template_line__relational_migration_method__map_ids
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_template_line_mixin__relational_migration_method__map_ids
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_wizard_line__relational_migration_method__map_ids
+msgid "Map Ids"
+msgstr "Asociar ID"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template__is_many2one_template
+msgid ""
+"Mark this only if the template will be used inside other template to create "
+"a related record"
+msgstr ""
+"Marcar só se o modelo se vai usar dentro doutro modelo para crear un "
+"rexistro relacionado"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_log_field__relational_migration_method__match_keys
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_template_line__relational_migration_method__match_keys
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_template_line_mixin__relational_migration_method__match_keys
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_wizard_line__relational_migration_method__match_keys
+msgid "Match Keys"
+msgstr "Emparellar claves"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__record_limit
+msgid "Maximun number of records to migrate in the transference event"
+msgstr "O número máximo de rexistros que se migrarán na transferencia"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__migrate_archived
+msgid "Migrate Archived"
+msgstr "Migrar arquivados"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__migration_type
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__migration_type
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line_mixin__migration_type
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__migration_type
+msgid "Migration Type"
+msgstr "Tipo de migración"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_log_record__error_type__missing_error
+msgid "Missing Record"
+msgstr "Rexistro faltante"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__model
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__model
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line_mixin__model
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__model
+msgid "Model"
+msgstr "Modelo"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model,name:odoo_2_odoo_data_transfer.model_odoo_data_transfer_template
+msgid "Model and field mappings for a data transfer between Odoos"
+msgstr ""
+"Correspondencias de modelo e campos para unha transferencia de datos entre "
+"Odoos"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__local_target_model_id
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template__local_target_model_id
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_mixin__local_target_model_id
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__local_target_model_id
+msgid "Model of the current Odoo where the records will be created / updated"
+msgstr "Modelo do Odoo actual onde se crearán / actualizarán os rexistros"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__remote_source_model_name
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template__remote_source_model_name
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_mixin__remote_source_model_name
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__remote_source_model_name
+msgid "Model of the remote Odoo whose records will be transfered"
+msgstr "Modelo do Odoo remoto cuxos rexistros se transferirán"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model,name:odoo_2_odoo_data_transfer.model_ir_model
+msgid "Models"
+msgstr "Modelos"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template__name
+msgid "Name"
+msgstr "Nome"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_wizard__state__new
+msgid "New"
+msgstr "Novo"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_log_field__migration_type__normal
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_template_line__migration_type__normal
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_template_line_mixin__migration_type__normal
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_wizard_line__migration_type__normal
+msgid "Normal"
+msgstr "Normal"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.ui.menu,name:odoo_2_odoo_data_transfer.odoo_data_transfer_menu
+msgid "Odoo Data Transfer"
+msgstr "Transferencia de datos de Odoo"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.actions.act_window,name:odoo_2_odoo_data_transfer.odoo_data_transfer_log_action
+#: model:ir.ui.menu,name:odoo_2_odoo_data_transfer.odoo_data_transfer_log_submenu
+msgid "Odoo Data Transfer Logs"
+msgstr "Rexistro de transferencia de datos de Odoo"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.actions.act_window,name:odoo_2_odoo_data_transfer.odoo_data_transfer_template_action
+#: model:ir.ui.menu,name:odoo_2_odoo_data_transfer.odoo_data_transfer_template_submenu
+msgid "Odoo Data Transfer Templates"
+msgstr "Modelo de transferencia de datos de Odoo"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.actions.act_window,name:odoo_2_odoo_data_transfer.odoo_data_transfer_wizard_action
+#: model:ir.ui.menu,name:odoo_2_odoo_data_transfer.odoo_data_transfer_wizard_submenu
+msgid "Odoo Data Transfer Wizard"
+msgstr "Asistente de transferencia de datos de Odoo"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_log_record__error_type__ok
+msgid "Ok"
+msgstr "Aceptar"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_log_field__migration_type__one2many
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_template_line__migration_type__one2many
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_template_line_mixin__migration_type__one2many
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_wizard_line__migration_type__one2many
+msgid "One2Many"
+msgstr "One2Many"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__one2many_template_id
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__one2many_template_id
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line_mixin__one2many_template_id
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__one2many_template_id
+msgid "One2Many Template"
+msgstr "Modelo One2Many"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_log_record__error_type__other_error
+msgid "Other Error"
+msgstr "Outro erro"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__record_limit
+msgid "Record Limit"
+msgstr "Límite de rexistros"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__record_pack_number
+msgid "Record Pack Number"
+msgstr "Número de rexistros por paquete"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__record_total_counter
+msgid "Record Total Counter"
+msgstr "Contador de rexistros totais"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model,name:odoo_2_odoo_data_transfer.model_odoo_data_transfer_log_record
+msgid "Record transference log"
+msgstr "Rexistro da transferencia de rexistros"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__missing_error_record_ids
+#: model_terms:ir.ui.view,arch_db:odoo_2_odoo_data_transfer.odoo_data_transfer_log_form
+msgid "Records with Missing Errors"
+msgstr "Rexistros con erros de datos faltantes"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__other_error_record_ids
+#: model_terms:ir.ui.view,arch_db:odoo_2_odoo_data_transfer.odoo_data_transfer_log_form
+msgid "Records with other errors"
+msgstr "Rexistros con outros erros"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__related_model
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__related_model
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line_mixin__related_model
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__related_model
+msgid "Related Model"
+msgstr "Modelo relacionado"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_log_field__migration_type__relational
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_template_line__migration_type__relational
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_template_line_mixin__migration_type__relational
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_wizard_line__migration_type__relational
+msgid "Relational"
+msgstr "Relacional"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__relational_migration_method
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__relational_migration_method
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line_mixin__relational_migration_method
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__relational_migration_method
+msgid "Relational Migration Method"
+msgstr "Método de migración relacional"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_record__remote_id
+msgid "Remote Record Id"
+msgstr "ID de rexistro remoto"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__remote_identifier_field
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__remote_identifier_field
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line_mixin__remote_identifier_field
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__remote_identifier_field
+msgid "Remote Record Identifier Field"
+msgstr "Campo identificador de rexistro remoto"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__remote_source_field
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__remote_source_field
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line_mixin__remote_source_field
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__remote_source_field
+msgid "Remote Source Field"
+msgstr "Campo orixe remoto"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__remote_source_model_name
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template__remote_source_model_name
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_mixin__remote_source_model_name
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__remote_source_model_name
+msgid "Remote Source Model"
+msgstr "Modelo orixe remoto"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__skip_relational_errors
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__skip_relational_errors
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line_mixin__skip_relational_errors
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__skip_relational_errors
+msgid "Skip Relational Errors"
+msgstr "Saltar erros relacionais"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__state
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__state
+msgid "State"
+msgstr "Estado"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line__transfer_id
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard_line__transfer_id
+msgid "Template"
+msgstr "Modelo"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template__transfer_line_ids
+msgid "Template Lines"
+msgstr "Liñas de modelo"
+
+#. module: odoo_2_odoo_data_transfer
+#. odoo-python
+#: code:addons/odoo_2_odoo_data_transfer/models/odoo_data_transfer_template_mixin.py:0
+#, python-format
+msgid "The '{}' model does not exist in the remote Odoo"
+msgstr "O modelo '{}' non existe no Odoo remoto"
+
+#. module: odoo_2_odoo_data_transfer
+#. odoo-python
+#: code:addons/odoo_2_odoo_data_transfer/models/odoo_data_transfer_template_line.py:0
+#, python-format
+msgid "The associated template lines can not be associated to more templates"
+msgstr "Os modelos xa asociados non se poden asociar a máis modelos"
+
+#. module: odoo_2_odoo_data_transfer
+#. odoo-python
+#: code:addons/odoo_2_odoo_data_transfer/models/odoo_data_transfer_template.py:0
+#, python-format
+msgid "The domain is bad formed: {}"
+msgstr "O dominio está mal formado: {}"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log_field__transfer_id
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_line_mixin__transfer_id
+msgid "Transfer"
+msgstr "Traslado"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__transfer_line_ids
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_template_mixin__transfer_line_ids
+msgid "Transfer Lines"
+msgstr "Liñas de transferencia"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__transfered_records_counter
+msgid "Transfer Records"
+msgstr "Rexistros de transferencia"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_log__state__transfered
+msgid "Transfered"
+msgstr "Transferido"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__transfered_field_ids
+msgid "Transfered Field"
+msgstr "Campo transferido"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__transfered_records_ids
+#: model_terms:ir.ui.view,arch_db:odoo_2_odoo_data_transfer.odoo_data_transfer_log_form
+msgid "Transfered Records"
+msgstr "Rexistros transferidos"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_log__state__transfered_error
+msgid "Transfered with Errors"
+msgstr "Transferido con erros"
+
+#. module: odoo_2_odoo_data_transfer
+#: model_terms:ir.ui.view,arch_db:odoo_2_odoo_data_transfer.odoo_data_transfer_wizard_form
+msgid "Transference Fields"
+msgstr "Campos transferidos"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__transfer_line_ids
+msgid "Transference Lines"
+msgstr "Liñas de transferencia"
+
+#. module: odoo_2_odoo_data_transfer
+#. odoo-python
+#: code:addons/odoo_2_odoo_data_transfer/models/odoo_data_transfer_log.py:0
+#: code:addons/odoo_2_odoo_data_transfer/wizards/odoo_data_transfer_wizard.py:0
+#, python-format
+msgid "Transference Log"
+msgstr "Rexistro de transferencia"
+
+#. module: odoo_2_odoo_data_transfer
+#. odoo-python
+#: code:addons/odoo_2_odoo_data_transfer/models/odoo_data_transfer_template_mixin.py:0
+#, python-format
+msgid ""
+"Type incompatibility with remote Odoo field: '{fname} ({ftype})', and local field: '{lfname} ({lftype})'\n"
+"\n"
+msgstr ""
+"Incompatibilidade de tipos co campo '{fname} ({ftype})' do Odoo remoto, e co campo local: '{lfname} ({lftype})'\n"
+"\n"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_log__url
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__url
+msgid "Url"
+msgstr "URL"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,help:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__migration_lang
+msgid "Useful when migrating translated fields"
+msgstr "Útil ao migrar campos traducibles"
+
+#. module: odoo_2_odoo_data_transfer
+#: model_terms:ir.ui.view,arch_db:odoo_2_odoo_data_transfer.odoo_data_transfer_wizard_form
+msgid "Validate"
+msgstr "Validar"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields.selection,name:odoo_2_odoo_data_transfer.selection__odoo_data_transfer_wizard__state__validated
+msgid "Validated"
+msgstr "Validada"
+
+#. module: odoo_2_odoo_data_transfer
+#: model:ir.model.fields,field_description:odoo_2_odoo_data_transfer.field_odoo_data_transfer_wizard__warn_msg
+msgid "Warn Msg"
+msgstr "Mensaxe de aviso"

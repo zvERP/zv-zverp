@@ -1,0 +1,89 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: account_lock\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: account_lock
+#. odoo-python
+#: code:addons/account_lock/models/res_company.py:0
+#, python-format
+msgid ""
+"Any new All Users Lock Date must be posterior (or equal) to the previous "
+"one."
+msgstr ""
+"Calquera nova data de bloqueo para todos os usuarios debe ser posterior (ou "
+"igual) á anterior."
+
+#. module: account_lock
+#: model:ir.model,name:account_lock.model_res_company
+msgid "Companies"
+msgstr "Empresas"
+
+#. module: account_lock
+#. odoo-python
+#: code:addons/account_lock/models/res_company.py:0
+#, python-format
+msgid "The lock date for accountants is irreversible and can't be removed."
+msgstr ""
+"A data de bloqueo para os asesores fiscais é irreversible e non se pode "
+"eliminar."
+
+#. module: account_lock
+#. odoo-python
+#: code:addons/account_lock/models/res_company.py:0
+#, python-format
+msgid "The new tax lock date must be set after the previous lock date."
+msgstr ""
+"A nova data de bloqueo para o imposto debe fixarse despois da data de "
+"bloqueo anterior."
+
+#. module: account_lock
+#. odoo-python
+#: code:addons/account_lock/models/res_company.py:0
+#, python-format
+msgid "The tax lock date is irreversible and can't be removed."
+msgstr "A data de bloqueo do imposto é irreversible e non se pode eliminar."
+
+#. module: account_lock
+#. odoo-python
+#: code:addons/account_lock/models/res_company.py:0
+#, python-format
+msgid ""
+"You cannot lock a period that has not yet ended. Therefore, the All Users "
+"Lock Date must be anterior (or equal) to the last day of the previous month."
+msgstr ""
+"Non pode bloquear un período que aínda non finalizou. Por tanto, a data de "
+"bloqueo de todos os usuarios debe ser anterior (ou igual) ao último día do "
+"mes anterior."
+
+#. module: account_lock
+#. odoo-python
+#: code:addons/account_lock/models/res_company.py:0
+#, python-format
+msgid ""
+"You cannot lock a period that has not yet ended. Therefore, the tax lock "
+"date must be anterior (or equal) to the last day of the previous month."
+msgstr ""
+"Non pode bloquear un período que aínda non finalizou. Por tanto, a data de "
+"bloqueo de impostos debe ser anterior (ou igual) ao último día do mes "
+"anterior."
+
+#. module: account_lock
+#. odoo-python
+#: code:addons/account_lock/models/res_company.py:0
+#, python-format
+msgid ""
+"You cannot set stricter restrictions on accountants than on users. "
+"Therefore, the All Users Lock Date must be anterior (or equal) to the "
+"Invoice/Bills Lock Date."
+msgstr ""
+"Non pode establecer restricións máis estritas para os asesores fiscais que "
+"para os usuarios. Por tanto, a data de bloqueo de todos os usuarios debe ser"
+" anterior (ou igual) ás datas de bloqueo das facturas."

@@ -1,0 +1,139 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: purchase_product_matrix\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: purchase_product_matrix
+#: model:ir.model.fields,field_description:purchase_product_matrix.field_purchase_order_line__product_template_attribute_value_ids
+msgid "Attribute Values"
+msgstr "Valores de atributo"
+
+#. module: purchase_product_matrix
+#. odoo-javascript
+#: code:addons/purchase_product_matrix/static/src/js/purchase_product_field.js:0
+#, python-format
+msgid "Choose Product Variants"
+msgstr "Seleccione variantes de produto"
+
+#. module: purchase_product_matrix
+#. odoo-javascript
+#: code:addons/purchase_product_matrix/static/src/js/purchase_product_field.js:0
+#, python-format
+msgid "Close"
+msgstr "Pechar"
+
+#. module: purchase_product_matrix
+#. odoo-javascript
+#: code:addons/purchase_product_matrix/static/src/js/purchase_product_field.js:0
+#, python-format
+msgid "Confirm"
+msgstr "Confirmar"
+
+#. module: purchase_product_matrix
+#. odoo-javascript
+#: code:addons/purchase_product_matrix/static/src/js/purchase_product_field.js:0
+#, python-format
+msgid "Edit Configuration"
+msgstr "Editar configuración"
+
+#. module: purchase_product_matrix
+#: model:ir.model.fields,field_description:purchase_product_matrix.field_purchase_order__grid
+msgid "Grid"
+msgstr "Cuadrícula"
+
+#. module: purchase_product_matrix
+#: model:ir.model.fields,field_description:purchase_product_matrix.field_purchase_order__grid_product_tmpl_id
+msgid "Grid Product Tmpl"
+msgstr "Modelo de cuadrícula do produto"
+
+#. module: purchase_product_matrix
+#: model:ir.model.fields,field_description:purchase_product_matrix.field_purchase_order__grid_update
+msgid "Grid Update"
+msgstr "Actualización da cuadrícula"
+
+#. module: purchase_product_matrix
+#: model:ir.model.fields,help:purchase_product_matrix.field_purchase_order__report_grids
+msgid ""
+"If set, the matrix of configurable products will be shown on the report of "
+"this order."
+msgstr ""
+"Se se establece, a matriz de produtos configurables mostrarase no informe "
+"deste pedido."
+
+#. module: purchase_product_matrix
+#: model:ir.model.fields,field_description:purchase_product_matrix.field_purchase_order_line__is_configurable_product
+msgid "Is the product configurable?"
+msgstr "O produto é configurable?"
+
+#. module: purchase_product_matrix
+#: model:ir.model.fields,field_description:purchase_product_matrix.field_purchase_order__report_grids
+msgid "Print Variant Grids"
+msgstr "Imprimir cuadrículas de variantes"
+
+#. module: purchase_product_matrix
+#: model_terms:ir.ui.view,arch_db:purchase_product_matrix.purchase_order_form_matrix
+msgid "Product"
+msgstr "Produto"
+
+#. module: purchase_product_matrix
+#: model:ir.model.fields,field_description:purchase_product_matrix.field_purchase_order_line__product_template_id
+msgid "Product Template"
+msgstr "Modelo de produto"
+
+#. module: purchase_product_matrix
+#: model_terms:ir.ui.view,arch_db:purchase_product_matrix.purchase_order_form_matrix
+msgid "Product Variant"
+msgstr "Variante de produto"
+
+#. module: purchase_product_matrix
+#: model:ir.model.fields,field_description:purchase_product_matrix.field_purchase_order_line__product_no_variant_attribute_value_ids
+msgid "Product attribute values that do not create variants"
+msgstr "Valores de atributos do produto que non crean variantes"
+
+#. module: purchase_product_matrix
+#: model:ir.model,name:purchase_product_matrix.model_purchase_order
+msgid "Purchase Order"
+msgstr "Pedido de compra"
+
+#. module: purchase_product_matrix
+#: model:ir.model,name:purchase_product_matrix.model_purchase_order_line
+msgid "Purchase Order Line"
+msgstr "Liña de pedido de compra"
+
+#. module: purchase_product_matrix
+#: model:ir.model.fields,help:purchase_product_matrix.field_purchase_order__grid_product_tmpl_id
+msgid "Technical field for product_matrix functionalities."
+msgstr "Campo técnico para as funcionalidades de product_matrix."
+
+#. module: purchase_product_matrix
+#: model:ir.model.fields,help:purchase_product_matrix.field_purchase_order__grid
+msgid ""
+"Technical storage of grid. \n"
+"If grid_update, will be loaded on the PO. \n"
+"If not, represents the matrix to open."
+msgstr ""
+"Almacenamento técnico da cuadrícula.\n"
+"Se grid_update, cargarase no pedido de compra.\n"
+"Se non, representa a matriz que se vai abrir."
+
+#. module: purchase_product_matrix
+#: model:ir.model.fields,help:purchase_product_matrix.field_purchase_order__grid_update
+msgid "Whether the grid field contains a new matrix to apply or not."
+msgstr "Se o campo de cuadrícula contén unha nova matriz para aplicar ou non."
+
+#. module: purchase_product_matrix
+#. odoo-python
+#: code:addons/purchase_product_matrix/models/purchase.py:0
+#, python-format
+msgid ""
+"You cannot change the quantity of a product present in multiple purchase "
+"lines."
+msgstr ""
+"Non pode cambiar a cantidade dun produto presente en varias liñas de compra."
