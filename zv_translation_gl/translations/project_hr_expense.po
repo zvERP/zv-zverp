@@ -1,0 +1,29 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: project_hr_expense\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: project_hr_expense
+#: model:ir.model.fields,field_description:project_hr_expense.field_project_project__expenses_count
+msgid "# Expenses"
+msgstr "# Gastos"
+
+#. module: project_hr_expense
+#. odoo-python
+#: code:addons/project_hr_expense/models/project.py:0
+#: code:addons/project_hr_expense/models/project.py:0
+#, python-format
+msgid "Expenses"
+msgstr "Gastos"
+
+#. module: project_hr_expense
+#: model:ir.model,name:project_hr_expense.model_project_project
+msgid "Project"
+msgstr "Proxecto"

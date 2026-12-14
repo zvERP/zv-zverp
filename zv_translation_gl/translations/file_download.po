@@ -1,0 +1,57 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: file_download\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: file_download
+#: model_terms:ir.ui.view,arch_db:file_download.wizard_file_download
+msgid "Close"
+msgstr "Pechar"
+
+#. module: file_download
+#: model:ir.model.fields,field_description:file_download.field_file_download_model__comments
+#: model_terms:ir.ui.view,arch_db:file_download.wizard_file_download
+msgid "Comments"
+msgstr "Comentarios"
+
+#. module: file_download
+#: model_terms:ir.ui.view,arch_db:file_download.wizard_file_download
+msgid "Download File"
+msgstr "Descargar ficheiro"
+
+#. module: file_download
+#: model:ir.actions.act_window,name:file_download.action_wizard_lang_export
+msgid "Download File Action"
+msgstr "Descargar acción de ficheiro"
+
+#. module: file_download
+#: model:ir.model.fields,field_description:file_download.field_file_download_model__data
+msgid "File"
+msgstr "Ficheiro"
+
+#. module: file_download
+#: model_terms:ir.ui.view,arch_db:file_download.wizard_file_download
+msgid "File Complete"
+msgstr "Ficheiro completo"
+
+#. module: file_download
+#: model:ir.model.fields,field_description:file_download.field_file_download_model__name
+msgid "File name"
+msgstr "Nome do ficheiro"
+
+#. module: file_download
+#: model_terms:ir.ui.view,arch_db:file_download.wizard_file_download
+msgid "Here is the  file:"
+msgstr "Aquí está o ficheiro:"
+
+#. module: file_download
+#: model:ir.model,name:file_download.model_file_download_model
+msgid "file.download.model"
+msgstr "file.download.model"

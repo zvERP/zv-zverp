@@ -1,0 +1,46 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: project_mrp\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: project_mrp
+#. odoo-python
+#: code:addons/project_mrp/models/project.py:0
+#, python-format
+msgid "Bills of Materials"
+msgstr "Listas de materiais"
+
+#. module: project_mrp
+#: model:ir.model.fields,field_description:project_mrp.field_project_project__bom_count
+msgid "BoM Count"
+msgstr "Número de LdM"
+
+#. module: project_mrp
+#. odoo-python
+#: code:addons/project_mrp/models/project.py:0
+#: code:addons/project_mrp/models/project.py:0
+#, python-format
+msgid "Manufacturing Orders"
+msgstr "Ordes de fabricación"
+
+#. module: project_mrp
+#: model:ir.model.fields,field_description:project_mrp.field_project_project__production_count
+msgid "Manufacturing Orders Count"
+msgstr "Número de ordes de fabricación"
+
+#. module: project_mrp
+#: model:ir.model,name:project_mrp.model_project_project
+msgid "Project"
+msgstr "Proxecto"
+
+#. module: project_mrp
+#: model:ir.model.fields,field_description:project_mrp.field_project_project__workorder_count
+msgid "Work Order Count"
+msgstr "Número de ordes de traballo"

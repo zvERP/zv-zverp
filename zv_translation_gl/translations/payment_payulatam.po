@@ -1,0 +1,116 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: payment_payulatam\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: payment_payulatam
+#: model:ir.model.fields,field_description:payment_payulatam.field_payment_provider__code
+msgid "Code"
+msgstr "Código"
+
+#. module: payment_payulatam
+#: model:payment.provider,display_as:payment_payulatam.payment_provider_payulatam
+msgid "Credit Card (powered by PayU Latam)"
+msgstr "Tarxeta de crédito (con tecnoloxía de PayU Latam)"
+
+#. module: payment_payulatam
+#. odoo-python
+#: code:addons/payment_payulatam/models/payment_transaction.py:0
+#, python-format
+msgid "Invalid payment status."
+msgstr "Estado do pagamento non válido."
+
+#. module: payment_payulatam
+#. odoo-python
+#: code:addons/payment_payulatam/models/payment_transaction.py:0
+#, python-format
+msgid "No transaction found matching reference %s."
+msgstr "Non se atopou ningunha transacción que coincida coa referencia %s."
+
+#. module: payment_payulatam
+#: model:ir.model.fields.selection,name:payment_payulatam.selection__payment_provider__code__payulatam
+#: model:payment.provider,name:payment_payulatam.payment_provider_payulatam
+msgid "PayU Latam"
+msgstr "PayU Latam"
+
+#. module: payment_payulatam
+#: model:ir.model.fields,field_description:payment_payulatam.field_payment_provider__payulatam_api_key
+msgid "PayU Latam API Key"
+msgstr "Clave da API de PayU Latam"
+
+#. module: payment_payulatam
+#: model:ir.model.fields,field_description:payment_payulatam.field_payment_provider__payulatam_account_id
+msgid "PayU Latam Account ID"
+msgstr "ID de conta de PayU Latam"
+
+#. module: payment_payulatam
+#: model:ir.model.fields,field_description:payment_payulatam.field_payment_provider__payulatam_merchant_id
+msgid "PayU Latam Merchant ID"
+msgstr "ID de comerciante de PayU Latam"
+
+#. module: payment_payulatam
+#: model:ir.model,name:payment_payulatam.model_payment_provider
+msgid "Payment Provider"
+msgstr "Provedor de pagamento"
+
+#. module: payment_payulatam
+#: model:ir.model,name:payment_payulatam.model_payment_transaction
+msgid "Payment Transaction"
+msgstr "Transacción de pagamento"
+
+#. module: payment_payulatam
+#: model:ir.model.fields,help:payment_payulatam.field_payment_provider__payulatam_merchant_id
+msgid "The ID solely used to identify the account with PayULatam"
+msgstr "O ID usado unicamente para identificar a conta con PayULatam"
+
+#. module: payment_payulatam
+#: model:ir.model.fields,help:payment_payulatam.field_payment_provider__payulatam_account_id
+msgid ""
+"The ID solely used to identify the country-dependent shop with PayULatam"
+msgstr ""
+"O ID usado unicamente para identificar a tenda dependente do país con "
+"PayULatam"
+
+#. module: payment_payulatam
+#: model:ir.model.fields,help:payment_payulatam.field_payment_provider__code
+msgid "The technical code of this payment provider."
+msgstr "O código técnico deste provedor de pagamento."
+
+#. module: payment_payulatam
+#: model_terms:ir.ui.view,arch_db:payment_payulatam.payment_provider_form
+msgid ""
+"This provider is deprecated.\n"
+"                    Consider disabling it and moving to <strong>Mercado Pago</strong>."
+msgstr ""
+"Este provedor está obsoleto.\n"
+"                    Considere desactivalo e pasar a <strong>Mercado Pago</strong>."
+
+#. module: payment_payulatam
+#: model_terms:payment.provider,auth_msg:payment_payulatam.payment_provider_payulatam
+msgid "Your payment has been authorized."
+msgstr "O seu pagamento foi autorizado."
+
+#. module: payment_payulatam
+#: model_terms:payment.provider,cancel_msg:payment_payulatam.payment_provider_payulatam
+msgid "Your payment has been cancelled."
+msgstr "O seu pagamento foi cancelado."
+
+#. module: payment_payulatam
+#: model_terms:payment.provider,pending_msg:payment_payulatam.payment_provider_payulatam
+msgid ""
+"Your payment has been successfully processed but is waiting for approval."
+msgstr ""
+"O seu pagamento foi procesado con éxito pero está á espera da súa "
+"aprobación."
+
+#. module: payment_payulatam
+#: model_terms:payment.provider,done_msg:payment_payulatam.payment_provider_payulatam
+msgid "Your payment has been successfully processed. Thank you!"
+msgstr "O seu pagamento procesouse correctamente. Grazas!"

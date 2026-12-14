@@ -1,0 +1,1429 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: account_peppol\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0002
+msgid ""
+"0002 - System Information et Repertoire des Entreprise et des "
+"Etablissements: SIRENE"
+msgstr ""
+"0002 - Información do sistema e repertorio de empresas e establecementos: "
+"SIRENE"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0007
+msgid "0007 - Organisationsnummer (Swedish legal entities)"
+msgstr "0007 - Organisationsnummer (entidades legais suecas)"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0009
+msgid "0009 - SIRET-CODE"
+msgstr "0009 - SIRET-CODE"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0037
+msgid "0037 - LY-tunnus"
+msgstr "0037 - LY-tunnus"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0060
+msgid "0060 - Data Universal Numbering System (D-U-N-S Number)"
+msgstr "0060 - Data Universal Numbering System (número D-U-N-S)"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0088
+msgid "0088 - EAN Location Code"
+msgstr "0088 - Código de localización EAN"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0096
+msgid "0096 - DANISH CHAMBER OF COMMERCE Scheme (EDIRA compliant)"
+msgstr ""
+"0096 - Esquema da Cámara de Comercio Dinamarquesa (conforme con EDIRA)"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0097
+msgid "0097 - FTI - Ediforum Italia, (EDIRA compliant)"
+msgstr "0097 - FTI - Ediforum Italia, (conforme con EDIRA)"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0106
+msgid ""
+"0106 - Association of Chambers of Commerce and Industry in the Netherlands, "
+"(EDIRA compliant)"
+msgstr ""
+"0106 - Asociación de Cámaras de Comercio e Industria dos Países Baixos, "
+"(conforme con EDIRA)"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0130
+msgid "0130 - Directorates of the European Commission"
+msgstr "0130 - Direccións da Comisión Europea"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0135
+msgid "0135 - SIA Object Identifiers"
+msgstr "0135 - Identificadores de obxecto SIA"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0142
+msgid "0142 - SECETI Object Identifiers"
+msgstr "0142 - Identificadores de obxecto SECETI"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0151
+msgid "0151 - Australian Business Number (ABN) Scheme"
+msgstr "0151 - Esquema do Número de Empresa Australiano (ABN)"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0183
+msgid "0183 - Swiss Unique Business Identification Number (UIDB)"
+msgstr "0183 - Número de identificación único de empresa suízo (UIDB)"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0184
+msgid "0184 - DIGSTORG"
+msgstr "0184 - DIGSTORG"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0188
+msgid "0188 - Corporate Number of The Social Security and Tax Number System"
+msgstr ""
+"0188 - Número corporativo do Sistema de Números da Seguridade Social e "
+"Fiscais"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0190
+msgid "0190 - Dutch Originator's Identification Number"
+msgstr "0190 - Número de identificación do emisor neerlandés"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0191
+msgid ""
+"0191 - Centre of Registers and Information Systems of the Ministry of "
+"Justice"
+msgstr ""
+"0191 - Centro de Rexistros e Sistemas de Información do Ministerio de "
+"Xustiza"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0192
+msgid "0192 - Enhetsregisteret ved Bronnoysundregisterne"
+msgstr "0192 - Enhetsregisteret ved Bronnoysundregisterne"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0193
+msgid "0193 - UBL.BE party identifier"
+msgstr "0193 - Identificador de parte UBL.BE"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0195
+msgid "0195 - Singapore UEN identifier"
+msgstr "0195 - Identificador UEN de Singapur"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0196
+msgid "0196 - Kennitala - Iceland legal id for individuals and legal entities"
+msgstr ""
+"0196 - Kennitala - identificación legal islandesa para persoas físicas e "
+"xurídicas"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0198
+msgid "0198 - ERSTORG"
+msgstr "0198 - ERSTORG"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0199
+msgid "0199 - Legal Entity Identifier (LEI)"
+msgstr "0199 - Identificador de entidade legal (LEI)"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0200
+msgid "0200 - Legal entity code (Lithuania)"
+msgstr "0200 - Código de entidade legal (Lituania)"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0201
+msgid "0201 - Codice Univoco Unità Organizzativa iPA"
+msgstr "0201 - Código único de unidade organizativa iPA"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0202
+msgid "0202 - Indirizzo di Posta Elettronica Certificata"
+msgstr "0202 - Enderezo de correo electrónico certificado"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0204
+msgid "0204 - Leitweg-ID"
+msgstr "0204 - Leitweg-ID"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0208
+msgid "0208 - Numero d'entreprise / ondernemingsnummer / Unternehmensnummer"
+msgstr "0208 - Numero d'entreprise / ondernemingsnummer / Unternehmensnummer"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0209
+msgid "0209 - GS1 identification keys"
+msgstr "0209 - Claves de identificación GS1"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0210
+msgid "0210 - CODICE FISCALE"
+msgstr "0210 - CODICE FISCALE"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0211
+msgid "0211 - PARTITA IVA"
+msgstr "0211 - PARTITA IVA"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0212
+msgid "0212 - Finnish Organization Identifier"
+msgstr "0212 - Identificador de organización finlandés"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0213
+msgid "0213 - Finnish Organization Value Add Tax Identifier"
+msgstr ""
+"0213 - Identificador do imposto sobre o valor engadido de organización "
+"finlandés"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0215
+msgid "0215 - Net service ID"
+msgstr "0215 - Identificador do servizo de rede"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0216
+msgid "0216 - OVTcode"
+msgstr "0216 - OVTcode"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0218
+msgid "0218 - Unified registration number (Latvia)"
+msgstr "0218 - Número de rexistro unificado (Letonia)"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0221
+msgid "0221 - The registered number of the qualified invoice issuer (Japan)"
+msgstr "0221 - Número de rexistro do emisor de facturas cualificado (Xapón)"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0225
+msgid "0225 - FRCTC Electronic Address (France)"
+msgstr "0225 - Enderezo electrónico FRCTC (Francia)"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0230
+msgid "0230 - National e-Invoicing Framework (Malaysia)"
+msgstr "0230 - Marco nacional de facturación electrónica (Malaisia)"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0235
+msgid "0235 - UAE Tax Identification Number (TIN)"
+msgstr "0235 - Número de identificación fiscal dos EAU (TIN)"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__0240
+msgid "0240 - Register of legal persons (France)"
+msgstr "0240 - Rexistro de persoas xurídicas (Francia)"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9901
+msgid "9901 - Danish Ministry of the Interior and Health"
+msgstr "9901 - Ministerio do Interior e de Sanidade de Dinamarca"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9910
+msgid "9910 - Hungary VAT number"
+msgstr "9910 - Número de IVE de Hungría"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9913
+msgid "9913 - Business Registers Network"
+msgstr "9913 - Rede de rexistros mercantís"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9914
+msgid "9914 - Österreichische Umsatzsteuer-Identifikationsnummer"
+msgstr "9914 - Österreichische Umsatzsteuer-Identifikationsnummer"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9915
+msgid "9915 - Österreichisches Verwaltungs bzw. Organisationskennzeichen"
+msgstr "9915 - Österreichisches Verwaltungs bzw. Organisationskennzeichen"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9918
+msgid ""
+"9918 - SOCIETY FOR WORLDWIDE INTERBANK FINANCIAL, TELECOMMUNICATION "
+"S.W.I.F.T"
+msgstr ""
+"9918 - SOCIEDADE MUNDIAL DE FINANZAS INTERBANCARIAS, TELECOMUNICACIÓNS "
+"S.W.I.F.T"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9919
+msgid "9919 - Kennziffer des Unternehmensregisters"
+msgstr "9919 - Kennziffer des Unternehmensregisters"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9920
+msgid "9920 - Agencia Española de Administración Tributaria"
+msgstr "9920 - Axencia Española de Administración Tributaria"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9922
+msgid "9922 - Andorra VAT number"
+msgstr "9922 - Número de IVE de Andorra"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9923
+msgid "9923 - Albania VAT number"
+msgstr "9923 - Número de IVE de Albania"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9924
+msgid "9924 - Bosnia and Herzegovina VAT number"
+msgstr "9924 - Número de IVE de Bosnia e Herzegovina"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9925
+msgid "9925 - Belgium VAT number"
+msgstr "9925 - Número de IVE de Bélxica"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9926
+msgid "9926 - Bulgaria VAT number"
+msgstr "9926 - Número de IVE de Bulgaria"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9927
+msgid "9927 - Switzerland VAT number"
+msgstr "9927 - Número de IVE de Suíza"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9928
+msgid "9928 - Cyprus VAT number"
+msgstr "9928 - Número de IVE de Chipre"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9929
+msgid "9929 - Czech Republic VAT number"
+msgstr "9929 - Número de IVE da República Checa"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9930
+msgid "9930 - Germany VAT number"
+msgstr "9930 - Número de IVE de Alemaña"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9931
+msgid "9931 - Estonia VAT number"
+msgstr "9931 - Número de IVE de Estonia"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9932
+msgid "9932 - United Kingdom VAT number"
+msgstr "9932 - Número de IVE do Reino Unido"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9933
+msgid "9933 - Greece VAT number"
+msgstr "9933 - Número de IVE de Grecia"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9934
+msgid "9934 - Croatia VAT number"
+msgstr "9934 - Número de IVE de Croacia"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9935
+msgid "9935 - Ireland VAT number"
+msgstr "9935 - Número de IVE de Irlanda"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9936
+msgid "9936 - Liechtenstein VAT number"
+msgstr "9936 - Número de IVE de Liechtenstein"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9937
+msgid "9937 - Lithuania VAT number"
+msgstr "9937 - Número de IVE de Lituania"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9938
+msgid "9938 - Luxemburg VAT number"
+msgstr "9938 - Número de IVE de Luxemburgo"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9939
+msgid "9939 - Latvia VAT number"
+msgstr "9939 - Número de IVE de Letonia"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9940
+msgid "9940 - Monaco VAT number"
+msgstr "9940 - Número de IVE de Mónaco"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9941
+msgid "9941 - Montenegro VAT number"
+msgstr "9941 - Número de IVE de Montenegro"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9942
+msgid "9942 - Macedonia, the former Yugoslav Republic of VAT number"
+msgstr ""
+"9942 - Número de IVE de Macedonia, a antiga República Iugoslava de Macedonia"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9943
+msgid "9943 - Malta VAT number"
+msgstr "9943 - Número de IVE de Malta"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9944
+msgid "9944 - Netherlands VAT number"
+msgstr "9944 - Número de IVE dos Países Baixos"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9945
+msgid "9945 - Poland VAT number"
+msgstr "9945 - Número de IVE de Polonia"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9946
+msgid "9946 - Portugal VAT number"
+msgstr "9946 - Número de IVE de Portugal"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9947
+msgid "9947 - Romania VAT number"
+msgstr "9947 - Número de IVE de Romanía"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9948
+msgid "9948 - Serbia VAT number"
+msgstr "9948 - Número de IVE de Serbia"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9949
+msgid "9949 - Slovenia VAT number"
+msgstr "9949 - Número de IVE de Eslovenia"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9950
+msgid "9950 - Slovakia VAT number"
+msgstr "9950 - Número de IVE de Eslovaquia"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9951
+msgid "9951 - San Marino VAT number"
+msgstr "9951 - Número de IVE de San Marino"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9952
+msgid "9952 - Türkiye VAT number"
+msgstr "9952 - Número de IVE de Turquía"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9953
+msgid "9953 - Holy See (Vatican City State) VAT number"
+msgstr "9953 - NIF da Santa Sé (Estado da Cidade do Vaticano)"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9955
+msgid "9955 - Swedish VAT number"
+msgstr "9955 - NIF sueco"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9957
+msgid "9957 - French VAT number"
+msgstr "9957 - NIF francés"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__9959
+msgid "9959 - Employer Identification Number (EIN, USA)"
+msgstr "9959 - Número de identificación do empregador (EIN, EUA)"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_config_settings_view_form
+msgid ""
+"<span attrs=\"{'invisible': [('account_peppol_edi_mode', '!=', 'prod')]}\">\n"
+"                                                    Validate Registration (Production)\n"
+"                                                </span>\n"
+"                                                <span attrs=\"{'invisible': [('account_peppol_edi_mode', '!=', 'test')]}\">\n"
+"                                                    Validate Registration (Test)\n"
+"                                                </span>\n"
+"                                                <span attrs=\"{'invisible': [('account_peppol_edi_mode', '!=', 'demo')]}\">\n"
+"                                                    Validate Registration (Demo)\n"
+"                                                </span>"
+msgstr ""
+"<span attrs=\"{'invisible': [('account_peppol_edi_mode', '!=', 'prod')]}\">\n"
+"                                                    Validar o rexistro (Produción)\n"
+"                                                </span>\n"
+"                                                <span attrs=\"{'invisible': [('account_peppol_edi_mode', '!=', 'test')]}\">\n"
+"                                                    Validar o rexistro (Probas)\n"
+"                                                </span>\n"
+"                                                <span attrs=\"{'invisible': [('account_peppol_edi_mode', '!=', 'demo')]}\">\n"
+"                                                    Validar o rexistro (Demostración)\n"
+"                                                </span>"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.account_peppol_view_move_form
+msgid ""
+"<span class=\"mx-1\" attrs=\"{'invisible': [('peppol_is_demo_uuid', '=', "
+"False)]}\"> (Demo)</span>"
+msgstr ""
+"<span class=\"mx-1\" attrs=\"{'invisible': [('peppol_is_demo_uuid', '=', "
+"False)]}\"> (Demo)</span>"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_config_settings_view_form
+msgid ""
+"<span class=\"o_form_label\">\n"
+"                                    Peppol Details\n"
+"                                </span>\n"
+"                                <span class=\"fa fa-lg fa-building-o\" title=\"Values set here are company-specific.\"/>"
+msgstr ""
+"<span class=\"o_form_label\">\n"
+"                                    Detalles de Peppol\n"
+"                                </span>\n"
+"                                <span class=\"fa fa-lg fa-building-o\" title=\"Os valores definidos aquí son específicos da empresa.\"/>"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_config_settings_view_form
+msgid ""
+"<span class=\"text-info\" attrs=\"{'invisible': [('account_peppol_edi_mode', '!=', 'demo')]}\"> (Demo)</span>\n"
+"                                        <span class=\"text-info\" attrs=\"{'invisible': [('account_peppol_edi_mode', '!=', 'test')]}\"> (Test)</span>"
+msgstr ""
+"<span class=\"text-info\" attrs=\"{'invisible': [('account_peppol_edi_mode', '!=', 'demo')]}\"> (Demo)</span>\n"
+"                                        <span class=\"text-info\" attrs=\"{'invisible': [('account_peppol_edi_mode', '!=', 'test')]}\"> (Proba)</span>"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_config_settings.py:0
+#, python-format
+msgid ""
+"A participant with these details has already been registered on the network."
+" If you have previously registered to a Peppol service, please deregister."
+msgstr ""
+"Xa hai un participante na rede rexistrado con estes datos. Se xa se "
+"rexistrou nun servizo Peppol, cancele o seu rexistro."
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_company.py:0
+#, python-format
+msgid "A purchase journal must be used to receive Peppol documents."
+msgstr "Debe utilizar un diario de compra para recibir documentos de Peppol."
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__an
+msgid "AN - O.F.T.P. (ODETTE File Transfer Protocol)"
+msgstr "AN - O.F.T.P. (Protocolo de transferencia de ficheiros ODETTE)"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__aq
+msgid "AQ - X.400 address for mail text"
+msgstr "AQ - Enderezo X.400 para o texto do correo"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__as
+msgid "AS - AS2 exchange"
+msgstr "AS - Intercambio AS2"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__au
+msgid "AU - File Transfer Protocol"
+msgstr "AU - Protocolo de transferencia de ficheiros"
+
+#. module: account_peppol
+#: model:ir.model,name:account_peppol.model_account_edi_proxy_client_user
+msgid "Account EDI proxy user"
+msgstr "Usuario do proxy da conta EDI"
+
+#. module: account_peppol
+#: model:ir.model,name:account_peppol.model_account_invoice_send
+msgid "Account Invoice Send"
+msgstr "Enviar factura"
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_res_config_settings__account_peppol_edi_mode
+msgid "Account Peppol Edi Mode"
+msgstr "Modo EDI de Peppol da conta"
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_account_invoice_send__account_peppol_edi_mode_info
+msgid "Account Peppol Edi Mode Info"
+msgstr "Información do modo EDI de Peppol da conta"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_company__account_peppol_proxy_state__active
+msgid "Active"
+msgstr "Activo"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_config_settings_view_form
+msgid "Application status:"
+msgstr "Estado da solicitude:"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__ubl_cii_format__ubl_bis3
+msgid "BIS Billing 3.0"
+msgstr "BIS Billing 3.0"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_config_settings_view_form
+msgid ""
+"By clicking the button below I accept that Odoo may process my e-invoices."
+msgstr ""
+"Ao premer no botón de abaixo, acepto que Odoo poida procesar as miñas "
+"facturas electrónicas."
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_config_settings.py:0
+#, python-format
+msgid "Can't cancel an active registration. Please deregister instead."
+msgstr "Non se pode cancelar un rexistro activo. Déao de baixa no seu lugar."
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_config_settings.py:0
+#, python-format
+msgid "Can't cancel registration with this status: %s"
+msgstr "Non se pode cancelar o rexistro con este estado: %s"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_config_settings.py:0
+#, python-format
+msgid "Can't deregister with this status: %s"
+msgstr "Non se pode dar de baixa con este estado: %s"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_config_settings_view_form
+msgid "Cancel registration"
+msgstr "Cancelar o rexistro"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__account_move__peppol_move_state__canceled
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_company__account_peppol_proxy_state__canceled
+msgid "Canceled"
+msgstr "Cancelado"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__account_peppol_verification_label__not_valid_format
+msgid "Cannot receive this format"
+msgstr "Non se pode recibir este formato"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_config_settings.py:0
+#, python-format
+msgid "Cannot register a user with a %s application"
+msgstr "Non se pode rexistrar un usuario cunha solicitude %s"
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_account_invoice_send__checkbox_send_peppol_readonly
+msgid "Checkbox Send Peppol Readonly"
+msgstr "Caixa de selección Enviar Peppol de só lectura"
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_res_partner__account_peppol_validity_last_check
+#: model:ir.model.fields,field_description:account_peppol.field_res_users__account_peppol_validity_last_check
+msgid "Checked on"
+msgstr "Comprobado o"
+
+#. module: account_peppol
+#: model:ir.model.fields,help:account_peppol.field_res_company__peppol_eas
+#: model:ir.model.fields,help:account_peppol.field_res_config_settings__account_peppol_eas
+#: model:ir.model.fields,help:account_peppol.field_res_partner__peppol_eas
+#: model:ir.model.fields,help:account_peppol.field_res_users__peppol_eas
+msgid ""
+"Code used to identify the Endpoint for BIS Billing 3.0 and its derivatives.\n"
+"             List available at https://docs.peppol.eu/poacc/billing/3.0/codelist/eas/"
+msgstr ""
+"O código que se utiliza para identificar o punto final para a facturación BIS 3.0 e as súas derivadas.\n"
+"             A lista está dispoñible en https://docs.peppol.eu/poacc/billing/3.0/codelist/eas/"
+
+#. module: account_peppol
+#: model:ir.model,name:account_peppol.model_res_company
+msgid "Companies"
+msgstr "Empresas"
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_account_invoice_send__company_id
+msgid "Company"
+msgstr "Empresa"
+
+#. module: account_peppol
+#: model:ir.model,name:account_peppol.model_res_config_settings
+msgid "Config Settings"
+msgstr "Axustes de configuración"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_config_settings.py:0
+#, python-format
+msgid "Connection error, please try again later."
+msgstr "Erro de conexión, inténteo de novo máis tarde."
+
+#. module: account_peppol
+#: model:ir.model,name:account_peppol.model_res_partner
+msgid "Contact"
+msgstr "Contacto"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_config_settings.py:0
+#, python-format
+msgid "Contact email and mobile number are required."
+msgstr ""
+"O correo electrónico de contacto e o número de móbil son obrigatorios."
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/wizard/account_invoice_send.py:0
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_config_settings__account_peppol_edi_mode__demo
+#, python-format
+msgid "Demo"
+msgstr "Demostración"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_config_settings_view_form
+msgid "Deregister from Peppol"
+msgstr "Dar de baixa de Peppol"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__account_move__peppol_move_state__done
+msgid "Done"
+msgstr "Feito"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_partner_view_search
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_partner_view_tree
+msgid "EDI Format"
+msgstr "Formato EDI"
+
+#. module: account_peppol
+#: model:ir.model,name:account_peppol.model_account_edi_format
+msgid "EDI format"
+msgstr "Formato EDI"
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_res_config_settings__account_peppol_edi_user
+msgid "EDI user"
+msgstr "Usuario EDI"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__peppol_eas__em
+msgid "EM - Electronic mail"
+msgstr "EM - Correo electrónico"
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_res_config_settings__account_peppol_edi_identification
+msgid "Edi Identification"
+msgstr "Identificación EDI"
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_account_invoice_send__enable_peppol
+msgid "Enable Peppol"
+msgstr "Activar Peppol"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__account_move__peppol_move_state__error
+msgid "Error"
+msgstr "Erro"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/account_edi_format.py:0
+#, python-format
+msgid ""
+"Errors occured while creating the Peppol EDI document (format: %s). The "
+"receiver might refuse it. %s"
+msgstr ""
+"Produciuse un erro ao crear o documento EDI de Peppol (formato: %s). Pode "
+"que o receptor o rexeite. %s"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.account_journal_dashboard_kanban_view
+msgid "Fetch Peppol invoice status"
+msgstr "Obter o estado das facturas de Peppol"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.account_journal_dashboard_kanban_view
+msgid "Fetch from Peppol"
+msgstr "Obter de Peppol"
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_res_partner__ubl_cii_format
+#: model:ir.model.fields,field_description:account_peppol.field_res_users__ubl_cii_format
+msgid "Format"
+msgstr "Formato"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_config_settings_view_form
+msgid ""
+"In demo mode sending and receiving invoices is simulated. There will be no "
+"communication with the Peppol network."
+msgstr ""
+"No modo de demostración, o envío e a recepción de facturas simúlanse. Non "
+"haberá comunicación coa rede de Peppol."
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_config_settings_view_form
+msgid "Incoming Invoices Journal"
+msgstr "Diario de facturas entrantes"
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_account_journal__is_peppol_journal
+msgid "Is journal used for Peppol invoices reception"
+msgstr "O diario úsase para a recepción de facturas de Peppol"
+
+#. module: account_peppol
+#: model:ir.model,name:account_peppol.model_account_journal
+msgid "Journal"
+msgstr "Diario"
+
+#. module: account_peppol
+#: model:ir.model,name:account_peppol.model_account_move
+msgid "Journal Entry"
+msgstr "Asento contable"
+
+#. module: account_peppol
+#: model:ir.model.fields,help:account_peppol.field_res_partner__account_peppol_validity_last_check
+#: model:ir.model.fields,help:account_peppol.field_res_users__account_peppol_validity_last_check
+msgid "Last Peppol endpoint verification"
+msgstr "Última verificación do punto de acceso de Peppol"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_config_settings__account_peppol_edi_mode__prod
+msgid "Live"
+msgstr "En directo"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_config_settings.py:0
+#: code:addons/account_peppol/models/res_config_settings.py:0
+#: code:addons/account_peppol/models/res_partner.py:0
+#, python-format
+msgid "Missing record 'account_peppol.edi_peppol' (Peppol Account EDI Format)"
+msgstr ""
+"Falta o rexistro 'account_peppol.edi_peppol' (formato EDI da conta de "
+"Peppol)"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_config_settings_view_form
+msgid "Mobile Number"
+msgstr "Número de móbil"
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_res_company__account_peppol_phone_number
+#: model:ir.model.fields,field_description:account_peppol.field_res_config_settings__account_peppol_phone_number
+msgid "Mobile number (for validation)"
+msgstr "Número de móbil (para a validación)"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__ubl_cii_format__nlcius
+msgid "NLCIUS"
+msgstr "NLCIUS"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/wizard/account_invoice_send.py:0
+#, python-format
+msgid ""
+"No Account EDI Proxy User found. Please check your company's Peppol "
+"configuration."
+msgstr ""
+"Non se atopou ningún usuario de proxy EDI da conta. Comprobe a configuración"
+" de Peppol da súa empresa."
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_company__account_peppol_proxy_state__not_registered
+msgid "Not registered"
+msgstr "Non rexistrado"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__account_peppol_verification_label__not_valid
+msgid "Not valid"
+msgstr "Non válido"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__account_peppol_verification_label__not_verified
+msgid "Not verified yet"
+msgstr "Aínda non verificado"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_config_settings_view_form
+msgid "PEPPOL Electronic Document Invoicing"
+msgstr "Facturación electrónica de documentos PEPPOL"
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_res_company__is_account_peppol_participant
+msgid "PEPPOL Participant"
+msgstr "Participante en PEPPOL"
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_res_company__peppol_purchase_journal_id
+#: model:ir.model.fields,field_description:account_peppol.field_res_config_settings__account_peppol_purchase_journal_id
+msgid "PEPPOL Purchase Journal"
+msgstr "Diario de compras PEPPOL"
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_res_partner__account_peppol_is_endpoint_valid
+#: model:ir.model.fields,field_description:account_peppol.field_res_users__account_peppol_is_endpoint_valid
+msgid "PEPPOL endpoint validity"
+msgstr "Validez do endpoint de PEPPOL"
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_account_bank_statement_line__peppol_message_uuid
+#: model:ir.model.fields,field_description:account_peppol.field_account_move__peppol_message_uuid
+#: model:ir.model.fields,field_description:account_peppol.field_account_payment__peppol_message_uuid
+msgid "PEPPOL message ID"
+msgstr "ID da mensaxe de PEPPOL"
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_account_bank_statement_line__peppol_move_state
+#: model:ir.model.fields,field_description:account_peppol.field_account_journal__account_peppol_proxy_state
+#: model:ir.model.fields,field_description:account_peppol.field_account_move__peppol_move_state
+#: model:ir.model.fields,field_description:account_peppol.field_account_payment__peppol_move_state
+#: model:ir.model.fields,field_description:account_peppol.field_res_company__account_peppol_proxy_state
+#: model:ir.model.fields,field_description:account_peppol.field_res_config_settings__account_peppol_proxy_state
+msgid "PEPPOL status"
+msgstr "Estado de PEPPOL"
+
+#. module: account_peppol
+#: model:ir.actions.server,name:account_peppol.ir_cron_peppol_get_new_documents_ir_actions_server
+#: model:ir.cron,cron_name:account_peppol.ir_cron_peppol_get_new_documents
+msgid "PEPPOL: retrieve new documents"
+msgstr "PEPPOL: recuperar novos documentos"
+
+#. module: account_peppol
+#: model:ir.actions.server,name:account_peppol.ir_cron_peppol_get_message_status_ir_actions_server
+#: model:ir.cron,cron_name:account_peppol.ir_cron_peppol_get_message_status
+msgid "PEPPOL: update message status"
+msgstr "PEPPOL: actualizar o estado da mensaxe"
+
+#. module: account_peppol
+#: model:ir.actions.server,name:account_peppol.ir_cron_peppol_get_participant_status_ir_actions_server
+#: model:ir.cron,cron_name:account_peppol.ir_cron_peppol_get_participant_status
+msgid "PEPPOL: update participant status"
+msgstr "PEPPOL: actualizar o estado do participante"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_company__account_peppol_proxy_state__pending
+msgid "Pending"
+msgstr "Pendente"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__account_move__peppol_move_state__processing
+msgid "Pending Reception"
+msgstr "Recepción pendente"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.view_partner_property_form
+msgid "Peppol"
+msgstr "Peppol"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_partner_view_tree
+msgid "Peppol EAS"
+msgstr "EAS de Peppol"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_partner.py:0
+#, python-format
+msgid ""
+"Peppol EAS code 9901 is deprecated. Please use a different Danish EAS code "
+"instead."
+msgstr ""
+"O código EAS 9901 de Peppol está obsoleto. Utilice no seu lugar un código "
+"EAS dinamarqués diferente."
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_partner.py:0
+#, python-format
+msgid "Peppol EAS code 9955 is deprecated. Please use 0007 instead."
+msgstr "O código EAS 9955 de Peppol está obsoleto. Utilice 0007 no seu lugar."
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_partner.py:0
+#, python-format
+msgid ""
+"Peppol EAS codes 0037, 0212, 0213, 0215 are deprecated. Please use 0216 "
+"instead."
+msgstr ""
+"Os códigos EAS 0037, 0212, 0213 e 0215 de Peppol están obsoletos. Utilice "
+"0216 no seu lugar."
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_res_company__peppol_endpoint
+#: model:ir.model.fields,field_description:account_peppol.field_res_config_settings__account_peppol_endpoint
+#: model:ir.model.fields,field_description:account_peppol.field_res_partner__peppol_endpoint
+#: model:ir.model.fields,field_description:account_peppol.field_res_users__peppol_endpoint
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_partner_view_tree
+msgid "Peppol Endpoint"
+msgstr "Punto de conexión Peppol"
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_account_invoice_send__peppol_invoice_ids
+msgid "Peppol Invoice"
+msgstr "Factura de Peppol"
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_account_bank_statement_line__peppol_is_demo_uuid
+#: model:ir.model.fields,field_description:account_peppol.field_account_move__peppol_is_demo_uuid
+#: model:ir.model.fields,field_description:account_peppol.field_account_payment__peppol_is_demo_uuid
+msgid "Peppol Is Demo Uuid"
+msgstr "UUID de demostración de Peppol"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.account_peppol_view_account_invoice_filter
+msgid "Peppol Ready"
+msgstr "Listo para Peppol"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/account_journal.py:0
+#, python-format
+msgid "Peppol Ready invoices"
+msgstr "Facturas listas para Peppol"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_partner_view_tree
+msgid "Peppol Validity"
+msgstr "Validez de Peppol"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/account_edi_proxy_user.py:0
+#, python-format
+msgid "Peppol document has been received successfully"
+msgstr "Recibiuse correctamente o documento de Peppol"
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_res_company__peppol_eas
+#: model:ir.model.fields,field_description:account_peppol.field_res_config_settings__account_peppol_eas
+#: model:ir.model.fields,field_description:account_peppol.field_res_partner__peppol_eas
+#: model:ir.model.fields,field_description:account_peppol.field_res_users__peppol_eas
+msgid "Peppol e-address (EAS)"
+msgstr "Enderezo electrónico de Peppol (EAS)"
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_res_partner__account_peppol_verification_label
+#: model:ir.model.fields,field_description:account_peppol.field_res_users__account_peppol_verification_label
+msgid "Peppol endpoint validity"
+msgstr "Validez do endpoint de Peppol"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/account_edi_proxy_user.py:0
+#: code:addons/account_peppol/models/account_edi_proxy_user.py:0
+#, python-format
+msgid "Peppol error: %s"
+msgstr "Erro de Peppol: %s"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.account_journal_dashboard_kanban_view
+msgid "Peppol ready invoices"
+msgstr "Facturas listas para Peppol"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.account_peppol_view_account_invoice_filter
+msgid "Peppol status"
+msgstr "Estado de Peppol"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/account_edi_proxy_user.py:0
+#, python-format
+msgid "Peppol status update: %s"
+msgstr "Actualización do estado de Peppol: %s"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/wizard/account_invoice_send.py:0
+#, python-format
+msgid "Please check that a Peppol document has been generated."
+msgstr "Comprobe que se xerou un documento de Peppol."
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_config_settings_view_form
+msgid ""
+"Please do not hesitate to contact our support if you need further "
+"assistance."
+msgstr "Non dubide en contactar co noso soporte se precisa máis axuda."
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_config_settings.py:0
+#, python-format
+msgid "Please enter a mobile number to verify your application."
+msgstr "Introduza un número de móbil para verificar a súa solicitude."
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_config_settings.py:0
+#, python-format
+msgid "Please enter a primary contact email to verify your application."
+msgstr ""
+"Introduza un correo electrónico de contacto principal para verificar a súa "
+"solicitude."
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_company.py:0
+#, python-format
+msgid ""
+"Please enter the mobile number in the correct international format.\n"
+"For example: +32123456789, where +32 is the country code.\n"
+"Currently, only European countries are supported."
+msgstr ""
+"Introduza o número de móbil no formato internacional correcto.\n"
+"Por exemplo: +32123456789, onde +32 é o código do país.\n"
+"Actualmente, só se admiten países europeos."
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/account_edi_format.py:0
+#, python-format
+msgid "Please fill in the EAS code and the Participant ID code."
+msgstr "Complete o código EAS e o código de identificación do participante."
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_company.py:0
+#, python-format
+msgid "Please install the phonenumbers library."
+msgstr "Instale a biblioteca de números de teléfono."
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/wizard/account_invoice_send.py:0
+#, python-format
+msgid "Please verify partner configuration in partner settings."
+msgstr "Verifique a configuración do contacto nos axustes do contacto."
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_res_company__account_peppol_contact_email
+#: model:ir.model.fields,field_description:account_peppol.field_res_config_settings__account_peppol_contact_email
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_config_settings_view_form
+msgid "Primary contact email"
+msgstr "Correo electrónico de contacto principal"
+
+#. module: account_peppol
+#: model:ir.model.fields,help:account_peppol.field_res_company__account_peppol_contact_email
+#: model:ir.model.fields,help:account_peppol.field_res_config_settings__account_peppol_contact_email
+msgid "Primary contact email for Peppol-related communication"
+msgstr ""
+"Correo electrónico de contacto principal para as comunicacións relacionadas "
+"con Peppol"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__account_move__peppol_move_state__ready
+msgid "Ready to send"
+msgstr "Listo para enviar"
+
+#. module: account_peppol
+#: model:ir.model.fields,help:account_peppol.field_res_config_settings__is_account_peppol_participant
+msgid "Register as a PEPPOL user"
+msgstr "Rexistrarse como usuario de PEPPOL"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_company__account_peppol_proxy_state__rejected
+msgid "Rejected"
+msgstr "Rexeitado"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.account_invoice_send_wizard_form_inherit_account_peppol
+msgid "Send (Peppol)"
+msgstr "Enviar (Peppol)"
+
+#. module: account_peppol
+#: model:ir.model.fields,help:account_peppol.field_account_invoice_send__checkbox_send_peppol
+msgid "Send the invoice via PEPPOL"
+msgstr "Enviar a factura mediante PEPPOL"
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_account_invoice_send__checkbox_send_peppol
+msgid "Send via PEPPOL"
+msgstr "Enviar mediante PEPPOL"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_config_settings_view_form
+msgid ""
+"Start sending and receiving documents via Peppol as soon as your "
+"registration is complete."
+msgstr ""
+"Comece a enviar e recibir documentos mediante Peppol en canto se complete o "
+"seu rexistro."
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/wizard/account_invoice_send.py:0
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_config_settings__account_peppol_edi_mode__test
+#, python-format
+msgid "Test"
+msgstr "Proba"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_config_settings_view_form
+msgid ""
+"Test mode allows registration of the user on the test Peppol network.\n"
+"                                        By clicking the button below I accept that Odoo may process my e-invoices."
+msgstr ""
+"O modo de proba permite rexistrar o usuario na rede de proba de Peppol.\n"
+"                                        Ao premer o botón de abaixo, acepto que Odoo poida tratar as miñas facturas electrónicas."
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_company.py:0
+#, python-format
+msgid "The Peppol endpoint identification number is not correct."
+msgstr ""
+"O número de identificación do punto de conexión Peppol non é correcto."
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_partner.py:0
+#, python-format
+msgid ""
+"The Peppol endpoint is not valid. It should contain exactly 10 digits "
+"(Company Registry number).The expected format is: 1234567890"
+msgstr ""
+"O punto de conexión de Peppol non é válido, debe conter 10 díxitos (o número"
+" de rexistro da empresa). O formato esperado é: 1234567890"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_partner.py:0
+#, python-format
+msgid "The Peppol endpoint is not valid. The expected format is: 0239843188"
+msgstr ""
+"O punto de conexión Peppol non é válido. O formato esperado é: 0239843188"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_partner.py:0
+#, python-format
+msgid ""
+"The Peppol endpoint is not valid. The expected format is: 73282932000074"
+msgstr ""
+"O punto de conexión Peppol non é válido. O formato esperado é: "
+"73282932000074"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_config_settings.py:0
+#, python-format
+msgid "The Peppol service that is used is likely to be %s."
+msgstr "O servizo de Peppol que se utiliza probablemente sexa %s."
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/wizard/account_invoice_send.py:0
+#, python-format
+msgid "The document has been sent to the Peppol Access Point for processing"
+msgstr ""
+"O documento enviouse ao punto de acceso de Peppol para o seu procesamento"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_config_settings.py:0
+#, python-format
+msgid ""
+"The endpoint number might not be correct. Please check if you entered the "
+"right identification number."
+msgstr ""
+"É posible que o número do punto de conexión non sexa correcto; comprobe se "
+"escribiu o número de identificación correspondente."
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/wizard/account_invoice_send.py:0
+#, python-format
+msgid ""
+"The following invoices can not be sent via Peppol. Please check them: %s"
+msgstr ""
+"As seguintes facturas non se poden enviar mediante Peppol. Compóbeas: %s"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/wizard/account_invoice_send.py:0
+#, python-format
+msgid ""
+"The following partners are not correctly configured to receive Peppol "
+"documents. Please check and verify their Peppol endpoint and the Electronic "
+"Invoicing format: %s"
+msgstr ""
+"Os seguintes contactos non están configurados correctamente para recibir "
+"documentos de Peppol. Comprobe e verifique o seu endpoint de Peppol e o "
+"formato de facturación electrónica: %s"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/wizard/account_invoice_send.py:0
+#, python-format
+msgid "The partner is missing Peppol EAS and/or Endpoint identifier."
+msgstr ""
+"Ao contacto fáltalle o código EAS de Peppol e/ou o identificador de "
+"endpoint."
+
+#. module: account_peppol
+#: model:ir.model.fields,help:account_peppol.field_res_partner__account_peppol_is_endpoint_valid
+#: model:ir.model.fields,help:account_peppol.field_res_users__account_peppol_is_endpoint_valid
+msgid "The partner's EAS code and PEPPOL endpoint are valid"
+msgstr "O código EAS e o endpoint de PEPPOL do contacto son válidos"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/tools/demo_utils.py:0
+#, python-format
+msgid ""
+"The peppol status of the documents has been reset when switching from Demo "
+"to Live."
+msgstr ""
+"Restableceuse o estado Peppol dos documentos ao pasar de Demo a En vivo."
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_config_settings_view_form
+msgid "The rejection reason has been sent to you via email."
+msgstr "O motivo do rexeitamento envióuselle por correo electrónico."
+
+#. module: account_peppol
+#: model:ir.model.fields,help:account_peppol.field_res_config_settings__account_peppol_edi_identification
+msgid ""
+"The unique id that identifies this user for on the edi format, typically the"
+" vat"
+msgstr ""
+"O identificador único que identifica este usuario no formato EDI, "
+"normalmente o NIF"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_config_settings.py:0
+#, python-format
+msgid "The verification code is not correct"
+msgstr "O código de verificación non é correcto"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_config_settings.py:0
+#, python-format
+msgid "This verification code has expired. Please request a new one."
+msgstr "Este código de verificación caducou. Solicite un novo."
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_partner_form_account_peppol
+msgid ""
+"To generate complete electronic invoices, also set a country for this "
+"partner."
+msgstr ""
+"Para xerar facturas electrónicas completas tamén ten que configurar un país "
+"para este contacto."
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/models/res_config_settings.py:0
+#, python-format
+msgid "Too many attempts to request an SMS code. Please try again later."
+msgstr ""
+"Demasiados intentos de solicitar un código SMS. Inténteo de novo máis tarde."
+
+#. module: account_peppol
+#: model:ir.model.fields,help:account_peppol.field_res_company__peppol_endpoint
+#: model:ir.model.fields,help:account_peppol.field_res_config_settings__account_peppol_endpoint
+#: model:ir.model.fields,help:account_peppol.field_res_partner__peppol_endpoint
+#: model:ir.model.fields,help:account_peppol.field_res_users__peppol_endpoint
+msgid ""
+"Unique identifier used by the BIS Billing 3.0 and its derivatives, also "
+"known as 'Endpoint ID'."
+msgstr ""
+"O identificador único que utiliza a facturación BIS 3.0 e as súas derivadas,"
+" tamén coñecido como «ID do punto de conexión»."
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_config_settings_view_form
+msgid "Update contact details"
+msgstr "Actualizar os datos de contacto"
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_res_config_settings__is_account_peppol_participant
+msgid "Use PEPPOL"
+msgstr "Usar PEPPOL"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__account_peppol_verification_label__valid
+msgid "Valid"
+msgstr "Válido"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_partner_form_account_peppol
+msgid "Verify"
+msgstr "Verificar"
+
+#. module: account_peppol
+#: model:ir.actions.server,name:account_peppol.partner_action_verify_peppol
+msgid "Verify Peppol"
+msgstr "Verificar Peppol"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_partner_form_account_peppol
+msgid "Verify partner's PEPPOL endpoint"
+msgstr "Verificar o punto de conexión PEPPOL do contacto"
+
+#. module: account_peppol
+#: model:ir.model.fields,field_description:account_peppol.field_account_invoice_send__peppol_warning
+#: model:ir.model.fields,field_description:account_peppol.field_res_config_settings__account_peppol_endpoint_warning
+msgid "Warning"
+msgstr "Advertencia"
+
+#. module: account_peppol
+#: model:ir.model.fields.selection,name:account_peppol.selection__res_partner__ubl_cii_format__xrechnung
+msgid "XRechnung CIUS"
+msgstr "XRechnung CIUS"
+
+#. module: account_peppol
+#. odoo-python
+#: code:addons/account_peppol/wizard/account_invoice_send.py:0
+#, python-format
+msgid "You can only send invoices from the same company via Peppol."
+msgstr "Só pode enviar facturas da mesma empresa mediante Peppol."
+
+#. module: account_peppol
+#: model:ir.model.fields,help:account_peppol.field_res_company__account_peppol_phone_number
+#: model:ir.model.fields,help:account_peppol.field_res_config_settings__account_peppol_phone_number
+msgid "You will receive a verification code to this mobile number"
+msgstr "Recibirá un código de verificación neste número de móbil"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_config_settings_view_form
+msgid "Your Peppol identification is:"
+msgstr "A súa identificación de Peppol é:"
+
+#. module: account_peppol
+#: model_terms:ir.ui.view,arch_db:account_peppol.res_config_settings_view_form
+msgid "Your registration should be activated within a day."
+msgstr "O seu rexistro debería activarse nun día."

@@ -1,0 +1,83 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: product_multi_alias\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: product_multi_alias
+#: model:ir.model.fields,field_description:product_multi_alias.field_product_multi_alias_name
+#: model:ir.model.fields,field_description:product_multi_alias.field_product_template_product_multi_alias_join
+#: model:ir.ui.view,arch_db:product_multi_alias.product_template_form_view
+msgid "Alias"
+msgstr "Alias"
+
+#. module: product_multi_alias
+#: sql_constraint:product.multi.alias:0
+msgid "Alias of product must be unique"
+msgstr "O alias do produto debe ser único"
+
+#. module: product_multi_alias
+#: model:ir.model.fields,field_description:product_multi_alias.field_product_multi_alias_create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: product_multi_alias
+#: model:ir.model.fields,field_description:product_multi_alias.field_product_multi_alias_create_date
+msgid "Created on"
+msgstr "Creado o"
+
+#. module: product_multi_alias
+#: model:ir.model.fields,field_description:product_multi_alias.field_product_multi_alias_display_name
+msgid "Display Name"
+msgstr "Nome para mostrar"
+
+#. module: product_multi_alias
+#: model:ir.model.fields,field_description:product_multi_alias.field_product_multi_alias_id
+msgid "ID"
+msgstr "ID"
+
+#. module: product_multi_alias
+#: model:ir.model.fields,field_description:product_multi_alias.field_product_multi_alias___last_update
+msgid "Last Modified on"
+msgstr "Última modificación o"
+
+#. module: product_multi_alias
+#: model:ir.model.fields,field_description:product_multi_alias.field_product_multi_alias_write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: product_multi_alias
+#: model:ir.model.fields,field_description:product_multi_alias.field_product_multi_alias_write_date
+msgid "Last Updated on"
+msgstr "Última actualización o"
+
+#. module: product_multi_alias
+#: model:ir.model.fields,field_description:product_multi_alias.field_product_multi_alias_product_tmpl_id
+msgid "Product"
+msgstr "Produto"
+
+#. module: product_multi_alias
+#: model:ir.model.fields,field_description:product_multi_alias.field_product_template_product_multi_alias_ids
+msgid "Product Alias"
+msgstr "Alias de produto"
+
+#. module: product_multi_alias
+#: model:ir.model,name:product_multi_alias.model_product_multi_alias
+msgid "Product Multi Alias"
+msgstr "Alias múltiple de produto"
+
+#. module: product_multi_alias
+#: model:ir.model,name:product_multi_alias.model_product_template
+msgid "Product Template"
+msgstr "Modelo de produto"
+
+#. module: product_multi_alias
+#: model:ir.model.fields,field_description:product_multi_alias.field_product_multi_alias_sequence
+msgid "Sequence"
+msgstr "Secuencia"

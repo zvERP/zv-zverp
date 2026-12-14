@@ -1,0 +1,248 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: spreadsheet_dashboard_pos_hr\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Average order"
+msgstr "Pedido medio"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Current"
+msgstr "Actual"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Customer"
+msgstr "Cliente"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Date"
+msgstr "Data"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Employee"
+msgstr "Empregado"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "KPI"
+msgstr "KPI"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Order"
+msgstr "Pedido"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Orders"
+msgstr "Pedidos"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Orders by Month"
+msgstr "Pedidos por mes"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Orders by Total"
+msgstr "Pedidos por total"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Period"
+msgstr "Período"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Point of Sale"
+msgstr "Punto de venda"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Point of Sale Analysis by Point of Sale"
+msgstr "Análise de puntos de venda por punto de venda"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Point of Sale Analysis by Product"
+msgstr "Análise de puntos de venda por produto"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Point of Sale Analysis by Session"
+msgstr "Análise de puntos de venda por sesión"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Point of Sale Analysis by User"
+msgstr "Análise de puntos de venda por usuario"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Previous"
+msgstr "Anterior"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Product"
+msgstr "Produto"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Responsible"
+msgstr "Responsable"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Revenue"
+msgstr "Ingresos"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Session"
+msgstr "Sesión"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Sessions"
+msgstr "Sesións"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Top Orders"
+msgstr "Pedidos principais"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Top Points of Sale"
+msgstr "Puntos de venda principais"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Top Products"
+msgstr "Produtos principais"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Top Responsibles"
+msgstr "Responsables principais"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Top Sessions"
+msgstr "Sesións principais"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "Total"
+msgstr "Total"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "since last period"
+msgstr "desde o último período"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "stats - current"
+msgstr "estatísticas - actual"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#, python-format
+msgid "stats - previous"
+msgstr "estatísticas - anterior"

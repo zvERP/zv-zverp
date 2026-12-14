@@ -1,0 +1,1164 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: website_event_exhibitor\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: website_event_exhibitor
+#. odoo-javascript
+#: code:addons/website_event_exhibitor/static/src/xml/event_exhibitor_connect.xml:0
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitor_main
+#, python-format
+msgid ""
+")\n"
+"                    to meet them !"
+msgstr ""
+")\n"
+"                   para coñecelos!"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitor_card
+msgid "<i class=\"fa fa-ban me-2\"/>Unpublished"
+msgstr "<i class=\"fa fa-ban me-2\"/>Non publicado"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitors_topbar_country
+msgid ""
+"<i class=\"fa fa-folder-open\"/>\n"
+"                By Country"
+msgstr ""
+"<i class=\"fa fa-folder-open\"/>\n"
+"                Por país"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitors_topbar_sponsorship
+msgid ""
+"<i class=\"fa fa-folder-open\"/>\n"
+"                By Level"
+msgstr ""
+"<i class=\"fa fa-folder-open\"/>\n"
+"                Por nivel"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitor_main
+msgid ""
+"<i class=\"fa fa-fw fa-arrow-right\"/>\n"
+"                    Write one."
+msgstr ""
+"<i class=\"fa fa-fw fa-arrow-right\"/>\n"
+"                    Escribir un."
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_form
+msgid ""
+"<i class=\"fa fa-long-arrow-right mx-2\" aria-label=\"Arrow icon\" "
+"title=\"Arrow\"/>"
+msgstr ""
+"<i class=\"fa fa-long-arrow-right mx-2\" aria-label=\"Icona de frecha\" "
+"title=\"Frecha\"/>"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitor_aside
+msgid "<small class=\"badge text-bg-danger\">Unpublished</small>"
+msgstr "<small class=\"badge text-bg-danger\">Non publicado</small>"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitor_aside
+msgid "<span class=\"h5 m-3\">Other exhibitors</span>"
+msgstr "<span class=\"h5 m-3\">Outros expositores</span>"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitor_main
+msgid ""
+"<span>Oops! This room is currently closed</span><br/>\n"
+"                    Come back between"
+msgstr ""
+"<span>Vaites! Esta sala está pechada</span><br/>\n"
+"                    Volva máis tarde entre"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitor_main
+msgid ""
+"<span>Oops! This room is full</span><br/>Come back later to have a chat with"
+" us!"
+msgstr ""
+"<span>Vaites! Esta sala está chea</span><br/>Volva máis tarde para falar "
+"connosco!"
+
+#. module: website_event_exhibitor
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_2
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_2
+msgid ""
+"A non-profit international educational and scientific\n"
+"                    organisation, hosting three departments (aeronautics and\n"
+"                    aerospace, environmental and applied fluid dynamics, and\n"
+"                    turbomachinery and propulsion)."
+msgstr ""
+"Unha organización educativa e científica internacional sen fins de lucro\n"
+"                    con tres departamentos (aeronáutica e\n"
+"                    aeroespacial, dinámica ambiental e de fluídos, e\n"
+"                    turbomaquinaria e propulsión)."
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitor_main
+msgid "About"
+msgstr "Acerca de"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__message_needaction
+msgid "Action Needed"
+msgstr "Acción necesaria"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__active
+msgid "Active"
+msgstr "Activo"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__activity_ids
+msgid "Activities"
+msgstr "Actividades"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Indicador de excepción de actividade"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__activity_state
+msgid "Activity State"
+msgstr "Estado da actividade"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Icona do tipo de actividade"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitors_main
+msgid "Add some exhibitors to get started !"
+msgstr "Engada algúns expositores para comezar!"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitors_topbar_country
+msgid "All Countries"
+msgstr "Todos os países"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitors_topbar_sponsorship
+msgid "All Levels"
+msgstr "Todos os niveis"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_form
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_search
+msgid "Archived"
+msgstr "Arquivado"
+
+#. module: website_event_exhibitor
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_0
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_4
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_5
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_6
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_7
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_8
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_9
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_1
+msgid "As a team, we are happy to contribute to this event."
+msgstr "Como equipo, estamos contentos de contribuír a este evento."
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__message_attachment_count
+msgid "Attachment Count"
+msgstr "Número de ficheiros adxuntos"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitor_main
+msgid "Attendees will be able to join to meet"
+msgstr "Os asistentes poderán unirse"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitor_main
+msgid "Available from"
+msgstr "Dispoñible desde"
+
+#. module: website_event_exhibitor
+#: model:event.sponsor.type,name:website_event_exhibitor.event_sponsor_type1
+#: model:ir.model.fields.selection,name:website_event_exhibitor.selection__event_sponsor_type__display_ribbon_style__bronze
+msgid "Bronze"
+msgstr "Bronce"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__can_publish
+msgid "Can Publish"
+msgstr "Pode publicar"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__chat_room_id
+msgid "Chat Room"
+msgstr "Sala de chat"
+
+#. module: website_event_exhibitor
+#. odoo-javascript
+#: code:addons/website_event_exhibitor/static/src/xml/event_exhibitor_connect.xml:0
+#, python-format
+msgid "Come back between"
+msgstr "Volva entre"
+
+#. module: website_event_exhibitor
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_0
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_4
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_5
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_6
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_7
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_8
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_9
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_1
+msgid "Come see us live, we hope to meet you !"
+msgstr "Ven a vernos en directo, estamos ansiosos por coñecerte!"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitor_card
+msgid "Connect"
+msgstr "Conectar"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.snippet_options
+msgid "Countries"
+msgstr "Países"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__country_id
+msgid "Country"
+msgstr "País"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__country_flag_url
+msgid "Country Flag"
+msgstr "Bandeira do país"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.actions.act_window,help:website_event_exhibitor.event_sponsor_action
+#: model_terms:ir.actions.act_window,help:website_event_exhibitor.event_sponsor_action_from_event
+msgid "Create a Sponsor / Exhibitor"
+msgstr "Crear patrocinador/expositor"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.actions.act_window,help:website_event_exhibitor.event_sponsor_type_action
+msgid "Create a Sponsor Level"
+msgstr "Crear un nivel de patrocinador"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__create_uid
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor_type__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__create_date
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor_type__create_date
+msgid "Created on"
+msgstr "Creado o"
+
+#. module: website_event_exhibitor
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_1
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_3
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_0
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_3
+msgid "Customer Relationship Management"
+msgstr "Xestión de relacións co cliente"
+
+#. module: website_event_exhibitor
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_1
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_3
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_0
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_3
+msgid ""
+"Deco Addict designs, develops, integrates and supports HR and Supply\n"
+"                Chain processes in order to make our customers more productive,\n"
+"                responsive and profitable."
+msgstr ""
+"Deco Addict deseña, desenvolve, integra e dá soporte aos procesos de RR. HH. e de cadea\n"
+"                de subministración para que os nosos clientes sexan máis produtivos,\n"
+"                receptivos e rendibles."
+
+#. module: website_event_exhibitor
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_1
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_3
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_0
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_3
+msgid ""
+"Deco Addict integrates ERP for Global Companies and supports PME\n"
+"                with Open Sources software to manage their businesses. Our\n"
+"                consultants are experts in the following areas:"
+msgstr ""
+"Deco Addict integra o ERP para empresas globais e dá soporte ás PEMES\n"
+"                con software de código aberto para xestionar as súas empresas. Os nosos\n"
+"                asesores son expertos nas seguintes áreas:"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__website_description
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_form
+msgid "Description"
+msgstr "Descrición"
+
+#. module: website_event_exhibitor
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_0
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_4
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_5
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_6
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_7
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_8
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_9
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_1
+msgid "Discover more"
+msgstr "Descubra máis"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__display_name
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor_type__display_name
+msgid "Display Name"
+msgstr "Nome para mostrar"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,help:website_event_exhibitor.field_event_type__exhibitor_menu
+msgid ""
+"Display exhibitors on website, in the footer of every page of the event."
+msgstr "Mostrar expositores no sitio web, no pé de cada páxina do evento."
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_form
+msgid "Display in footer"
+msgstr "Mostrar no pé de páxina"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__partner_email
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_form
+msgid "Email"
+msgstr "Correo electrónico"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__hour_to
+msgid "End hour"
+msgstr "Hora de finalización"
+
+#. module: website_event_exhibitor
+#. odoo-javascript
+#: code:addons/website_event_exhibitor/static/src/xml/event_exhibitor_connect.xml:0
+#: code:addons/website_event_exhibitor/static/src/xml/event_exhibitor_connect.xml:0
+#: model:ir.model,name:website_event_exhibitor.model_event_event
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__event_id
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_search
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitor_main
+#, python-format
+msgid "Event"
+msgstr "Evento"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.snippet_options
+msgid "Event Page"
+msgstr "Páxina do evento"
+
+#. module: website_event_exhibitor
+#: model:ir.model,name:website_event_exhibitor.model_event_sponsor
+msgid "Event Sponsor"
+msgstr "Patrocinador de evento"
+
+#. module: website_event_exhibitor
+#: model:ir.model,name:website_event_exhibitor.model_event_sponsor_type
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_type_view_tree
+msgid "Event Sponsor Level"
+msgstr "Nivel de patrocinador de evento"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_type_view_form
+msgid "Event Sponsor Levels"
+msgstr "Niveis de patrocinador de eventos"
+
+#. module: website_event_exhibitor
+#: model:ir.actions.act_window,name:website_event_exhibitor.event_sponsor_action
+#: model:ir.actions.act_window,name:website_event_exhibitor.event_sponsor_action_from_event
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_search
+msgid "Event Sponsors"
+msgstr "Patrocinadores de evento"
+
+#. module: website_event_exhibitor
+#: model:ir.model,name:website_event_exhibitor.model_event_type
+msgid "Event Template"
+msgstr "Modelo de evento"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields.selection,name:website_event_exhibitor.selection__event_sponsor__exhibitor_type__exhibitor
+msgid "Exhibitor"
+msgstr "Expositor"
+
+#. module: website_event_exhibitor
+#. odoo-python
+#: code:addons/website_event_exhibitor/models/event_event.py:0
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_search
+#, python-format
+msgid "Exhibitors"
+msgstr "Expositores"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_type_view_form
+msgid "Exhibitors Menu Item"
+msgstr "Elemento de menú de expositores"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_event__exhibitor_menu_ids
+#: model:ir.model.fields.selection,name:website_event_exhibitor.selection__website_event_menu__menu_type__exhibitor
+msgid "Exhibitors Menus"
+msgstr "Menú de expositores"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__message_follower_ids
+msgid "Followers"
+msgstr "Seguidores"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Seguidores (Contactos)"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,help:website_event_exhibitor.field_event_sponsor__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Icona de Font Awesome p. ex. fa-tasks"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields.selection,name:website_event_exhibitor.selection__event_sponsor__exhibitor_type__sponsor
+msgid "Footer Logo Only"
+msgstr "Logotipo só no pé de páxina"
+
+#. module: website_event_exhibitor
+#: model:event.sponsor.type,name:website_event_exhibitor.event_sponsor_type3
+#: model:ir.model.fields.selection,name:website_event_exhibitor.selection__event_sponsor_type__display_ribbon_style__gold
+msgid "Gold"
+msgstr "Ouro"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_search
+msgid "Group By"
+msgstr "Agrupar por"
+
+#. module: website_event_exhibitor
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_0
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_4
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_5
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_6
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_7
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_8
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_9
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_1
+msgid "Happy to be Sponsor"
+msgstr "Feliz de ser patrocinador"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__has_message
+msgid "Has Message"
+msgstr "Ten unha mensaxe"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__id
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor_type__id
+msgid "ID"
+msgstr "ID"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__activity_exception_icon
+msgid "Icon"
+msgstr "Icona"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,help:website_event_exhibitor.field_event_sponsor__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Icona para indicar unha actividade de excepción."
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,help:website_event_exhibitor.field_event_sponsor__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Se está marcada, hai novas mensaxes que requiren a súa atención."
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,help:website_event_exhibitor.field_event_sponsor__message_has_error
+#: model:ir.model.fields,help:website_event_exhibitor.field_event_sponsor__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Se está marcada, algunhas mensaxes teñen erro de envío."
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__image_128
+msgid "Image 128"
+msgstr "Imaxe 128"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__image_256
+msgid "Image 256"
+msgstr "Imaxe 256"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__website_image_url
+msgid "Image URL"
+msgstr "URL da imaxe"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,help:website_event_exhibitor.field_event_sponsor__event_date_tz
+msgid ""
+"Indicates the timezone in which the event dates/times will be displayed on "
+"the website."
+msgstr ""
+"Indica o fuso horario no que se mostrarán as datas e horas do evento no "
+"sitio web."
+
+#. module: website_event_exhibitor
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_1
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_3
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_0
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_3
+msgid "Inventory and Warehouse management"
+msgstr "Xestión de inventario e almacén"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__message_is_follower
+msgid "Is Follower"
+msgstr "É seguidor"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__is_published
+msgid "Is Published"
+msgstr "Está publicado"
+
+#. module: website_event_exhibitor
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_2
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_2
+msgid ""
+"It provides post-graduate education in fluid dynamics\n"
+"                    (research master in fluid dynamics, former \"Diploma\n"
+"                    Course\", doctoral program, stagiaire program and lecture\n"
+"                    series) and encourages \"training in research through\n"
+"                    research\"."
+msgstr ""
+"Ofrece formación de posgrao en dinámica de fluídos\n"
+"                    (máster de investigación en dinámica de fluídos, coñecido anteriormente como \"Diplomado\"\n"
+"                    programa de doutoramento, pasantía e conferencias) e fomenta a \"formación en investigación a través\n"
+"                    da investigación\"."
+
+#. module: website_event_exhibitor
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_2
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_2
+msgid ""
+"It undertakes and promotes research in the field of fluid\n"
+"                    dynamics. It possesses about fifty different wind tunnels,\n"
+"                    turbomachinery and other specialized test facilities, some\n"
+"                    of which are unique or the largest in the world. Extensive\n"
+"                    research on experimental, computational and theoretical\n"
+"                    aspects of gas and liquid flows is carried out under the\n"
+"                    direction of the faculty and research engineers, sponsored\n"
+"                    mainly by governmental and international agencies as well\n"
+"                    as industries."
+msgstr ""
+"Realiza e promove a investigación no campo da dinámica\n"
+"                    de fluídos. Conta con preto de cincuenta túneles de vento,\n"
+"                    turbomaquinaria e outras instalacións de experimentación especializadas, algunhas\n"
+"                    das cales son únicas ou as máis grandes do mundo. Realízase\n"
+"                    unha ampla investigación sobre os aspectos experimentais, computacionais e teóricos\n"
+"                    do fluxo de gases e líquidos baixo a dirección\n"
+"                    da facultade e os enxeñeiros de investigación, co patrocinio\n"
+"                    principal do goberno e de organismos internacionais, así como\n"
+"                    dos sectores industriais."
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_form
+msgid "Jitsi Name"
+msgstr "Nome de Jitsi"
+
+#. module: website_event_exhibitor
+#. odoo-javascript
+#: code:addons/website_event_exhibitor/static/src/xml/event_exhibitor_connect.xml:0
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitor_main
+#, python-format
+msgid "Join us next time to meet"
+msgstr "Visítenos a próxima vez para coñecer"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitor_main
+msgid "Join us there to meet"
+msgstr "Visítenos alí para coñecer"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__room_lang_id
+msgid "Language"
+msgstr "Idioma"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor____last_update
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor_type____last_update
+msgid "Last Modified on"
+msgstr "Última modificación o"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__write_uid
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor_type__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__write_date
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor_type__write_date
+msgid "Last Updated on"
+msgstr "Última actualización o"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__room_last_activity
+msgid "Last activity"
+msgstr "Última actividade"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_search
+msgid "Level"
+msgstr "Nivel"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_kanban
+msgid "Level:"
+msgstr "Nivel:"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitor_card
+msgid "Live"
+msgstr "En directo"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__image_512
+msgid "Logo"
+msgstr "Logotipo"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Anexos principais"
+
+#. module: website_event_exhibitor
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_1
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_3
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_0
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_3
+msgid "Materials Management"
+msgstr "Xestión de materiais"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__room_max_capacity
+msgid "Max capacity"
+msgstr "Capacidade máxima"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,help:website_event_exhibitor.field_event_sponsor__room_max_participant_reached
+msgid "Maximum number of participant reached in the room at the same time"
+msgstr "Número máximo de participantes acadado na sala ao mesmo tempo"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_website_event_menu__menu_type
+msgid "Menu Type"
+msgstr "Tipo de menú"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__message_has_error
+msgid "Message Delivery error"
+msgstr "Erro de envío de mensaxe"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__message_ids
+msgid "Messages"
+msgstr "Mensaxes"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__partner_mobile
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_form
+msgid "Mobile"
+msgstr "Móbil"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitor_card
+msgid "More info"
+msgstr "Máis información"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Data límite da miña actividade"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__partner_name
+msgid "Name"
+msgstr "Nome"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "Seguinte evento no calendario de actividades."
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Data límite da seguinte actividade"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__activity_summary
+msgid "Next Activity Summary"
+msgstr "Resumo da seguinte actividade"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__activity_type_id
+msgid "Next Activity Type"
+msgstr "Tipo da seguinte actividade"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields.selection,name:website_event_exhibitor.selection__event_sponsor_type__display_ribbon_style__no_ribbon
+msgid "No Ribbon"
+msgstr "Sen cinta"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitors_main
+msgid "No exhibitor found."
+msgstr "Non se atopou ningún expositor."
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Número de accións"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__message_has_error_counter
+msgid "Number of errors"
+msgstr "Número de erros"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,help:website_event_exhibitor.field_event_sponsor__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Número de mensaxes que requiren unha acción"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,help:website_event_exhibitor.field_event_sponsor__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Número de mensaxes con erro de envío"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_form
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_search
+msgid "Online"
+msgstr "En liña"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields.selection,name:website_event_exhibitor.selection__event_sponsor__exhibitor_type__online
+msgid "Online Exhibitor"
+msgstr "Expositor en liña"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_form
+msgid "Opening Hours"
+msgstr "Horario de apertura"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__hour_from
+msgid "Opening hour"
+msgstr "Horario de apertura"
+
+#. module: website_event_exhibitor
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_1
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_3
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_0
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_3
+msgid ""
+"Our experts invent, imagine and develop solutions which meet\n"
+"                your business requirements. They build a new technical\n"
+"                environment for your company, but they always take the already\n"
+"                installed IT software into account. That is why Idealis\n"
+"                Consulting delivers excellence in HR and SC Management."
+msgstr ""
+"Os nosos expertos inventan, imaxinan e desenvolven solucións que satisfán\n"
+"                as necesidades da súa empresa. Crean unha nova contorna\n"
+"                técnica para a súa empresa, pero sempre teñen en conta\n"
+"                o software de TI xa instalado. É por iso que Idealis\n"
+"                Consulting entrega excelencia para a xestión de RR. HH. e da cadea de subministración."
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__room_participant_count
+msgid "Participant count"
+msgstr "Número de participantes"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__partner_id
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_form
+msgid "Partner"
+msgstr "Contacto"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__room_max_participant_reached
+msgid "Peak participants"
+msgstr "Pico de participantes"
+
+#. module: website_event_exhibitor
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_1
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_3
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_0
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_3
+msgid "Personnel Administration"
+msgstr "Administración de persoal"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__partner_phone
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_form
+msgid "Phone"
+msgstr "Teléfono"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_search
+msgid "Published"
+msgstr "Publicado"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.actions.act_window,help:website_event_exhibitor.event_sponsor_type_action
+msgid ""
+"Rank your sponsors based on your own grading system (e.g. \"Gold, Silver, "
+"Bronze\")."
+msgstr ""
+"Clasifique os seus patrocinadores segundo o seu propio sistema de "
+"clasificación (por exemplo, \"Ouro, Prata, Bronce\")."
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitor_card
+msgid "Register"
+msgstr "Inscribirse"
+
+#. module: website_event_exhibitor
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_1
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_3
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_0
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_3
+msgid "Reporting"
+msgstr "Informes"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__activity_user_id
+msgid "Responsible User"
+msgstr "Usuario responsable"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor_type__display_ribbon_style
+msgid "Ribbon Style"
+msgstr "Estilo da cinta"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__room_is_full
+msgid "Room Is Full"
+msgstr "A sala está chea"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__room_name
+msgid "Room Name"
+msgstr "Nome da sala"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Erro de envío do SMS"
+
+#. module: website_event_exhibitor
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_1
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_3
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_0
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_3
+msgid "Sales and Distribution"
+msgstr "Vendas e distribución"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__sequence
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor_type__sequence
+msgid "Sequence"
+msgstr "Secuencia"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_event__exhibitor_menu
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_type__exhibitor_menu
+msgid "Showcase Exhibitors"
+msgstr "Lista de expositores"
+
+#. module: website_event_exhibitor
+#: model:event.sponsor.type,name:website_event_exhibitor.event_sponsor_type2
+#: model:ir.model.fields.selection,name:website_event_exhibitor.selection__event_sponsor_type__display_ribbon_style__silver
+msgid "Silver"
+msgstr "Prata"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__subtitle
+msgid "Slogan"
+msgstr "Eslogan"
+
+#. module: website_event_exhibitor
+#. odoo-python
+#: code:addons/website_event_exhibitor/models/event_sponsor.py:0
+#, python-format
+msgid "Sponsor"
+msgstr "Patrocinador"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_event__sponsor_count
+msgid "Sponsor Count"
+msgstr "Número de patrocinadores"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__email
+msgid "Sponsor Email"
+msgstr "Correo electrónico do patrocinador"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor_type__name
+msgid "Sponsor Level"
+msgstr "Nivel do patrocinador"
+
+#. module: website_event_exhibitor
+#: model:ir.actions.act_window,name:website_event_exhibitor.event_sponsor_type_action
+#: model:ir.ui.menu,name:website_event_exhibitor.menu_event_sponsor_type
+msgid "Sponsor Levels"
+msgstr "Niveis de patrocinador"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__mobile
+msgid "Sponsor Mobile"
+msgstr "Móbil do patrocinador"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__name
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_form
+msgid "Sponsor Name"
+msgstr "Nome do patrocinador"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__phone
+msgid "Sponsor Phone"
+msgstr "Teléfono do patrocinador"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__exhibitor_type
+msgid "Sponsor Type"
+msgstr "Tipo de patrocinador"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__url
+msgid "Sponsor Website"
+msgstr "Sitio web do patrocinador"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_kanban
+msgid "Sponsor image"
+msgstr "Imaxe do patrocinador"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_event__sponsor_ids
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_event_view_form
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.snippet_options
+msgid "Sponsors"
+msgstr "Patrocinadores"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.actions.act_window,help:website_event_exhibitor.event_sponsor_action
+#: model_terms:ir.actions.act_window,help:website_event_exhibitor.event_sponsor_action_from_event
+msgid ""
+"Sponsors are advertised on your event pages.<br>\n"
+"    Exhibitors have a dedicated page a with chat room for people to connect with them."
+msgstr ""
+"Os patrocinadores anúncianse nas páxinas dos seus eventos.<br>\n"
+"    Os expositores teñen unha páxina propia cunha sala de chat para que a xente poida conectar con eles."
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.snippet_options
+msgid "Sponsorship"
+msgstr "Patrocinio"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__sponsor_type_id
+msgid "Sponsorship Level"
+msgstr "Nivel de patrocinio"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,help:website_event_exhibitor.field_event_sponsor__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Estado baseado en actividades\n"
+"Vencida: a data límite xa pasou\n"
+"Hoxe: a data límite é hoxe\n"
+"Planificada: actividades futuras."
+
+#. module: website_event_exhibitor
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_1
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_7_sponsor_3
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_0
+#: model_terms:event.sponsor,website_description:website_event_exhibitor.event_sponsor_3
+msgid "Talent Management"
+msgstr "Xestión de talento"
+
+#. module: website_event_exhibitor
+#. odoo-python
+#: code:addons/website_event_exhibitor/controllers/website_event_main.py:0
+#, python-format
+msgid ""
+"The event %s starts on %s (%s). \n"
+"Join us there to meet %s !"
+msgstr ""
+"O evento %s comeza o %s (%s). \n"
+"Únase a nós para coñecer %s"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,help:website_event_exhibitor.field_event_sponsor__website_url
+msgid "The full URL to access the document through the website."
+msgstr "A URL completa para acceder ao documento a través do sitio web."
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitor_main
+msgid "The sponsor website description is missing."
+msgstr "Falta a descrición do sitio web do patrocinador."
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__event_date_tz
+msgid "Timezone"
+msgstr "Zona horaria"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.snippet_options
+msgid "Top Bar Filter"
+msgstr "Filtro da barra superior"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,help:website_event_exhibitor.field_event_sponsor__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Tipo de actividade de excepción no rexistro."
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_thumb_details
+msgid "Unpublished"
+msgstr "Non publicado"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__website_published
+msgid "Visible on current website"
+msgstr "Visible no sitio web actual"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitors_main
+msgid "We did not find any exhibitor matching your"
+msgstr "Non atopamos ningún expositor que coincida coa súa"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_form
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_tree
+msgid "Website"
+msgstr "Sitio web"
+
+#. module: website_event_exhibitor
+#: model:ir.model,name:website_event_exhibitor.model_website_event_menu
+msgid "Website Event Menu"
+msgstr "Menú de eventos do sitio web"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__website_message_ids
+msgid "Website Messages"
+msgstr "Mensaxes do sitio web"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__website_url
+msgid "Website URL"
+msgstr "URL do sitio web"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,help:website_event_exhibitor.field_event_sponsor__website_message_ids
+msgid "Website communication history"
+msgstr "Historial de comunicación do sitio web"
+
+#. module: website_event_exhibitor
+#: model:ir.model.fields,field_description:website_event_exhibitor.field_event_sponsor__is_in_opening_hours
+msgid "Within opening hours"
+msgstr "Dentro do horario de apertura"
+
+#. module: website_event_exhibitor
+#. odoo-javascript
+#: code:addons/website_event_exhibitor/static/src/xml/event_exhibitor_connect.xml:0
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitor_main
+#, python-format
+msgid "a few seconds"
+msgstr "uns poucos segundos"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_form
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitor_main
+msgid "e.g. \"Openwood specializes in home decoration...\""
+msgstr "p. ex., \"Openwood especialízase en decoración para o fogar...\""
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_form
+msgid "e.g. : OpenWood Decoration"
+msgstr "p. ex. decoración de OpenWood"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_form
+msgid "e.g. : open.wood.decoration@example.com"
+msgstr "p. ex.: open.wood.decoration@example.com"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.event_sponsor_view_form
+msgid "e.g. Your best choice for your home"
+msgstr "p. ex. \"A mellor opción para o seu fogar\""
+
+#. module: website_event_exhibitor
+#. odoo-javascript
+#: code:addons/website_event_exhibitor/static/src/xml/event_exhibitor_connect.xml:0
+#: code:addons/website_event_exhibitor/static/src/xml/event_exhibitor_connect.xml:0
+#, python-format
+msgid "is not available right now."
+msgstr "non está dispoñible neste momento."
+
+#. module: website_event_exhibitor
+#. odoo-javascript
+#: code:addons/website_event_exhibitor/static/src/xml/event_exhibitor_connect.xml:0
+#, python-format
+msgid "is over."
+msgstr "terminou."
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitor_main
+msgid ""
+"is over.\n"
+"                <br/>"
+msgstr ""
+"terminou.\n"
+"                <br/>"
+
+#. module: website_event_exhibitor
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitors_main
+msgid "search."
+msgstr "busca."
+
+#. module: website_event_exhibitor
+#. odoo-javascript
+#: code:addons/website_event_exhibitor/static/src/xml/event_exhibitor_connect.xml:0
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitor_main
+#, python-format
+msgid "starts in"
+msgstr "comeza en"
+
+#. module: website_event_exhibitor
+#. odoo-javascript
+#: code:addons/website_event_exhibitor/static/src/xml/event_exhibitor_connect.xml:0
+#: model_terms:ir.ui.view,arch_db:website_event_exhibitor.exhibitor_main
+#, python-format
+msgid "starts on"
+msgstr "comeza o"

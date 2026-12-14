@@ -1,0 +1,159 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: order_invoice_manual_link\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: order_invoice_manual_link
+#: model_terms:ir.ui.view,arch_db:order_invoice_manual_link.link_invoice_view_form
+#: model_terms:ir.ui.view,arch_db:order_invoice_manual_link.view_order_form
+msgid "Add Invoices"
+msgstr "Engadir facturas"
+
+#. module: order_invoice_manual_link
+#: model_terms:ir.ui.view,arch_db:order_invoice_manual_link.link_invoice_view_form
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: order_invoice_manual_link
+#: model:ir.model.fields,field_description:order_invoice_manual_link.field_link_invoice__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: order_invoice_manual_link
+#: model:ir.model.fields,field_description:order_invoice_manual_link.field_link_invoice__create_date
+msgid "Created on"
+msgstr "Creado o"
+
+#. module: order_invoice_manual_link
+#: model:ir.model.fields,field_description:order_invoice_manual_link.field_link_invoice__sale_order_id
+msgid "Default Sale Order"
+msgstr "Pedido de venda predeterminado"
+
+#. module: order_invoice_manual_link
+#: model:ir.model.fields,field_description:order_invoice_manual_link.field_link_invoice__display_name
+msgid "Display Name"
+msgstr "Nome para mostrar"
+
+#. module: order_invoice_manual_link
+#: model:ir.model.fields,field_description:order_invoice_manual_link.field_link_invoice__id
+msgid "ID"
+msgstr "ID"
+
+#. module: order_invoice_manual_link
+#: model_terms:ir.ui.view,arch_db:order_invoice_manual_link.view_order_form
+msgid "Invoice"
+msgstr "Factura"
+
+#. module: order_invoice_manual_link
+#. odoo-python
+#: code:addons/order_invoice_manual_link/wizard/link_invoice.py:0
+#, python-format
+msgid "Invoice contains a product not present in the Sale Order: %s"
+msgstr "A factura contén un produto que non está no pedido de venda: %s"
+
+#. module: order_invoice_manual_link
+#: model:ir.model.fields,field_description:order_invoice_manual_link.field_link_invoice__invoice_ids
+msgid "Invoices"
+msgstr "Facturas"
+
+#. module: order_invoice_manual_link
+#: model:ir.model.fields,help:order_invoice_manual_link.field_account_bank_statement_line__link_invoice
+#: model:ir.model.fields,help:order_invoice_manual_link.field_account_move__link_invoice
+#: model:ir.model.fields,help:order_invoice_manual_link.field_account_payment__link_invoice
+msgid "Invoices that need to be linked"
+msgstr "Facturas que hai que ligar"
+
+#. module: order_invoice_manual_link
+#: model:ir.model,name:order_invoice_manual_link.model_account_move
+msgid "Journal Entry"
+msgstr "Asento contable"
+
+#. module: order_invoice_manual_link
+#: model:ir.model.fields,field_description:order_invoice_manual_link.field_link_invoice____last_update
+msgid "Last Modified on"
+msgstr "Última modificación o"
+
+#. module: order_invoice_manual_link
+#: model:ir.model.fields,field_description:order_invoice_manual_link.field_link_invoice__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: order_invoice_manual_link
+#: model:ir.model.fields,field_description:order_invoice_manual_link.field_link_invoice__write_date
+msgid "Last Updated on"
+msgstr "Última actualización o"
+
+#. module: order_invoice_manual_link
+#: model:ir.model,name:order_invoice_manual_link.model_link_invoice
+msgid "Link Invoice"
+msgstr "Ligar factura"
+
+#. module: order_invoice_manual_link
+#: model_terms:ir.ui.view,arch_db:order_invoice_manual_link.link_invoice_view_form
+msgid "Link Invoice and Remove Invoices"
+msgstr "Ligar factura e retirar facturas"
+
+#. module: order_invoice_manual_link
+#. odoo-python
+#: code:addons/order_invoice_manual_link/wizard/link_invoice.py:0
+#, python-format
+msgid ""
+"Partner mismatch between Sale Order and Invoice. Please remove it to Link "
+"Invoice"
+msgstr ""
+"O cliente non coincide entre o pedido de venda e a factura. Retírea para "
+"poder ligar a factura"
+
+#. module: order_invoice_manual_link
+#: model_terms:ir.ui.view,arch_db:order_invoice_manual_link.link_invoice_view_form
+#: model_terms:ir.ui.view,arch_db:order_invoice_manual_link.view_order_form
+msgid "Payment"
+msgstr "Pagamento"
+
+#. module: order_invoice_manual_link
+#: model:ir.model,name:order_invoice_manual_link.model_sale_order
+msgid "Sales Order"
+msgstr "Pedido de venda"
+
+#. module: order_invoice_manual_link
+#: model:ir.model.fields,field_description:order_invoice_manual_link.field_account_bank_statement_line__link_invoice
+#: model:ir.model.fields,field_description:order_invoice_manual_link.field_account_move__link_invoice
+#: model:ir.model.fields,field_description:order_invoice_manual_link.field_account_payment__link_invoice
+msgid "Select"
+msgstr "Seleccionar"
+
+#. module: order_invoice_manual_link
+#: model:ir.model.fields,help:order_invoice_manual_link.field_link_invoice__invoice_ids
+msgid "Select the invoices you want to link to the sale order."
+msgstr "Seleccione as facturas que quere ligar ao pedido de venda."
+
+#. module: order_invoice_manual_link
+#: model_terms:ir.ui.view,arch_db:order_invoice_manual_link.link_invoice_view_form
+#: model_terms:ir.ui.view,arch_db:order_invoice_manual_link.view_order_form
+msgid "Tax Excluded"
+msgstr "Impostos excluídos"
+
+#. module: order_invoice_manual_link
+#: model:ir.model.fields,help:order_invoice_manual_link.field_link_invoice__sale_order_id
+msgid "The default sale order to which the selected invoices will be linked."
+msgstr ""
+"O pedido de venda predeterminado ao que se ligarán as facturas "
+"seleccionadas."
+
+#. module: order_invoice_manual_link
+#: model_terms:ir.ui.view,arch_db:order_invoice_manual_link.link_invoice_view_form
+#: model_terms:ir.ui.view,arch_db:order_invoice_manual_link.view_order_form
+msgid "Total"
+msgstr "Total"
+
+#. module: order_invoice_manual_link
+#: model_terms:ir.ui.view,arch_db:order_invoice_manual_link.view_order_form
+msgid "Unlink"
+msgstr "Desligar"

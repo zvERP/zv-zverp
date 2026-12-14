@@ -1,0 +1,94 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: website_membership\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: website_membership
+#: model_terms:ir.ui.view,arch_db:website_membership.opt_index_google_map
+msgid ""
+"<span class=\"fa fa-external-link\" role=\"img\" aria-label=\"External "
+"link\" title=\"External link\"/>"
+msgstr ""
+"<span class=\"fa fa-external-link\" role=\"img\" aria-label=\"Ligazón "
+"externa\" title=\"Ligazón externa\"/>"
+
+#. module: website_membership
+#. odoo-python
+#: code:addons/website_membership/controllers/main.py:0
+#, python-format
+msgid "All Countries"
+msgstr "Todos os países"
+
+#. module: website_membership
+#: model_terms:ir.ui.view,arch_db:website_membership.index
+msgid "Associations"
+msgstr "Asociacións"
+
+#. module: website_membership
+#: model_terms:ir.ui.view,arch_db:website_membership.opt_index_google_map
+msgid "Close"
+msgstr "Pechar"
+
+#. module: website_membership
+#: model_terms:ir.ui.view,arch_db:website_membership.index
+msgid "Find a business partner"
+msgstr "Atopar un socio de negocios"
+
+#. module: website_membership
+#. odoo-python
+#: code:addons/website_membership/controllers/main.py:0
+#, python-format
+msgid "Free Members"
+msgstr "Membros gratuítos"
+
+#. module: website_membership
+#: model_terms:ir.ui.view,arch_db:website_membership.opt_index_country
+#: model_terms:ir.ui.view,arch_db:website_membership.snippet_options
+msgid "Location"
+msgstr "Localización"
+
+#. module: website_membership
+#. odoo-python
+#: code:addons/website_membership/models/website.py:0
+#: model_terms:ir.ui.view,arch_db:website_membership.index
+#, python-format
+msgid "Members"
+msgstr "Membros"
+
+#. module: website_membership
+#: model_terms:ir.ui.view,arch_db:website_membership.snippet_options
+msgid "Members Page"
+msgstr "Páxina de membros"
+
+#. module: website_membership
+#: model:ir.model,name:website_membership.model_membership_membership_line
+msgid "Membership Line"
+msgstr "Liña da afiliación"
+
+#. module: website_membership
+#: model_terms:ir.ui.view,arch_db:website_membership.index
+msgid "No result found."
+msgstr "Non se atoparon resultados."
+
+#. module: website_membership
+#: model_terms:ir.ui.view,arch_db:website_membership.index
+msgid "Our Members Directory"
+msgstr "O noso directorio de membros"
+
+#. module: website_membership
+#: model:ir.model,name:website_membership.model_website
+msgid "Website"
+msgstr "Sitio web"
+
+#. module: website_membership
+#: model_terms:ir.ui.view,arch_db:website_membership.opt_index_google_map
+#: model_terms:ir.ui.view,arch_db:website_membership.snippet_options
+msgid "World Map"
+msgstr "Mapa mundial"

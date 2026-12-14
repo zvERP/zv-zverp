@@ -1,0 +1,42 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: edit_order_date\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: edit_order_date
+#: model:ir.model.fields,help:edit_order_date.field_sale_order__date_order
+msgid ""
+"Creation date of draft/sent orders,\n"
+"Confirmation date of confirmed orders."
+msgstr ""
+"Data de creación dos orzamentos en borrador ou enviados,\n"
+"Data de confirmación dos pedidos confirmados."
+
+#. module: edit_order_date
+#: model:res.groups,name:edit_order_date.edit_order_date_group_user
+msgid "Edit Order Date"
+msgstr "Editar a data do pedido"
+
+#. module: edit_order_date
+#: model:ir.model.fields,field_description:edit_order_date.field_sale_order__date_order
+msgid "Order Date"
+msgstr "Data do pedido"
+
+#. module: edit_order_date
+#: model:ir.model,name:edit_order_date.model_sale_order
+msgid "Sales Order"
+msgstr "Pedido de venda"
+
+#. module: edit_order_date
+#. odoo-python
+#: code:addons/edit_order_date/models/sale_order.py:0
+#, python-format
+msgid "You have no access to change 'Order Date'"
+msgstr "Non ten acceso para cambiar 'Data do pedido'"

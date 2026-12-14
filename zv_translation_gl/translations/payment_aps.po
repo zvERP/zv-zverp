@@ -1,0 +1,117 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: payment_aps\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: payment_aps
+#: model:ir.model.fields,field_description:payment_aps.field_payment_provider__aps_access_code
+msgid "APS Access Code"
+msgstr "Código de acceso APS"
+
+#. module: payment_aps
+#: model:ir.model.fields,field_description:payment_aps.field_payment_provider__aps_merchant_identifier
+msgid "APS Merchant Identifier"
+msgstr "Identificador de comerciante de APS"
+
+#. module: payment_aps
+#: model:ir.model.fields,field_description:payment_aps.field_payment_provider__aps_sha_request
+msgid "APS SHA Request Phrase"
+msgstr "Frase de solicitude SHA APS"
+
+#. module: payment_aps
+#: model:ir.model.fields,field_description:payment_aps.field_payment_provider__aps_sha_response
+msgid "APS SHA Response Phrase"
+msgstr "Frase de resposta SHA APS"
+
+#. module: payment_aps
+#: model_terms:ir.ui.view,arch_db:payment_aps.payment_provider_form
+msgid "Access Code"
+msgstr "Código de acceso"
+
+#. module: payment_aps
+#: model:ir.model.fields.selection,name:payment_aps.selection__payment_provider__code__aps
+msgid "Amazon Payment Services"
+msgstr "Amazon Payment Services"
+
+#. module: payment_aps
+#: model:ir.model.fields,field_description:payment_aps.field_payment_provider__code
+msgid "Code"
+msgstr "Código"
+
+#. module: payment_aps
+#: model_terms:ir.ui.view,arch_db:payment_aps.payment_provider_form
+msgid "Merchant Identifier"
+msgstr "Identificador do comerciante"
+
+#. module: payment_aps
+#. odoo-python
+#: code:addons/payment_aps/models/payment_transaction.py:0
+#, python-format
+msgid "No transaction found matching reference %s."
+msgstr "Non se atopou ningunha transacción que coincida coa referencia %s."
+
+#. module: payment_aps
+#: model:ir.model,name:payment_aps.model_payment_provider
+msgid "Payment Provider"
+msgstr "Provedor de pagamento"
+
+#. module: payment_aps
+#: model:ir.model,name:payment_aps.model_payment_transaction
+msgid "Payment Transaction"
+msgstr "Transacción de pagamento"
+
+#. module: payment_aps
+#. odoo-python
+#: code:addons/payment_aps/models/payment_transaction.py:0
+#, python-format
+msgid "Received data with missing payment state."
+msgstr "Datos recibidos sen estado de pagamento."
+
+#. module: payment_aps
+#. odoo-python
+#: code:addons/payment_aps/models/payment_transaction.py:0
+#, python-format
+msgid "Received data with missing reference %(ref)s."
+msgstr "Datos recibidos sen referencia %(ref)s."
+
+#. module: payment_aps
+#. odoo-python
+#: code:addons/payment_aps/models/payment_transaction.py:0
+#, python-format
+msgid ""
+"Received invalid transaction status %(status)s and reason '%(reason)s'."
+msgstr ""
+"Recibiuse un estado de transacción non válido %(status)s e a razón "
+"'%(reason)s'."
+
+#. module: payment_aps
+#: model_terms:ir.ui.view,arch_db:payment_aps.payment_provider_form
+msgid "SHA Request Phrase"
+msgstr "Frase de solicitude SHA"
+
+#. module: payment_aps
+#: model_terms:ir.ui.view,arch_db:payment_aps.payment_provider_form
+msgid "SHA Response Phrase"
+msgstr "Frase de resposta SHA"
+
+#. module: payment_aps
+#: model:ir.model.fields,help:payment_aps.field_payment_provider__aps_access_code
+msgid "The access code associated with the merchant account."
+msgstr "O código de acceso asociado á conta de comerciante."
+
+#. module: payment_aps
+#: model:ir.model.fields,help:payment_aps.field_payment_provider__aps_merchant_identifier
+msgid "The code of the merchant account to use with this provider."
+msgstr "O código da conta de comerciante que se debe usar con este provedor."
+
+#. module: payment_aps
+#: model:ir.model.fields,help:payment_aps.field_payment_provider__code
+msgid "The technical code of this payment provider."
+msgstr "O código técnico deste provedor de pagamento."
