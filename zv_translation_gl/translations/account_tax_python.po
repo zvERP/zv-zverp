@@ -1,0 +1,156 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: account_tax_python\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: account_tax_python
+#: model:ir.model.fields,help:account_tax_python.field_account_tax__amount_type
+msgid ""
+"\n"
+"    - Group of Taxes: The tax is a set of sub taxes.\n"
+"    - Fixed: The tax amount stays the same whatever the price.\n"
+"    - Percentage of Price: The tax amount is a % of the price:\n"
+"        e.g 100 * (1 + 10%) = 110 (not price included)\n"
+"        e.g 110 / (1 + 10%) = 100 (price included)\n"
+"    - Percentage of Price Tax Included: The tax amount is a division of the price:\n"
+"        e.g 180 / (1 - 10%) = 200 (not price included)\n"
+"        e.g 200 * (1 - 10%) = 180 (price included)\n"
+"        "
+msgstr ""
+"\n"
+"    - Grupo de impostos: o imposto é un conxunto de subimpostos.\n"
+"    - Fixo: o importe do imposto permanece igual independentemente do prezo.\n"
+"    - Porcentaxe do prezo: o importe do imposto é un % do prezo:\n"
+"        p. ex. 100 * (1 + 10 %) = 110 (sen prezo incluído)\n"
+"        p. ex. 110 / (1 + 10 %) = 100 (prezo incluído)\n"
+"    - Porcentaxe do prezo con impostos incluídos: o importe dos impostos é unha división do prezo:\n"
+"        p. ex. 180 / (1 - 10 %) = 200 (sen prezo incluído)\n"
+"        p. ex. 200 * (1 - 10 %) = 180 (prezo incluído)\n"
+"        "
+
+#. module: account_tax_python
+#: model:ir.model.fields,field_description:account_tax_python.field_account_tax__python_applicable
+#: model:ir.model.fields,field_description:account_tax_python.field_account_tax_template__python_applicable
+msgid "Applicable Code"
+msgstr "Código aplicable"
+
+#. module: account_tax_python
+#: model:ir.model.fields,help:account_tax_python.field_account_tax__python_compute
+msgid ""
+"Compute the amount of the tax by setting the variable 'result'.\n"
+"\n"
+":param base_amount: float, actual amount on which the tax is applied\n"
+":param price_unit: float\n"
+":param quantity: float\n"
+":param company: res.company recordset singleton\n"
+":param product: product.product recordset singleton or None\n"
+":param partner: res.partner recordset singleton or None"
+msgstr ""
+"Calcule o importe do imposto establecendo a variable 'result'.\n"
+"\n"
+":param base_amount: número con decimais, importe real sobre o que se aplica o imposto\n"
+":param price_unit: número flotante\n"
+":param quantity: número flotante\n"
+":param company: singleton do conxunto de rexistros res.company\n"
+":param product: singleton do conxunto de rexistros product.product ou None\n"
+":param partner: singleton do conxunto de rexistros res.partner ou None"
+
+#. module: account_tax_python
+#: model:ir.model.fields,help:account_tax_python.field_account_tax_template__python_compute
+msgid ""
+"Compute the amount of the tax by setting the variable 'result'.\n"
+"\n"
+":param base_amount: float, actual amount on which the tax is applied\n"
+":param price_unit: float\n"
+":param quantity: float\n"
+":param product: product.product recordset singleton or None\n"
+":param partner: res.partner recordset singleton or None"
+msgstr ""
+"Calcule o importe do imposto establecendo a variable 'result'.\n"
+"\n"
+":param base_amount: número flotante, importe real sobre o que se aplica o imposto\n"
+":param price_unit: número flotante\n"
+":param quantity: número flotante\n"
+":param product: singleton do conxunto de rexistros product.product ou None\n"
+":param partner: singleton do conxunto de rexistros res.partner ou None"
+
+#. module: account_tax_python
+#: model:ir.model.fields,help:account_tax_python.field_account_tax__python_applicable
+msgid ""
+"Determine if the tax will be applied by setting the variable 'result' to True or False.\n"
+"\n"
+":param price_unit: float\n"
+":param quantity: float\n"
+":param company: res.company recordset singleton\n"
+":param product: product.product recordset singleton or None\n"
+":param partner: res.partner recordset singleton or None"
+msgstr ""
+"Determine se o imposto se aplicará establecendo a variable 'result' a True ou False.\n"
+"\n"
+":param price_unit: número flotante\n"
+":param quantity: número flotante\n"
+":param company: singleton de rexistro de res.company\n"
+":param product: singleton de rexistro de product.product ou None\n"
+":param partner: singleton de rexistro de res.partner ou None"
+
+#. module: account_tax_python
+#: model:ir.model.fields,help:account_tax_python.field_account_tax_template__python_applicable
+msgid ""
+"Determine if the tax will be applied by setting the variable 'result' to True or False.\n"
+"\n"
+":param price_unit: float\n"
+":param quantity: float\n"
+":param product: product.product recordset singleton or None\n"
+":param partner: res.partner recordset singleton or None"
+msgstr ""
+"Determine se o imposto se aplicará establecendo a variable 'result' a True ou False.\n"
+"\n"
+":param price_unit: float\n"
+":param quantity: float\n"
+":param product: singleton de rexistro de product.product ou None\n"
+":param partner: singleton de rexistro de res.partner ou None"
+
+#. module: account_tax_python
+#: model:ir.model.fields,field_description:account_tax_python.field_account_tax__python_compute
+#: model:ir.model.fields,field_description:account_tax_python.field_account_tax_template__python_compute
+#: model:ir.model.fields.selection,name:account_tax_python.selection__account_tax__amount_type__code
+#: model:ir.model.fields.selection,name:account_tax_python.selection__account_tax_template__amount_type__code
+msgid "Python Code"
+msgstr "Código Python"
+
+#. module: account_tax_python
+#: model:ir.model,name:account_tax_python.model_account_tax
+msgid "Tax"
+msgstr "Imposto"
+
+#. module: account_tax_python
+#: model:ir.model.fields,field_description:account_tax_python.field_account_tax__amount_type
+#: model:ir.model.fields,field_description:account_tax_python.field_account_tax_template__amount_type
+msgid "Tax Computation"
+msgstr "Cálculo de impostos"
+
+#. module: account_tax_python
+#: model:ir.model,name:account_tax_python.model_account_tax_template
+msgid "Templates for Taxes"
+msgstr "Modelo de impostos"
+
+#. module: account_tax_python
+#. odoo-python
+#: code:addons/account_tax_python/models/account_tax.py:0
+#: code:addons/account_tax_python/models/account_tax.py:0
+#, python-format
+msgid ""
+"You entered invalid code %r in %r taxes\n"
+"\n"
+"Error : %s"
+msgstr ""
+"Introduciu o código %r que non é válido nos impostos %r \n"
+"\n"
+"Erro: %s"

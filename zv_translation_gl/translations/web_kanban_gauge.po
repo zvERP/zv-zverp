@@ -1,0 +1,27 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: web_kanban_gauge\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: web_kanban_gauge
+#. odoo-javascript
+#: code:addons/web_kanban_gauge/static/src/gauge_field.js:0
+#: code:addons/web_kanban_gauge/static/src/js/kanban_gauge.js:0
+#, python-format
+msgid "Max: "
+msgstr "Máx.: "
+
+#. module: web_kanban_gauge
+#. odoo-javascript
+#: code:addons/web_kanban_gauge/static/src/gauge_field.js:0
+#: code:addons/web_kanban_gauge/static/src/js/kanban_gauge.js:0
+#, python-format
+msgid "Value: "
+msgstr "Valor: "

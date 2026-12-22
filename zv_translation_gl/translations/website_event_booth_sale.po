@@ -1,0 +1,50 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: website_event_booth_sale\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: website_event_booth_sale
+#: model_terms:ir.ui.view,arch_db:website_event_booth_sale.event_booth_registration
+msgid "<span class=\"fw-bold\">Total</span>"
+msgstr "<span class=\"fw-bold\">Total</span>"
+
+#. module: website_event_booth_sale
+#: model_terms:ir.ui.view,arch_db:website_event_booth_sale.event_booth_registration
+msgid "Free"
+msgstr "Gratis"
+
+#. module: website_event_booth_sale
+#: model:ir.model,name:website_event_booth_sale.model_product_template
+msgid "Product"
+msgstr "Produto"
+
+#. module: website_event_booth_sale
+#: model:ir.model,name:website_event_booth_sale.model_product_product
+msgid "Product Variant"
+msgstr "Variante de produto"
+
+#. module: website_event_booth_sale
+#: model:ir.model,name:website_event_booth_sale.model_sale_order
+msgid "Sales Order"
+msgstr "Pedido de venda"
+
+#. module: website_event_booth_sale
+#: model:ir.model,name:website_event_booth_sale.model_website
+msgid "Website"
+msgstr "Sitio web"
+
+#. module: website_event_booth_sale
+#. odoo-python
+#: code:addons/website_event_booth_sale/models/sale_order.py:0
+#, python-format
+msgid "You cannot manually change the quantity of an Event Booth product."
+msgstr ""
+"Non pode modificar manualmente a cantidade dun produto de estand para "
+"eventos."

@@ -1,0 +1,22 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: crm_sms\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: crm_sms
+#: model_terms:ir.ui.view,arch_db:crm_sms.crm_case_tree_view_oppor
+msgid "SMS"
+msgstr "SMS"
+
+#. module: crm_sms
+#: model:ir.actions.act_window,name:crm_sms.crm_lead_act_window_sms_composer_multi
+#: model:ir.actions.act_window,name:crm_sms.crm_lead_act_window_sms_composer_single
+msgid "Send SMS Text Message"
+msgstr "Enviar mensaxe de texto SMS"

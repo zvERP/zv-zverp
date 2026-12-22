@@ -1,0 +1,92 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gamification_sale_crm\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: gamification_sale_crm
+#: model:gamification.goal.definition,name:gamification_sale_crm.definition_crm_nbr_customer_refunds
+msgid "Customer Credit Notes"
+msgstr "Facturas rectificativas de clientes"
+
+#. module: gamification_sale_crm
+#: model:gamification.goal.definition,name:gamification_sale_crm.definition_crm_lead_delay_close
+msgid "Days to Close a Deal"
+msgstr "Días para pechar un negocio"
+
+#. module: gamification_sale_crm
+#: model:gamification.challenge,name:gamification_sale_crm.challenge_crm_marketing
+msgid "Lead Acquisition"
+msgstr "Adquisición de iniciativas"
+
+#. module: gamification_sale_crm
+#: model:gamification.challenge,name:gamification_sale_crm.challenge_crm_sale
+msgid "Monthly Sales Targets"
+msgstr "Obxectivos de venda mensuais"
+
+#. module: gamification_sale_crm
+#: model:gamification.goal.definition,name:gamification_sale_crm.definition_crm_nbr_new_leads
+msgid "New Leads"
+msgstr "Novas iniciativas"
+
+#. module: gamification_sale_crm
+#: model:gamification.goal.definition,name:gamification_sale_crm.definition_crm_nbr_new_opportunities
+msgid "New Opportunities"
+msgstr "Novas oportunidades"
+
+#. module: gamification_sale_crm
+#: model:gamification.goal.definition,name:gamification_sale_crm.definition_crm_nbr_sale_order_created
+msgid "New Sales Orders"
+msgstr "Novos pedidos de venda"
+
+#. module: gamification_sale_crm
+#: model:gamification.goal.definition,name:gamification_sale_crm.definition_crm_nbr_paid_sale_order
+msgid "Paid Sales Orders"
+msgstr "Pedidos de venda pagados"
+
+#. module: gamification_sale_crm
+#: model:gamification.goal.definition,name:gamification_sale_crm.definition_crm_lead_delay_open
+msgid "Time to Qualify a Lead"
+msgstr "Tempo para cualificar unha iniciativa"
+
+#. module: gamification_sale_crm
+#: model:gamification.goal.definition,name:gamification_sale_crm.definition_crm_tot_customer_refunds
+msgid "Total Customer Credit Notes"
+msgstr "Total de facturas rectificativas do cliente"
+
+#. module: gamification_sale_crm
+#: model:gamification.goal.definition,name:gamification_sale_crm.definition_crm_tot_invoices
+msgid "Total Invoiced"
+msgstr "Total facturado"
+
+#. module: gamification_sale_crm
+#: model:gamification.goal.definition,name:gamification_sale_crm.definition_crm_tot_paid_sale_order
+msgid "Total Paid Sales Orders"
+msgstr "Total de pedidos de venda pagados"
+
+#. module: gamification_sale_crm
+#: model:gamification.goal.definition,suffix:gamification_sale_crm.definition_crm_nbr_customer_refunds
+msgid "invoices"
+msgstr "facturas"
+
+#. module: gamification_sale_crm
+#: model:gamification.goal.definition,suffix:gamification_sale_crm.definition_crm_nbr_new_leads
+msgid "leads"
+msgstr "iniciativas"
+
+#. module: gamification_sale_crm
+#: model:gamification.goal.definition,suffix:gamification_sale_crm.definition_crm_nbr_new_opportunities
+msgid "opportunities"
+msgstr "oportunidades"
+
+#. module: gamification_sale_crm
+#: model:gamification.goal.definition,suffix:gamification_sale_crm.definition_crm_nbr_paid_sale_order
+#: model:gamification.goal.definition,suffix:gamification_sale_crm.definition_crm_nbr_sale_order_created
+msgid "orders"
+msgstr "pedidos"

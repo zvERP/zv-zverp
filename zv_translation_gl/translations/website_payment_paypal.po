@@ -1,0 +1,21 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: website_payment_paypal\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: website_payment_paypal
+#: model:ir.model,name:website_payment_paypal.model_res_config_settings
+msgid "Config Settings"
+msgstr "Axustes de configuración"
+
+#. module: website_payment_paypal
+#: model:ir.model.fields,field_description:website_payment_paypal.field_res_config_settings__paypal_email_account
+msgid "Paypal Email Account"
+msgstr "Conta de correo electrónico para PayPal"

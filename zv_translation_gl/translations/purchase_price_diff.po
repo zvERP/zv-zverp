@@ -1,0 +1,54 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: purchase_price_diff\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: purchase_price_diff
+#: model:ir.model,name:purchase_price_diff.model_account_move_line
+msgid "Journal Item"
+msgstr "Apunte contable"
+
+#. module: purchase_price_diff
+#: model:ir.model.fields,field_description:purchase_price_diff.field_product_category__property_account_creditor_price_difference_categ
+#: model:ir.model.fields,field_description:purchase_price_diff.field_product_product__property_account_creditor_price_difference
+#: model:ir.model.fields,field_description:purchase_price_diff.field_product_template__property_account_creditor_price_difference
+msgid "Price Difference Account"
+msgstr "Conta de diferenza de prezo"
+
+#. module: purchase_price_diff
+#: model:ir.model,name:purchase_price_diff.model_product_template
+msgid "Product"
+msgstr "Produto"
+
+#. module: purchase_price_diff
+#: model:ir.model,name:purchase_price_diff.model_product_category
+msgid "Product Category"
+msgstr "Categoría de produto"
+
+#. module: purchase_price_diff
+#: model:ir.model.fields,help:purchase_price_diff.field_product_product__property_account_creditor_price_difference
+#: model:ir.model.fields,help:purchase_price_diff.field_product_template__property_account_creditor_price_difference
+msgid ""
+"This account is used in automated inventory valuation to record the price "
+"difference between a purchase order and its related vendor bill when "
+"validating this vendor bill."
+msgstr ""
+"Esta conta utilízase na valoración de inventario automatizada para rexistrar"
+" a diferenza de prezo entre un pedido de compra e a súa factura de provedor "
+"relacionada ao validar esta factura de provedor."
+
+#. module: purchase_price_diff
+#: model:ir.model.fields,help:purchase_price_diff.field_product_category__property_account_creditor_price_difference_categ
+msgid ""
+"This account will be used to value price difference between purchase price "
+"and accounting cost."
+msgstr ""
+"Esta conta utilizarase para valorar a diferenza de prezos entre o prezo de "
+"compra e o prezo contabilizado."

@@ -1,0 +1,59 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pos_six\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: pos_six
+#. odoo-javascript
+#: code:addons/pos_six/static/src/js/payment_six.js:0
+#, python-format
+msgid "Balance Failed"
+msgstr "Erro no saldo"
+
+#. module: pos_six
+#: model:ir.model,name:pos_six.model_pos_config
+msgid "Point of Sale Configuration"
+msgstr "Configuración do TPV"
+
+#. module: pos_six
+#: model:ir.model,name:pos_six.model_pos_payment_method
+msgid "Point of Sale Payment Methods"
+msgstr "Métodos de pagamento no punto de venda"
+
+#. module: pos_six
+#: model:ir.model,name:pos_six.model_pos_session
+msgid "Point of Sale Session"
+msgstr "Sesión do punto de venda"
+
+#. module: pos_six
+#. odoo-javascript
+#: code:addons/pos_six/static/src/xml/BalanceButton.xml:0
+#, python-format
+msgid "Send Balance"
+msgstr "Enviar saldo"
+
+#. module: pos_six
+#: model:ir.model.fields,field_description:pos_six.field_pos_payment_method__six_terminal_ip
+msgid "Six Terminal IP"
+msgstr "IP do Terminal Six"
+
+#. module: pos_six
+#. odoo-javascript
+#: code:addons/pos_six/static/src/js/payment_six.js:0
+#, python-format
+msgid "The balance operation failed."
+msgstr "Ocorreu un erro na operación de saldo."
+
+#. module: pos_six
+#. odoo-javascript
+#: code:addons/pos_six/static/src/js/payment_six.js:0
+#, python-format
+msgid "Transaction was not processed correctly"
+msgstr "A transacción non se procesou correctamente"

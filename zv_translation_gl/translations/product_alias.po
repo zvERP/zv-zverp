@@ -1,0 +1,185 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: product_alias\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: product_alias
+#: model:ir.model.fields,field_description:product_alias.field_assign_alias__action
+msgid "Action"
+msgstr "Acción"
+
+#. module: product_alias
+#: model:ir.model.fields,field_description:product_alias.field_product_alias__active
+msgid "Active"
+msgstr "Activo"
+
+#. module: product_alias
+#. odoo-python
+#: code:addons/product_alias/wizards/assign_product_alias.py:0
+#: model:ir.model.fields.selection,name:product_alias.selection__assign_alias__action__add
+#, python-format
+msgid "Add Aliases"
+msgstr "Engadir alias"
+
+#. module: product_alias
+#: model:ir.model.fields,field_description:product_alias.field_product_product__product_alias_string
+#: model:ir.model.fields,field_description:product_alias.field_product_template__product_alias_string
+msgid "Alias String"
+msgstr "Cadea de alias"
+
+#. module: product_alias
+#: model_terms:ir.ui.view,arch_db:product_alias.product_template_form_view
+msgid "Aliases"
+msgstr "Alias"
+
+#. module: product_alias
+#: model_terms:ir.ui.view,arch_db:product_alias.view_product_alias_form
+msgid "Archived"
+msgstr "Arquivado"
+
+#. module: product_alias
+#: model_terms:ir.ui.view,arch_db:product_alias.assign_product_alias_form
+msgid "Assign"
+msgstr "Asignar"
+
+#. module: product_alias
+#: model:ir.actions.act_window,name:product_alias.product_product_assign_alias_action
+#: model:ir.actions.act_window,name:product_alias.product_template_assign_alias_action
+#: model_terms:ir.ui.view,arch_db:product_alias.assign_product_alias_form
+msgid "Assign Aliases"
+msgstr "Asignar alias"
+
+#. module: product_alias
+#: model:ir.model,name:product_alias.model_assign_alias
+msgid "Assign Product Alias"
+msgstr "Asignar alias de produto"
+
+#. module: product_alias
+#: model_terms:ir.ui.view,arch_db:product_alias.assign_product_alias_form
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: product_alias
+#: model:ir.model.fields,field_description:product_alias.field_assign_alias__create_uid
+#: model:ir.model.fields,field_description:product_alias.field_product_alias__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: product_alias
+#: model:ir.model.fields,field_description:product_alias.field_assign_alias__create_date
+#: model:ir.model.fields,field_description:product_alias.field_product_alias__create_date
+msgid "Created on"
+msgstr "Creado o"
+
+#. module: product_alias
+#: model:ir.model.fields,field_description:product_alias.field_assign_alias__display_name
+#: model:ir.model.fields,field_description:product_alias.field_product_alias__display_name
+msgid "Display Name"
+msgstr "Nome para mostrar"
+
+#. module: product_alias
+#: model:ir.model.fields,field_description:product_alias.field_assign_alias__id
+#: model:ir.model.fields,field_description:product_alias.field_product_alias__id
+msgid "ID"
+msgstr "ID"
+
+#. module: product_alias
+#: model:ir.model.fields,field_description:product_alias.field_assign_alias____last_update
+#: model:ir.model.fields,field_description:product_alias.field_product_alias____last_update
+msgid "Last Modified on"
+msgstr "Última modificación o"
+
+#. module: product_alias
+#: model:ir.model.fields,field_description:product_alias.field_assign_alias__write_uid
+#: model:ir.model.fields,field_description:product_alias.field_product_alias__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: product_alias
+#: model:ir.model.fields,field_description:product_alias.field_assign_alias__write_date
+#: model:ir.model.fields,field_description:product_alias.field_product_alias__write_date
+msgid "Last Updated on"
+msgstr "Última actualización o"
+
+#. module: product_alias
+#: model:ir.model.fields,field_description:product_alias.field_product_alias__name
+msgid "Name"
+msgstr "Nome"
+
+#. module: product_alias
+#: model:ir.model,name:product_alias.model_product_template
+msgid "Product"
+msgstr "Produto"
+
+#. module: product_alias
+#: model:ir.actions.act_window,name:product_alias.product_alias_action
+#: model:ir.model,name:product_alias.model_product_alias
+#: model_terms:ir.ui.view,arch_db:product_alias.view_product_alias_form
+#: model_terms:ir.ui.view,arch_db:product_alias.view_product_alias_tree
+msgid "Product Alias"
+msgstr "Alias de produto"
+
+#. module: product_alias
+#: model:ir.model.fields,field_description:product_alias.field_product_product__product_alias_ids
+#: model:ir.model.fields,field_description:product_alias.field_product_template__product_alias_ids
+#: model:ir.ui.menu,name:product_alias.menu_product_alias
+msgid "Product Aliases"
+msgstr "Alias de produto"
+
+#. module: product_alias
+#: model:ir.model.fields,field_description:product_alias.field_product_alias__product_count
+msgid "Product Count"
+msgstr "Número de produtos"
+
+#. module: product_alias
+#: model:ir.model,name:product_alias.model_product_product
+msgid "Product Variant"
+msgstr "Variante de produto"
+
+#. module: product_alias
+#: model_terms:ir.ui.view,arch_db:product_alias.view_product_alias_form
+msgid "Products"
+msgstr "Produtos"
+
+#. module: product_alias
+#. odoo-python
+#: code:addons/product_alias/wizards/assign_product_alias.py:0
+#: model:ir.model.fields.selection,name:product_alias.selection__assign_alias__action__replace
+#, python-format
+msgid "Replace Aliases with selected ones"
+msgstr "Substituír os alias polos seleccionados"
+
+#. module: product_alias
+#: model:ir.model.fields,help:product_alias.field_assign_alias__action
+msgid ""
+"Select 'Add Aliases' if you want to add aliases to the existing Aliases. \n"
+"Select 'Replace' if you want to Replace all aliases with selected ones."
+msgstr ""
+"Seleccione «Engadir alias» se quere engadir alias aos alias existentes. \n"
+"Seleccione «Substituír» se quere substituír todos os alias polos seleccionados."
+
+#. module: product_alias
+#: model:ir.model.fields,field_description:product_alias.field_assign_alias__assign_product_alias_ids
+msgid "Select Aliases"
+msgstr "Seleccionar alias"
+
+#. module: product_alias
+#: model:ir.model.fields,help:product_alias.field_product_product__product_alias_string
+#: model:ir.model.fields,help:product_alias.field_product_template__product_alias_string
+msgid "Technical field used for searching purposes."
+msgstr "Campo técnico usado para fins de busca."
+
+#. module: product_alias
+#: model:ir.model.constraint,message:product_alias.constraint_product_alias_name_uniq
+msgid ""
+"There's already an alias with this name.You cannot create two aliases with "
+"the same name."
+msgstr ""
+"Xa existe un alias con este nome. Non pode crear dous alias co mesmo nome."
