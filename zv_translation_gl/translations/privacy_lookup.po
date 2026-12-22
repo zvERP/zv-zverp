@@ -1,0 +1,311 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: privacy_lookup\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_log__additional_note
+msgid "Additional Note"
+msgstr "Nota adicional"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_log__anonymized_email
+msgid "Anonymized Email"
+msgstr "Correo electrónico anonimizado"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_log__anonymized_name
+msgid "Anonymized Name"
+msgstr "Nome anonimizado"
+
+#. module: privacy_lookup
+#: model:ir.actions.server,name:privacy_lookup.ir_actions_server_archive_all
+msgid "Archive Selection"
+msgstr "Arquivar selección"
+
+#. module: privacy_lookup
+#. odoo-python
+#: code:addons/privacy_lookup/wizard/privacy_lookup_wizard.py:0
+#: model_terms:ir.ui.view,arch_db:privacy_lookup.privacy_lookup_wizard_line_view_search
+msgid "Archived"
+msgstr "Arquivado"
+
+#. module: privacy_lookup
+#: model_terms:ir.ui.view,arch_db:privacy_lookup.privacy_lookup_wizard_line_view_search
+msgid "Can be archived"
+msgstr "Pódese arquivar"
+
+#. module: privacy_lookup
+#: model:ir.model,name:privacy_lookup.model_res_partner
+msgid "Contact"
+msgstr "Contacto"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_log__create_uid
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard__create_uid
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard_line__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_log__create_date
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard__create_date
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard_line__create_date
+msgid "Created on"
+msgstr "Creado o"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_log__date
+msgid "Date"
+msgstr "Data"
+
+#. module: privacy_lookup
+#: model_terms:ir.ui.view,arch_db:privacy_lookup.privacy_lookup_wizard_line_view_tree
+msgid "Delete"
+msgstr "Eliminar"
+
+#. module: privacy_lookup
+#: model:ir.actions.server,name:privacy_lookup.ir_actions_server_unlink_all
+msgid "Delete Selection"
+msgstr "Eliminar selección"
+
+#. module: privacy_lookup
+#. odoo-python
+#: code:addons/privacy_lookup/wizard/privacy_lookup_wizard.py:0
+msgid "Deleted"
+msgstr "Eliminado"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_log__display_name
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard__display_name
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard_line__display_name
+msgid "Display Name"
+msgstr "Nome para mostrar"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard_line__res_model
+msgid "Document Model"
+msgstr "Modelo de documento"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard__email
+msgid "Email"
+msgstr "Correo electrónico"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_log__execution_details
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard__execution_details
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard_line__execution_details
+msgid "Execution Details"
+msgstr "Detalles de execución"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_log__records_description
+msgid "Found Records"
+msgstr "Rexistros atopados"
+
+#. module: privacy_lookup
+#: model_terms:ir.ui.view,arch_db:privacy_lookup.privacy_lookup_wizard_line_view_search
+msgid "Group By"
+msgstr "Agrupar por"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_log__user_id
+msgid "Handled By"
+msgstr "Xestionado por"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard_line__has_active
+msgid "Has Active"
+msgstr "Ten activo"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_log__id
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard__id
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard_line__id
+#: model_terms:ir.ui.view,arch_db:privacy_lookup.privacy_lookup_wizard_line_view_tree
+msgid "ID"
+msgstr "ID"
+
+#. module: privacy_lookup
+#. odoo-python
+#: code:addons/privacy_lookup/wizard/privacy_lookup_wizard.py:0
+msgid "Invalid email address “%s”"
+msgstr "Enderezo de correo electrónico non válido “%s”"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard_line__is_active
+msgid "Is Active"
+msgstr "Está activo"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard_line__is_unlinked
+msgid "Is Unlinked"
+msgstr "Está desvinculado"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_log__write_uid
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard__write_uid
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard_line__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_log__write_date
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard__write_date
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard_line__write_date
+msgid "Last Updated on"
+msgstr "Última actualización o"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard__line_ids
+msgid "Line"
+msgstr "Liña"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard__line_count
+msgid "Line Count"
+msgstr "Número de liñas"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard__log_id
+msgid "Log"
+msgstr "Rexistrar"
+
+#. module: privacy_lookup
+#: model_terms:ir.ui.view,arch_db:privacy_lookup.privacy_lookup_wizard_view_form
+msgid "Lookup"
+msgstr "Procura"
+
+#. module: privacy_lookup
+#: model_terms:ir.ui.view,arch_db:privacy_lookup.privacy_lookup_wizard_line_view_search
+msgid "Model"
+msgstr "Modelo"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard__name
+msgid "Name"
+msgstr "Nome"
+
+#. module: privacy_lookup
+#: model_terms:ir.ui.view,arch_db:privacy_lookup.privacy_lookup_wizard_line_view_tree
+msgid "Open Record"
+msgstr "Rexistro aberto"
+
+#. module: privacy_lookup
+#: model:ir.ui.menu,name:privacy_lookup.privacy_menu
+msgid "Privacy"
+msgstr "Privacidade"
+
+#. module: privacy_lookup
+#: model:ir.model,name:privacy_lookup.model_privacy_log
+#: model_terms:ir.ui.view,arch_db:privacy_lookup.privacy_log_view_form
+msgid "Privacy Log"
+msgstr "Rexistro de privacidade"
+
+#. module: privacy_lookup
+#: model:ir.actions.act_window,name:privacy_lookup.privacy_log_action
+#: model:ir.actions.act_window,name:privacy_lookup.privacy_log_form_action
+#: model:ir.ui.menu,name:privacy_lookup.pricacy_log_menu
+#: model_terms:ir.ui.view,arch_db:privacy_lookup.privacy_log_view_list
+msgid "Privacy Logs"
+msgstr "Rexistros de privacidade"
+
+#. module: privacy_lookup
+#. odoo-python
+#: code:addons/privacy_lookup/wizard/privacy_lookup_wizard.py:0
+#: model:ir.actions.act_window,name:privacy_lookup.action_privacy_lookup_wizard
+#: model:ir.actions.server,name:privacy_lookup.ir_action_server_action_privacy_lookup_partner
+#: model:ir.actions.server,name:privacy_lookup.ir_action_server_action_privacy_lookup_user
+#: model_terms:ir.ui.view,arch_db:privacy_lookup.privacy_lookup_wizard_view_form
+msgid "Privacy Lookup"
+msgstr "Procura de privacidade"
+
+#. module: privacy_lookup
+#: model:ir.actions.act_window,name:privacy_lookup.action_privacy_lookup_wizard_line
+msgid "Privacy Lookup Line"
+msgstr "Liña de procura de privacidade"
+
+#. module: privacy_lookup
+#: model:ir.model,name:privacy_lookup.model_privacy_lookup_wizard
+msgid "Privacy Lookup Wizard"
+msgstr "Asistente de procura de privacidade"
+
+#. module: privacy_lookup
+#: model:ir.model,name:privacy_lookup.model_privacy_lookup_wizard_line
+msgid "Privacy Lookup Wizard Line"
+msgstr "Liña de asistente de procura de privacidade"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard_line__resource_ref
+msgid "Record"
+msgstr "Rexistro"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard__records_description
+msgid "Records Description"
+msgstr "Descrición dos rexistros"
+
+#. module: privacy_lookup
+#: model_terms:ir.ui.view,arch_db:privacy_lookup.privacy_lookup_wizard_view_form
+msgid "References"
+msgstr "Referencias"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard_line__res_model_id
+msgid "Related Document Model"
+msgstr "Modelo de documento relacionado"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard_line__res_id
+msgid "Resource ID"
+msgstr "ID do recurso"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard_line__res_name
+msgid "Resource name"
+msgstr "Nome do recurso"
+
+#. module: privacy_lookup
+#: model_terms:ir.ui.view,arch_db:privacy_lookup.privacy_lookup_wizard_line_view_search
+msgid "Search References"
+msgstr "Buscar referencias"
+
+#. module: privacy_lookup
+#. odoo-python
+#: code:addons/privacy_lookup/wizard/privacy_lookup_wizard.py:0
+msgid "The record is already unlinked."
+msgstr "O rexistro xa está desvinculado."
+
+#. module: privacy_lookup
+#. odoo-python
+#: code:addons/privacy_lookup/models/privacy_log.py:0
+msgid "This email address is not valid (%s)"
+msgstr "Este enderezo de correo electrónico non é válido (%s)"
+
+#. module: privacy_lookup
+#: model_terms:ir.ui.view,arch_db:privacy_lookup.privacy_lookup_wizard_line_view_tree
+msgid ""
+"This operation is irreversible. Do you wish to proceed to the record "
+"deletion?"
+msgstr ""
+"Esta operación non se pode desfacer. Desexa continuar coa eliminación do "
+"rexistro?"
+
+#. module: privacy_lookup
+#. odoo-python
+#: code:addons/privacy_lookup/wizard/privacy_lookup_wizard.py:0
+msgid "Unarchived"
+msgstr "Desarquivado"
+
+#. module: privacy_lookup
+#: model:ir.model.fields,field_description:privacy_lookup.field_privacy_lookup_wizard_line__wizard_id
+msgid "Wizard"
+msgstr "Asistente"

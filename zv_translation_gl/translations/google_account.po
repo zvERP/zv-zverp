@@ -1,0 +1,33 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: google_account\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: google_account
+#: model:ir.model,name:google_account.model_google_service
+msgid "Google Service"
+msgstr "Servizo de Google"
+
+#. module: google_account
+#. odoo-python
+#: code:addons/google_account/models/google_service.py:0
+msgid "Method not supported [%s] not in [GET, POST, PUT, PATCH or DELETE]!"
+msgstr ""
+"Método non compatible [%s] non está en [GET, POST, PUT, PATCH ou DELETE]!"
+
+#. module: google_account
+#. odoo-python
+#: code:addons/google_account/models/google_service.py:0
+msgid ""
+"Something went wrong during your token generation. Maybe your Authorization "
+"Code is invalid or already expired"
+msgstr ""
+"Produciuse un erro ao xerar o token. É probable que o código de autorización"
+" non sexa válido ou xa caducase."

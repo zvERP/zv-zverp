@@ -1,0 +1,39 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: project_account\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: project_account
+#: model:ir.embedded.actions,name:project_account.project_embedded_action_analytic_items
+msgid "Analytic Items"
+msgstr "Apuntes analíticos"
+
+#. module: project_account
+#. odoo-python
+#: code:addons/project_account/models/project_project.py:0
+msgid "Other Costs"
+msgstr "Outros custos"
+
+#. module: project_account
+#. odoo-python
+#: code:addons/project_account/models/project_project.py:0
+msgid "Other Revenues"
+msgstr "Outros ingresos"
+
+#. module: project_account
+#: model:ir.model,name:project_account.model_project_project
+msgid "Project"
+msgstr "Proxecto"
+
+#. module: project_account
+#. odoo-python
+#: code:addons/project_account/models/project_project.py:0
+msgid "Vendor Bills"
+msgstr "Facturas de provedor"

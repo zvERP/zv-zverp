@@ -1,0 +1,36 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pos_restaurant_adyen\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: pos_restaurant_adyen
+#: model:ir.model.fields,field_description:pos_restaurant_adyen.field_pos_payment_method__adyen_merchant_account
+msgid "Adyen Merchant Account"
+msgstr "Conta de comerciante de Adyen"
+
+#. module: pos_restaurant_adyen
+#: model:ir.model,name:pos_restaurant_adyen.model_pos_order
+msgid "Point of Sale Orders"
+msgstr "Pedidos do punto de venda"
+
+#. module: pos_restaurant_adyen
+#: model:ir.model,name:pos_restaurant_adyen.model_pos_payment_method
+msgid "Point of Sale Payment Methods"
+msgstr "Métodos de pagamento no punto de venda"
+
+#. module: pos_restaurant_adyen
+#: model:ir.model,name:pos_restaurant_adyen.model_pos_payment
+msgid "Point of Sale Payments"
+msgstr "Pagamentos no punto de venda"
+
+#. module: pos_restaurant_adyen
+#: model:ir.model.fields,help:pos_restaurant_adyen.field_pos_payment_method__adyen_merchant_account
+msgid "The POS merchant account code used in Adyen"
+msgstr "O código da conta de comerciante do TPV utilizado en Adyen"

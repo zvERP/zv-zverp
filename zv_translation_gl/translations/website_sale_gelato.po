@@ -1,0 +1,53 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: website_sale_gelato\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: website_sale_gelato
+#. odoo-python
+#: code:addons/website_sale_gelato/models/product_template.py:0
+msgid "Print images must be set on products before they can be published."
+msgstr ""
+"As imaxes de impresión deben estar configuradas nos produtos antes de que se"
+" poidan publicar."
+
+#. module: website_sale_gelato
+#: model:ir.model,name:website_sale_gelato.model_product_template
+msgid "Product"
+msgstr "Produto"
+
+#. module: website_sale_gelato
+#: model:ir.model,name:website_sale_gelato.model_product_document
+msgid "Product Document"
+msgstr "Documento do produto"
+
+#. module: website_sale_gelato
+#. odoo-python
+#: code:addons/website_sale_gelato/models/product_document.py:0
+msgid "Products must be unpublished before print images can be removed."
+msgstr ""
+"Antes de poder eliminar as imaxes de impresión dun produto, debe cambialo ao"
+" estado «Non publicado»."
+
+#. module: website_sale_gelato
+#: model:ir.model,name:website_sale_gelato.model_sale_order
+msgid "Sales Order"
+msgstr "Pedido de venda"
+
+#. module: website_sale_gelato
+#. odoo-python
+#: code:addons/website_sale_gelato/models/sale_order.py:0
+msgid ""
+"The product %(product_name)s cannot be added to the cart as it requires "
+"separate shipping. Please place your order for the current cart first."
+msgstr ""
+"O produto %(product_name)s non se pode engadir á carriña porque require un "
+"envío independente. Por favor, complete primeiro o pedido que xa está na "
+"carriña."

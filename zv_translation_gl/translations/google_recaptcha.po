@@ -1,0 +1,119 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: google_recaptcha\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: google_recaptcha
+#: model_terms:ir.ui.view,arch_db:google_recaptcha.res_config_settings_view_form
+msgid "<i class=\"oi oi-arrow-right\"/> Generate reCAPTCHA v3 keys"
+msgstr "<i class=\"oi oi-arrow-right\"/> Xerar as claves reCAPTCHA v3"
+
+#. module: google_recaptcha
+#: model:ir.model.fields,help:google_recaptcha.field_res_config_settings__recaptcha_min_score
+msgid ""
+"By default, should be one of 0.1, 0.3, 0.7, 0.9.\n"
+"1.0 is very likely a good interaction, 0.0 is very likely a bot"
+msgstr ""
+"De forma predeterminada debería ser 0.1, 0.3, 0.7, 0.9. \n"
+"1.0 é moi probablemente unha boa interacción, 0.0 é moi probablemente un bot."
+
+#. module: google_recaptcha
+#: model:ir.model,name:google_recaptcha.model_res_config_settings
+msgid "Config Settings"
+msgstr "Axustes de configuración"
+
+#. module: google_recaptcha
+#: model:ir.model,name:google_recaptcha.model_ir_http
+msgid "HTTP Routing"
+msgstr "Enrutamento HTTP"
+
+#. module: google_recaptcha
+#: model:ir.model.fields,field_description:google_recaptcha.field_res_config_settings__recaptcha_min_score
+msgid "Minimum score"
+msgstr "Puntuación mínima"
+
+#. module: google_recaptcha
+#. odoo-javascript
+#: code:addons/google_recaptcha/static/src/js/recaptcha.js:0
+msgid "No recaptcha site key set."
+msgstr "Non se definiu a clave de sitio de recaptcha."
+
+#. module: google_recaptcha
+#. odoo-javascript
+#: code:addons/google_recaptcha/static/src/xml/recaptcha.xml:0
+msgid "Privacy Policy"
+msgstr "Política de privacidade"
+
+#. module: google_recaptcha
+#: model_terms:ir.ui.view,arch_db:google_recaptcha.res_config_settings_view_form
+msgid ""
+"Protect your forms from spam and abuse. If no keys are provided, no checks "
+"will be done."
+msgstr ""
+"Protexa os seus formularios contra o spam e o abuso. Se non se proporcionan "
+"claves, non se realizará ningunha comprobación."
+
+#. module: google_recaptcha
+#. odoo-javascript
+#: code:addons/google_recaptcha/static/src/xml/recaptcha.xml:0
+msgid "Protected by reCAPTCHA,"
+msgstr "Protegido por reCAPTCHA,"
+
+#. module: google_recaptcha
+#: model:ir.model.fields,field_description:google_recaptcha.field_res_config_settings__recaptcha_private_key
+msgid "Secret Key"
+msgstr "Clave secreta"
+
+#. module: google_recaptcha
+#: model:ir.model.fields,field_description:google_recaptcha.field_res_config_settings__recaptcha_public_key
+msgid "Site Key"
+msgstr "Clave do sitio"
+
+#. module: google_recaptcha
+#. odoo-javascript
+#: code:addons/google_recaptcha/static/src/xml/recaptcha.xml:0
+msgid "Terms of Service"
+msgstr "Termos de servizo"
+
+#. module: google_recaptcha
+#. odoo-python
+#: code:addons/google_recaptcha/models/ir_http.py:0
+msgid "The reCaptcha private key is invalid."
+msgstr "A clave privada de reCaptcha non é válida."
+
+#. module: google_recaptcha
+#. odoo-python
+#: code:addons/google_recaptcha/models/ir_http.py:0
+msgid "The reCaptcha token is invalid."
+msgstr "O token de reCaptcha non é válido."
+
+#. module: google_recaptcha
+#. odoo-javascript
+#: code:addons/google_recaptcha/static/src/js/recaptcha.js:0
+msgid "The recaptcha site key is invalid."
+msgstr "A clave do sitio de recaptcha non é válida."
+
+#. module: google_recaptcha
+#. odoo-python
+#: code:addons/google_recaptcha/models/ir_http.py:0
+msgid "The request is invalid or malformed."
+msgstr "A solicitude non é válida ou ten un formato incorrecto."
+
+#. module: google_recaptcha
+#. odoo-python
+#: code:addons/google_recaptcha/models/ir_http.py:0
+msgid "Your request has timed out, please retry."
+msgstr "Esgotouse o tempo de espera da súa solicitude. Volva tentalo."
+
+#. module: google_recaptcha
+#. odoo-javascript
+#: code:addons/google_recaptcha/static/src/xml/recaptcha.xml:0
+msgid "apply."
+msgstr "aplícanse."

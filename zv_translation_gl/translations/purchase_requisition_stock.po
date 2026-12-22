@@ -1,0 +1,73 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: purchase_requisition_stock\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: purchase_requisition_stock
+#: model:ir.model.fields,field_description:purchase_requisition_stock.field_purchase_requisition_line__move_dest_id
+msgid "Downstream Move"
+msgstr "Movemento de saída"
+
+#. module: purchase_requisition_stock
+#: model:ir.model.fields,field_description:purchase_requisition_stock.field_purchase_order__on_time_rate_perc
+#: model:ir.model.fields,field_description:purchase_requisition_stock.field_purchase_order_line__on_time_rate_perc
+msgid "OTD"
+msgstr "OTD"
+
+#. module: purchase_requisition_stock
+#: model:ir.model.fields,field_description:purchase_requisition_stock.field_purchase_requisition__picking_type_id
+msgid "Operation Type"
+msgstr "Tipo de operación"
+
+#. module: purchase_requisition_stock
+#: model:ir.model,name:purchase_requisition_stock.model_purchase_order
+msgid "Purchase Order"
+msgstr "Pedido de compra"
+
+#. module: purchase_requisition_stock
+#: model:ir.model,name:purchase_requisition_stock.model_purchase_order_line
+msgid "Purchase Order Line"
+msgstr "Liña de pedido de compra"
+
+#. module: purchase_requisition_stock
+#: model:ir.model,name:purchase_requisition_stock.model_purchase_requisition
+msgid "Purchase Requisition"
+msgstr "Solicitude de compra"
+
+#. module: purchase_requisition_stock
+#: model:ir.model,name:purchase_requisition_stock.model_purchase_requisition_line
+msgid "Purchase Requisition Line"
+msgstr "Liña da solicitude de compra"
+
+#. module: purchase_requisition_stock
+#: model:ir.model.fields,field_description:purchase_requisition_stock.field_stock_move__requisition_line_ids
+msgid "Requisition Line"
+msgstr "Liña de solicitude"
+
+#. module: purchase_requisition_stock
+#: model:ir.model,name:purchase_requisition_stock.model_stock_move
+msgid "Stock Move"
+msgstr "Movemento de existencias"
+
+#. module: purchase_requisition_stock
+#: model:ir.model,name:purchase_requisition_stock.model_stock_rule
+msgid "Stock Rule"
+msgstr "Regra de inventario"
+
+#. module: purchase_requisition_stock
+#: model:ir.model.fields,field_description:purchase_requisition_stock.field_purchase_requisition__warehouse_id
+msgid "Warehouse"
+msgstr "Almacén"
+
+#. module: purchase_requisition_stock
+#: model:ir.model,name:purchase_requisition_stock.model_purchase_requisition_create_alternative
+msgid "Wizard to preset values for alternative PO"
+msgstr ""
+"Asistente para predefinir valores para un pedido de compra alternativo"

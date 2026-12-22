@@ -1,0 +1,42 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: website_crm_livechat\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: website_crm_livechat
+#: model:ir.model.fields,field_description:website_crm_livechat.field_crm_lead__visitor_sessions_count
+msgid "# Sessions"
+msgstr "N.º de sesións"
+
+#. module: website_crm_livechat
+#. odoo-python
+#: code:addons/website_crm_livechat/models/chatbot_script_step.py:0
+msgid "%s's New Lead"
+msgstr "Novo lead de %s"
+
+#. module: website_crm_livechat
+#: model:ir.model,name:website_crm_livechat.model_chatbot_script_step
+msgid "Chatbot Script Step"
+msgstr "Paso de guion do chatbot"
+
+#. module: website_crm_livechat
+#: model:ir.model,name:website_crm_livechat.model_discuss_channel
+msgid "Discussion Channel"
+msgstr "Canle de conversacións"
+
+#. module: website_crm_livechat
+#: model:ir.model,name:website_crm_livechat.model_crm_lead
+msgid "Lead/Opportunity"
+msgstr "Iniciativa/Oportunidade"
+
+#. module: website_crm_livechat
+#: model_terms:ir.ui.view,arch_db:website_crm_livechat.crm_lead_view_form
+msgid "Sessions"
+msgstr "Sesións"

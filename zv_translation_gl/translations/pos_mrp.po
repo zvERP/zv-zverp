@@ -1,0 +1,26 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pos_mrp\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: pos_mrp
+#: model:ir.model,name:pos_mrp.model_pos_order_line
+msgid "Point of Sale Order Lines"
+msgstr "Liñas de pedido do punto de venda"
+
+#. module: pos_mrp
+#: model:ir.model,name:pos_mrp.model_pos_order
+msgid "Point of Sale Orders"
+msgstr "Pedidos do punto de venda"
+
+#. module: pos_mrp
+#: model:ir.model,name:pos_mrp.model_stock_move
+msgid "Stock Move"
+msgstr "Movemento de existencias"

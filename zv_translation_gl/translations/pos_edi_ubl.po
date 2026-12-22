@@ -1,0 +1,16 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pos_edi_ubl\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: pos_edi_ubl
+#: model:ir.model,name:pos_edi_ubl.model_pos_edi_xml_ubl_21
+msgid "PoS Order UBL 2.1 builder"
+msgstr "Xerador UBL 2.1 de pedidos do TPV"

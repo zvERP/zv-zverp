@@ -1,0 +1,1749 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: mass_mailing_themes\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coupon_template
+msgid "$100 OFF"
+msgstr "100 € DE DESCONTO"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+msgid "&amp;nbsp; &amp;nbsp;"
+msgstr "&amp;nbsp; &amp;nbsp;"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "&amp;nbsp;&amp;nbsp;"
+msgstr "&amp;nbsp;&amp;nbsp;"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+msgid "&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;"
+msgstr "&#160;&#160;&#160;&#160;"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "&amp;nbsp;&amp;nbsp;Comment on this post&amp;nbsp;&amp;nbsp;"
+msgstr "&amp;nbsp;&amp;nbsp;Comentar esta publicación&amp;nbsp;&amp;nbsp;"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coupon_template
+msgid "*But hurry! Offer ends on"
+msgstr "*Pero dáte présa! A oferta remata o"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template
+msgid "*For orders over $39."
+msgstr "*Para pedidos de máis de 39 €."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+". I put it on hold for 6 years, waiting for the right moment to use it. I "
+"thought it would take 3 years to deprecate a 77 billion dollars company just"
+" because open source is so cool. Sometimes it's better for your self-"
+"motivation not to face reality..."
+msgstr ""
+". Tiveno gardado 6 anos, agardando o momento correcto para usalo. Pensei que"
+" unha empresa de 77 mil millóns de dólares tardaría 3 anos en depreciarse só"
+" porque o código aberto é xenial. Ás veces é mellor non enfrontarse á "
+"realidade polo ben da motivación."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+msgid "10 Books To Read in 2022"
+msgstr "10 libros para ler en 2022"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"2011 was a complex year. We did not meet our expectations: we only achieved "
+"70% of the forecasted sales budget. Our management meetings were tense. We "
+"under-performed. We were not satisfied with ourselves. We had a constant "
+"feeling that we were missing something. It's a strange feeling to build "
+"extraordinary things but to not be proud of ourselves."
+msgstr ""
+"O ano 2011 foi complicado. Non cumprimos cos nosos obxectivos: só acadamos o"
+" 70 % do orzamento de vendas previsto. As nosas reunións directivas son "
+"tensas, non tivemos un bo rendemento e non estamos satisfeitos. Temos "
+"constantemente a sensación de que nos falta algo. É estraño sentir que "
+"construímos algo extraordinario e non sentirmos orgullosos diso."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template
+msgid "24/7 <br/>Customer Service"
+msgstr "Servizo ao cliente <br/> 24/7"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+msgid "28 Jan 2022"
+msgstr "28 de xaneiro de 2022"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+msgid "5 Ways Drones Can Better Your Live Events"
+msgstr "5 maneiras en que os drons poden mellorar os seus eventos"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"60 new modules are released every month (we became the wikipedia of the "
+"management software thanks to our strong community)"
+msgstr ""
+"Publícanse 60 módulos novos cada mes (convertémonos na Wikipedia do software"
+" empresarial grazas á nosa comunidade tan sólida)"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+msgid "7 Unexpected Signs You're Good At Your Job"
+msgstr "7 sinais non tan obvias de que es bo no teu traballo"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+msgid "7 Ways to Nurture Creativity"
+msgstr "7 maneiras de cultivar a creatividade"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"<br/>\n"
+"                <span style=\"font-size: 12px;\" class=\"o_default_snippet_text\"><font style=\"color: rgb(183, 191, 199);\">To unsubscribe, </font></span>"
+msgstr ""
+"<br/>\n"
+"                <span style=\"font-size: 12px;\" class=\"o_default_snippet_text\"><font style=\"color: rgb(183, 191, 199);\">Para cancelar a subscrición, </font></span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid "<font style=\"background-color: rgb(231, 148, 57);\">TRAVEL</font>"
+msgstr "<font style=\"background-color: rgb(231, 148, 57);\">VIAXES</font>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid "<font style=\"background-color: rgb(231, 99, 99);\">LIFESTYLE</font>"
+msgstr "<font style=\"background-color: rgb(231, 99, 99);\">ESTILO DE VIDA</font>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid "<font style=\"background-color: rgb(57, 123, 33);\">FOOD</font>"
+msgstr "<font style=\"background-color: rgb(57, 123, 33);\">COMIDA</font>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+msgid "<font style=\"color: rgb(173, 173, 173);\">Unsubscribe</font>"
+msgstr "<font style=\"color: rgb(173, 173, 173);\">Cancelar subscrición</font>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_template
+msgid ""
+"<font style=\"color: rgb(255, 255, 255);\">And it won't cost you a "
+"thing!</font>"
+msgstr "<font style=\"color: rgb(255, 255, 255);\">E non lle custará nada!</font>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coupon_template
+msgid ""
+"<font style=\"color: rgb(255, 255, 255);\">EXCLUSIVE</font>\n"
+"                        <br/><span style=\"font-weight: bolder\"><font style=\"color: rgb(255, 255, 255);\">DEALS</font></span>"
+msgstr ""
+"<font style=\"color: rgb(255, 255, 255);\">OFERTAS</font>\n"
+"                        <br/><span style=\"font-weight: bolder\"><font style=\"color: rgb(255, 255, 255);\">EXCLUSIVAS</font></span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coupon_template
+msgid ""
+"<font style=\"color: rgb(255, 255, 255);\">FREE</font>\n"
+"                        <br/><span style=\"font-weight: bolder\"><font style=\"color: rgb(255, 255, 255);\">SHIPPING</font></span>"
+msgstr ""
+"<font style=\"color: rgb(255, 255, 255);\">ENVÍO</font>\n"
+"                        <br/><span style=\"font-weight: bolder\"><font style=\"color: rgb(255, 255, 255);\">GRATUITO</font></span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_template
+msgid "<font style=\"color: rgb(255, 255, 255);\">Hi there!</font>"
+msgstr "<font style=\"color: rgb(255, 255, 255);\">Ola!</font>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_template
+msgid ""
+"<font style=\"color: rgb(255, 255, 255);\">The next edition of <span style=\"font-weight: bolder;\">Odoo Experience Online</span> is coming soon!\n"
+"                    <br/>To stir up your curiosity, have a look at all the great talks scheduled and highlighted in our agenda!</font>"
+msgstr ""
+"<font style=\"color: rgb(255, 255, 255);\">Xa chega a seguinte edición da <span style=\"font-weight: bolder;\">Odoo Experience en liña</span>!\n"
+"                    <br/>Consulta as magníficas charlas que temos programadas na nosa axenda; seguro que máis dunha lle chamará a atención.</font>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_template
+msgid ""
+"<font style=\"color: rgb(255, 255, 255);\">Zero, zilch, nada! Odoo "
+"Experience is free for everyone!</font>"
+msgstr ""
+"<font style=\"color: rgb(255, 255, 255);\">Zero, nada de nada! A Odoo "
+"Experience é de balde para todos!</font>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_training_template
+msgid ""
+"<font style=\"font-size: 24px; background-color: rgb(20, 102, 184);\" "
+"class=\"text-o-color-4\">A+</font> <font style=\"color: rgb(20, 102, 184); "
+"font-size: 24px;\"><span style=\"font-weight: "
+"normal\">Training</span></font>"
+msgstr ""
+"<font style=\"color: rgb(20, 102, 184); font-size: 24px;\"><span "
+"style=\"font-weight: normal\">Formación</span></font> <font style=\"font-"
+"size: 24px; background-color: rgb(20, 102, 184);\" class=\"text-o-"
+"color-4\">A+</font>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template
+msgid ""
+"<font style=\"font-size: 62px; background-color: rgb(255, 255, 255);\">&amp;nbsp;10% OFF&amp;nbsp;</font>\n"
+"                    <br/>\n"
+"                        <font style=\"font-size: 62px; background-color: rgb(255, 255, 255);\">&amp;nbsp;SALES&amp;nbsp;</font>"
+msgstr ""
+"<font style=\"font-size: 62px; background-color: rgb(255, 255, 255);\">&amp;nbsp;10 % de desconto&amp;nbsp;</font>\n"
+"                    <br/>\n"
+"                        <font style=\"font-size: 62px; background-color: rgb(255, 255, 255);\">&amp;nbsp;PROMOCIÓNS&amp;nbsp;</font>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_training_template
+msgid "<i class=\"fa fa-map-marker\"/> London, United Kingdom​"
+msgstr "<i class=\"fa fa-map-marker\"/> Londres, Reino Unido"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+msgid "<span class=\"fa fa-play\"/>&amp;nbsp;&amp;nbsp;WATCH VIDEO"
+msgstr "<span class=\"fa fa-play\"/>&amp;nbsp;&amp;nbsp;VER O VÍDEO"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow1_template
+msgid ""
+"<span class=\"font-weight: bolder\">\n"
+"                        <font style=\"color: rgb(206, 0, 0); font-weight: normal;\">(only 195 tickets left)</font>\n"
+"                    </span>"
+msgstr ""
+"<span class=\"font-weight: bolder\">\n"
+"                        <font style=\"color: rgb(206, 0, 0); font-weight: normal;\">(só quedan 195 entradas dispoñibles)</font>\n"
+"                    </span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow1_template
+msgid ""
+"<span class=\"font-weight: bolder\">Networking: Walking Dinner &amp; "
+"Drinks</span>"
+msgstr ""
+"<span class=\"font-weight: bolder\">Networking: cea ambulante &amp; "
+"bebidas</span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow1_template
+msgid "<span class=\"font-weight: bolder\">Table Ronde</span>"
+msgstr "<span class=\"font-weight: bolder\">Mesa redonda</span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow1_template
+msgid "<span class=\"font-weight: bolder\">Welcome</span>"
+msgstr "<span class=\"font-weight: bolder\">Benvidos</span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow1_template
+msgid ""
+"<span class=\"font-weight: bolder\">[speaker] &amp; [speaker]'s "
+"conference</span>"
+msgstr ""
+"<span class=\"font-weight: bolder\">conferencia de [speaker] &amp; "
+"[speaker]</span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_training_template
+msgid ""
+"<span style=\"font-size: 10px;\">\n"
+"                            © 2022 All Rights Reserved\n"
+"                        </span>"
+msgstr ""
+"<span style=\"font-size: 10px;\">\n"
+"                            © 2022 Todos os dereitos reservados\n"
+"                        </span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_training_template
+msgid ""
+"<span style=\"font-size: 10px;\">\n"
+"                        <font style=\"color: rgb(112, 157, 225);\" class=\"o_default_snippet_text\">You are receiving this email because you showed an interest in our previous events\n"
+"                        </font>\n"
+"                    </span>"
+msgstr ""
+"<span style=\"font-size: 10px;\">\n"
+"                        <font style=\"color: rgb(112, 157, 225);\" class=\"o_default_snippet_text\">Está a recibir este correo electrónico porque amosou interese nos nosos eventos anteriores\n"
+"                        </font>\n"
+"                    </span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+msgid ""
+"<span style=\"font-size: 12px; font-style: normal; font-weight: bolder;\">- "
+"Lee Brown</span>"
+msgstr ""
+"<span style=\"font-size: 12px; font-style: normal; font-weight: bolder;\">- "
+"Lee Brown</span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"<span style=\"font-size: 12px;\" class=\"o_default_snippet_text\"><font style=\"color: rgb(183, 191, 199);\">250 Executive Park Blvd</font></span>\n"
+"                <br/>\n"
+"                <span style=\"font-size: 12px;\" class=\"\"><font style=\"color: rgb(183, 191, 199);\">San Francisco, California 94134</font></span>\n"
+"                <br/>\n"
+"                <span style=\"font-size: 12px;\" class=\"o_default_snippet_text\"><font style=\"color: rgb(183, 191, 199);\">You received this email from </font></span>"
+msgstr ""
+"<span style=\"font-size: 12px;\" class=\"o_default_snippet_text\"><font style=\"color: rgb(183, 191, 199);\">250 Executive Park Blvd</font></span>\n"
+"                <br/>\n"
+"                <span style=\"font-size: 12px;\" class=\"\"><font style=\"color: rgb(183, 191, 199);\">San Francisco, California 94134</font></span>\n"
+"                <br/>\n"
+"                <span style=\"font-size: 12px;\" class=\"o_default_snippet_text\"><font style=\"color: rgb(183, 191, 199);\">Recibiu este correo de </font></span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"<span style=\"font-size: 12px;\" class=\"o_default_snippet_text\"><font "
+"style=\"color: rgb(183, 191, 199);\">click here</font></span>"
+msgstr ""
+"<span style=\"font-size: 12px;\" class=\"o_default_snippet_text\"><font "
+"style=\"color: rgb(183, 191, 199);\">prema aquí</font></span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"<span style=\"font-size: 12px;\" class=\"o_default_snippet_text\"><font "
+"style=\"color: rgb(183, 191, "
+"199);\">hello@musingsoftheweek.com</font></span>"
+msgstr ""
+"<span style=\"font-size: 12px;\" class=\"o_default_snippet_text\"><font "
+"style=\"color: rgb(183, 191, "
+"199);\">hello@musingsoftheweek.com</font></span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template
+msgid ""
+"<span style=\"font-size: 32px;\"><font style=\"font-weight: bolder; color: "
+"rgb(255, 255, 255); background-color: rgb(255, 187, "
+"0);\">SOLAR</font></span>"
+msgstr ""
+"<span style=\"font-size: 32px;\"><font style=\"font-weight: bolder; color: "
+"rgb(255, 255, 255); background-color: rgb(255, 187, "
+"0);\">SOLAR</font></span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow1_template
+msgid ""
+"<span style=\"font-style: italic;\"><font class=\"text-600\">The first 20 "
+"participants will get a free copy of our business game \"Scale-"
+"Up\".</font></span>"
+msgstr ""
+"<span style=\"font-style: italic;\"><font class=\"text-600\">As primeiras 20"
+" persoas en participar recibirán unha copia gratuíta do noso xogo "
+"empresarial \"Scale-Up\".</font></span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coupon_template
+msgid "<span style=\"font-weight: bolder; color: white;\">VIP10</span>"
+msgstr "<span style=\"font-weight: bolder; color: white;\">VIP10</span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template
+msgid ""
+"<span style=\"font-weight: bolder;\">\n"
+"                                <font style=\"background-color: rgb(255, 255, 255); color: rgb(255, 187, 0);\">SOLAR</font>\n"
+"                            </span>"
+msgstr ""
+"<span style=\"font-weight: bolder;\">\n"
+"                                <font style=\"background-color: rgb(255, 255, 255); color: rgb(255, 187, 0);\">SOLAR</font>\n"
+"                            </span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_training_template
+msgid "<span style=\"font-weight: bolder;\">25 September 2022 - 4:30 PM</span>"
+msgstr ""
+"<span style=\"font-weight: bolder;\">25 de setembro de 2022 - 16:30</span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_training_template
+msgid ""
+"<span style=\"font-weight: bolder;\">And what better field to upskill in "
+"than software development?</span> Jobs have been steadily booming for years,"
+" and will continue to do so. By taking some of these free courses, you can "
+"make your CV more competitive and your portfolio more interesting."
+msgstr ""
+"<span style=\"font-weight: bolder;\">E que mellor sector ca o "
+"desenvolvemento de software para mellorar as súas habilidades?</span> A nosa"
+" oferta de emprego foi medrando de forma constante nos últimos anos e así "
+"seguirá. Ao facer un destes cursos gratuítos, pode facer o seu CV máis "
+"competitivo e o seu portafolio máis interesante."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+msgid ""
+"<span style=\"font-weight: bolder;\">Mark</span> will be helping our beloved"
+" HR team, he'll be taking care of your payroll, so be nice!"
+msgstr ""
+"<span style=\"font-weight: bolder;\">Mark</span> axudará ao noso estimado "
+"equipo de RR.HH. Encargarase da súa nómina, así que sexa amable."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+msgid ""
+"<span style=\"font-weight: bolder;\">Martin</span> is currently doing his "
+"onboarding in our remote office but you'll be seeing him in the R&amp;D "
+"department very soon."
+msgstr ""
+"<span style=\"font-weight: bolder;\">Martin</span> está a formarse na nosa "
+"oficina remota nestes momentos, pero pronto o verá no departamento de "
+"investigación e desenvolvemento."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_training_template
+msgid "<span style=\"font-weight: bolder;\">Register now</span>"
+msgstr "<span style=\"font-weight: bolder;\">Inscríbase agora</span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template
+msgid ""
+"<span style=\"font-weight: bolder;\">View online</span>&amp;nbsp;<span "
+"class=\"fa fa-external-link\"/>"
+msgstr ""
+"<span style=\"font-weight: bolder;\">Ver en liña</span>&amp;nbsp;<span "
+"class=\"fa fa-external-link\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+msgid "<strong>Give them a warm welcome!</strong>"
+msgstr "<strong>Dálles unha cálida benvida!</strong>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "@fpodoo"
+msgstr "@fpodoo"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"After a few months of pitching investors, I got roughly 10 LOI from "
+"different VCs. We chose Sofinnova Partners, the biggest European VC, and "
+"Xavier Niel the founder of Iliad, the only company in France funded in the "
+"past 10 years to have reached the 1 billion EUR valuation."
+msgstr ""
+"Despois de varios meses negociando con investidores, recibín preto de 10 "
+"cartas de intención de diferentes fondos de capital risco. Escollemos "
+"Sofinnova Partners, o maior fondo de capital risco de Europa, e a Xavier "
+"Niel, fundador de Iliad, a única empresa francesa dos últimos 10 anos que "
+"conseguiu acadar unha valoración de mil millóns de euros."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"After having disrupted the ERP market, OpenERP moved far beyond the "
+"boundaries of traditional ERP players. The integration of business "
+"activities is no longer restricted to sales, accounting, inventory and "
+"procurements. In June 2014, we released version 8 with awesome CMS &amp; "
+"eCommerce, a Point of Sale, an integrated Business Intelligence engine and "
+"much more (3000+ modules)."
+msgstr ""
+"Despois de revolucionar o mercado dos ERP, OpenERP foi moito máis alá dos "
+"límites dos actores tradicionais do ERP. A integración das actividades "
+"empresariais xa non se limita ás vendas, a contabilidade, as existencias e "
+"as compras. En xuño de 2014, lanzamos a versión 8 con CMS e eCommerce "
+"impresionantes, un punto de venda, un motor de Business Intelligence "
+"integrado e moito máis (máis de 3000 módulos)."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"After years of rapid growth, we achieved another amazing goal - we secured a"
+" new round of 10 Million USD of financing, jointly provided by leading "
+"venture capital firms XAnge (France), SRIW (Belgium), Sofinnova (France), "
+"and the management team."
+msgstr ""
+"Despois de anos de rápido crecemento, acadamos outro fito incrible: "
+"conseguimos unha nova rolda de financiamento de 10 millóns de dólares, "
+"proporcionados conxuntamente por XAnge (Francia), SRIW (Bélxica), Sofinnova "
+"(Francia), as principais empresas de fondos de capital risco; ademais do "
+"apoio do equipo directivo."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_bignews_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coupon_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template
+msgid "All Rights Reserved"
+msgstr "Todos os dereitos reservados"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_template
+msgid "An interactive, fun<br/>and comprehensive experience"
+msgstr "Unha experiencia integral,<br/> interactiva e divertida"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "Analysts from Big 4 started to prefer OpenERP over SAP"
+msgstr "Analistas dos Big 4 prefiren OpenERP en lugar de SAP"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "And a new story just started..."
+msgstr "E acaba de iniciar unha nova historia..."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+msgid ""
+"Anyone with an ounce of business acumen knows that any business that wants "
+"to succeed needs a website."
+msgstr ""
+"Calquera que sexa bo para os negocios saberá que calquera empresa exitosa "
+"necesita ter un sitio web."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"As usual, I should have listened to my wife. She is way more lucid than I "
+"am. Every week I complained to her \"It's not good enough, we should grow "
+"faster, what am I missing?\" and she used to reply: \"But you already are "
+"the fastest growing company in Belgium!\" (Deloitte awarded us as"
+msgstr ""
+"Como sempre, debería terlle feito caso á miña muller. Ela é moito máis "
+"lúcida ca min. Todas as semanas me queixaba con ela: «Non abonda, deberiamos"
+" medrar máis rápido, que me falta?» e ela respondíame: «Pero se xa sodes a "
+"empresa que máis rápido medra en Bélxica!» (Deloitte premiounos como"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"As we worked hard, things started to evolve. We were developing dozens of "
+"modules for OpenERP, the open source community was growing and I was even "
+"able to pay all employees' salaries at the end of the month without fear "
+"(which was a situation I struggled with for 4 years)."
+msgstr ""
+"A medida que traballabamos duro, as cousas comezaron a cambiar. Estabamos "
+"desenvolvendo ducias de módulos para OpenERP, a comunidade de código aberto "
+"estaba medrando e mesmo puiden pagar a nómina de todos os meus empregados "
+"sen preocuparme (unha situación coa que loitei durante 4 anos)."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_bignews_template
+msgid "BEGINNING"
+msgstr "INICIO"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "Being a Mature Company"
+msgstr "Ser unha empresa madura"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow1_template
+msgid "Best practices to digitize your company"
+msgstr "As mellores prácticas para dixitalizar a súa empresa"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.email_designer_themes
+msgid "Big News"
+msgstr "Noticias importantes"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Bitten by the travel bug but looking to travel consciously? Eco-travel is "
+"the way forward."
+msgstr ""
+"Ten moitas ganas de viaxar pero quere facelo con conciencia? Debe aprender "
+"máis sobre as viaxes ecolóxicas."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.email_designer_themes
+msgid "Blogging"
+msgstr "Publicacións de blog"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+msgid ""
+"Breaking IT news\n"
+"                            <br/>and Analysis"
+msgstr ""
+"Últimas noticias de TI\n"
+"                            <br/>e análise"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow1_template
+msgid "Business Case"
+msgstr "Caso de negocio"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"But one day, someone (I don't remember who, I have a goldfish memory) made a"
+" graph of the monthly turnover of the past 2 years. It was like waking up "
+"from a nightmare. In fact, it was not that bad, we had multiplied the "
+"monthly turnover by 10 over the span of roughly two years! This is when we "
+"understood that OpenERP is a marathon, not a sprint. Only 100% growth a year"
+" is ok... if you can keep the rhythm for several years."
+msgstr ""
+"Pero un día, alguén (non recordo quen, teño memoria de peixe dourado) fixo "
+"un gráfico da facturación mensual dos últimos 2 anos. Foi como espertar "
+"dunha pesadelo. De feito, non estaba tan mal, multiplicáramos a facturación "
+"mensual por 10 ao longo deses dous anos. Foi entón cando entendemos que "
+"OpenERP era un maratón e non unha carreira. Un crecemento de só o 100 % está"
+" ben, sempre que poidamos seguir así moitos anos."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "Changing the World"
+msgstr "Cambiando o mundo"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow1_template
+msgid "Client Testimonials"
+msgstr "Testemuños de clientes"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.email_designer_themes
+msgid "Coffee break"
+msgstr "Pausa para o café"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+msgid "Communication is the key to success in any business."
+msgstr "A comunicación é a clave para ter éxito en calquera negocio."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+msgid "Company News"
+msgstr "Noticias da empresa"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+msgid "Contact"
+msgstr "Contacto"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.email_designer_themes
+msgid "Coupon Code"
+msgstr "Código de cupón"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coupon_template
+msgid "Cover"
+msgstr "Portada"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_bignews_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "Cover image"
+msgstr "Imaxe da portada"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_template
+msgid ""
+"Create your very own chat room or join an existing one that sparks your "
+"interest."
+msgstr ""
+"Cree a súa propia sala de chat ou únase a unha existente que lle chame a "
+"atención."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template
+msgid "Customer Service"
+msgstr "Servizo ao cliente"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+msgid "DON'T MISS THIS"
+msgstr "NON SE PERDA ISTO"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid "Delicious recipes from around the world"
+msgstr "Receitas deliciosas de todo o mundo"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Delicious recipes from around the world&amp;nbsp;\n"
+"                                <span class=\"fa fa-angle-right\"/>"
+msgstr ""
+"Deliciosas receitas de todo o mundo&amp;nbsp;\n"
+"                                <span class=\"fa fa-angle-right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid "Destinations for an eco-holiday"
+msgstr "Destinos para vacacións ecolóxicas"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Destinations for an eco-holiday&amp;nbsp;\n"
+"                                <span class=\"fa fa-angle-right\"/>"
+msgstr ""
+"Destinos para vacacións ecolóxicas&amp;nbsp;\n"
+"                                <span class=\"fa fa-angle-right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow1_template
+msgid ""
+"Discover Odoo, the all-in-one management platform, and its apps designed to "
+"improve employees' daily tasks. From sales and deliveries, to logistics, "
+"marketing and accounting ; learn what are the best available options to "
+"digitize your company."
+msgstr ""
+"Descubra Odoo, a plataforma de xestión empresarial todo en un. As súas "
+"aplicacións están deseñadas para mellorar o rendemento dos empregados nas "
+"súas tarefas diarias. Desde vendas e envíos, ata loxística, márketing e "
+"contabilidade; aprenda cales son as mellores opcións dispoñibles para "
+"dixitalizar a súa empresa."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow2_template
+msgid "Do you wish to become a partner?"
+msgstr "Quere converterse en socio?"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow2_template
+msgid "Do you wish to use Odoo?"
+msgstr "Quere usar Odoo?"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow2_template
+msgid "Don't hesitate to send us more!"
+msgstr "Non dubide en enviarnos máis!"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template
+msgid "ENDOFSUMMER20"
+msgstr "FINDOVERAN20"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template
+msgid "Easy Returns"
+msgstr "Devolucións sinxelas"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.email_designer_themes
+msgid "Event Promo"
+msgstr "Promoción do evento"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_template
+msgid ""
+"Experience everything from a virtual exhibitor's hall to multiple "
+"interactive presentations and demos."
+msgstr ""
+"Experimente todo desde un pavillón virtual de expositores ata múltiples "
+"presentacións e demostracións interactivas."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_training_template
+msgid "Facebook"
+msgstr "Facebook"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+msgid "Find Out Who's Employee Of The Month"
+msgstr "Descubra quen é o empregado do mes"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_template
+msgid "Find out more"
+msgstr "Máis información"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid "Find out more&amp;nbsp;<span class=\"fa fa-angle-right\"/>"
+msgstr "Máis información&amp;nbsp;<span class=\"fa fa-angle-right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow1_template
+msgid "For more information, check the event page :"
+msgstr "Para obter máis información, consulte a páxina do evento:"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template
+msgid "Free Delivery"
+msgstr "Entrega gratis"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template
+msgid "Free delivery*"
+msgstr "Entrega gratis*"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template
+msgid "GET 10%&amp;nbsp;OFF"
+msgstr "OBTEÑA UN 10 %&amp;nbsp;DE DESCONTO"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_template
+msgid "Get 6-months' worth of knowledge<br/>in just 2 days"
+msgstr "Obteña 6 meses de coñecemento<br/>en tan só 2 días."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_training_template
+msgid ""
+"Getting practical experience can be as likely as getting struck by lightning"
+" – <span style=\"font-style: italic;\">thank you, coronavirus</span> – but, "
+"you can take things into your own hands and use your free time to upskill."
+msgstr ""
+"Conseguir experiencia práctica é tan probable como que lle caia un "
+"raio,<span style=\"font-style: italic;\">grazas, coronavirus</span>, pero "
+"pode tomalo nas súas mans e usar o seu tempo libre para mellorar as súas "
+"habilidades."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_template
+msgid "Go to the chatrooms"
+msgstr "Ir ás salas de chat"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow2_template
+msgid "Here are some photos taken during the event:"
+msgstr "Estas son algunhas fotos do evento:"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow2_template
+msgid "Here are the links to our sponsors' websites if you wish to meet them:"
+msgstr ""
+"Esta é unha ligazón aos sitios web dos nosos patrocinadores, se desexa "
+"coñecelos:"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coupon_template
+msgid "Here's your coupon code*:"
+msgstr "Este é o código do seu cupón*:"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+msgid "How to Code a Website Without Experience"
+msgstr "Como facer o código dun sitio web sen experiencia previa"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"I needed to change the world. I wanted to... You know how it is when you are"
+" young; you have big dreams, a lot of energy and naive stupidity. My dream "
+"was to lead the enterprise management market with a fully open source "
+"software (I also wanted to get 100 employees before 30 years old with a "
+"self-financed company but I failed this one by only a few months)."
+msgstr ""
+"Necesitaba cambiar o mundo. Quería... Xa sabe como é cando un é novo, ten "
+"moitos soños, moita enerxía e unha inxenuidade estúpida. O meu soño era "
+"liderar o mercado da xestión empresarial cun software de código "
+"completamente aberto (tamén quería ter 100 empregados antes de cumprir os 30"
+" anos cunha empresa autofinanciada, pero fracasei nisto por só uns meses)."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"I signed the LOI. I didn't realize that this contract could have turned me "
+"into a homeless person. (I already had a dog, all I needed was to lose a lot"
+" of money to become homeless). The fundraising was based on a company "
+"valuation but there was a financial mechanism to re-evaluate the company up "
+"by 9.8 m€ depending on the turnover of the next 4 years. I should have "
+"received warrants convertible into shares if we achieved the turnover "
+"targeted in the business plan."
+msgstr ""
+"Asinei a carta de intención. Non me decatei de que este contrato podería ter"
+" acabado na rúa comigo. (Xa tiña un can, só necesitaba perder moitísimo "
+"diñeiro para que así fose). A captación de fondos baseábase na valoración da"
+" empresa, pero había un mecanismo financeiro para revalorizar a empresa ata "
+"os 9,8 millóns de euros que dependía da facturación dos próximos 4 anos. "
+"Debería ter recibido garantías que se puidesen converter en accións se "
+"acadásemos a facturación prevista no plan de negocios."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid "IN THIS ISSUE"
+msgstr "NESTA EDICIÓN"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"If current open source players have a real technical challenge to follow us,"
+" we also have a huge marketing challenge. Wordpress has 22% of all internet "
+"websites. We were the leader in management software, but we start with 0% of"
+" the website market."
+msgstr ""
+"Se os actores actuais do código aberto afrontan un verdadeiro reto técnico "
+"para nos seguir, nós tamén afrontamos un enorme reto de marketing. Wordpress"
+" ten o 22 % de todos os sitios web de internet. Erámos o líder en software "
+"de xestión, pero comezamos cun 0 % do mercado de sitios web."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+msgid ""
+"If you didn't gather round the coffee machine or water-tank with your colleagues this week,\n"
+"                        you've probably missed some key information."
+msgstr ""
+"Se esta semana non te reuniu cos teus colegas arredor da máquina de café ou do dispensador de auga,\n"
+"                        probablemente perdéses información clave."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow2_template
+msgid ""
+"If you wish to become a partner and offer your services in [country], take a"
+" look at"
+msgstr ""
+"Se desexa converterse en partner e ofrecer os seus servizos en [país], bote "
+"unha ollada a"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow2_template
+msgid ""
+"If you wish to evaluate Odoo while taking into account your company's "
+"specific needs, you can book a free appointment with one of our"
+msgstr ""
+"Se desexa avaliar Odoo tendo en conta as necesidades específicas da súa "
+"empresa, pode programar unha reunión gratuíta cun dos nosos"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Imagine waking up with more energy, more flexibility, with less stress and "
+"fewer instances of anxiously rushing out the door."
+msgstr ""
+"Imaxine espertar con máis enerxía, máis flexibilidade, menos estrés e menos "
+"episodios de ansiedade que o inundan."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"In 2010, we had a 100+ employees selling services on OpenERP and a powerful "
+"but ugly product. This is what happens when delivering services to customers"
+" distracts you from building an exceptional product. It was time to do a "
+"pivot in the business model."
+msgstr ""
+"En 2010, tiñamos máis de 100 empregados vendendo servizos en OpenERP e un "
+"produto potente pero feo. Isto é o que sucede cando prestar un servizo aos "
+"clientes o distrae de crear un produto excepcional. Xa era hora de darlle un"
+" xiro ao modelo de negocio."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "In 2013, we had 2,000,000 users worldwide"
+msgstr "En 2013, tiñamos 2.000.000 de usuarios en todo o mundo."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "In May 2014, we renamed the company and product to Odoo."
+msgstr "En maio de 2014, cambiamos o nome da empresa e do produto por Odoo."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+msgid "Infographic: Our Company Throughout The Generations"
+msgstr "Infografía: A nosa empresa ao longo das xeracións"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_training_template
+msgid "Instagram"
+msgstr "Instagram"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow1_template
+msgid "Interactive Odoo demo"
+msgstr "Demostración interactiva de Odoo"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Interview with Janet James&amp;nbsp;\n"
+"                                <span class=\"fa fa-angle-right\"/>"
+msgstr ""
+"Entrevista con Janet James&amp;nbsp;\n"
+"                                <span class=\"fa fa-angle-right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Issue\n"
+"                            <br/><span style=\"font-weight: bolder;\">#42</span>"
+msgstr ""
+"Edición\n"
+"                            <br/><span style=\"font-weight: bolder;\">#42</span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coupon_template
+msgid ""
+"Join the community to see our latest news, events, discounts and much more!"
+msgstr ""
+"Únase á comunidade para ver as nosas novas máis recentes, eventos, descontos"
+" e moito máis!"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coupon_template
+msgid "Join us"
+msgstr "Únase a nós"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow2_template
+msgid "Learn more about our pricing"
+msgstr "Descubra máis sobre os nosos prezos"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_template
+msgid ""
+"Learn through workshops, product demos, and inspiring talks from Odoo "
+"Experts and Partners."
+msgstr ""
+"Aprenda a través de obradoiros, demostracións de produtos e charlas "
+"inspiradoras de expertos de Odoo e Partners."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow2_template
+msgid "Link 1"
+msgstr "Ligazón 1"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow2_template
+msgid "Link 2"
+msgstr "Ligazón 2"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow2_template
+msgid "Link 3"
+msgstr "Ligazón 3"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow2_template
+msgid "Link 4"
+msgstr "Ligazón 4"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_training_template
+msgid "LinkedIn"
+msgstr "LinkedIn"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.email_designer_themes
+msgid "Magazine"
+msgstr "Revista"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "Making companies a better place, one app at a time"
+msgstr "Facendo das empresas un lugar mellor, unha aplicación á vez"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid "Man on a rock looking at mountains in the distance"
+msgstr "Home nunha roca mirando as montañas que están na distancia."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_template
+msgid "Meet (other) awesome members<br/>of the community"
+msgstr "Coñeza a (outros) marabillosos membros<br/>da comunidade"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_bignews_template
+msgid ""
+"Michael Fletcher<br/>\n"
+"                   <span style=\"font-size: 12px; font-weight: bolder;\">Customer Service</span>"
+msgstr ""
+"Michael Fletcher<br/>\n"
+"                   <span style=\"font-size: 12px; font-weight: bolder;\">Servizo ao cliente</span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+msgid ""
+"Modern smartphones have all the built-in tech equal to a majority of the "
+"current professional cameras."
+msgstr ""
+"Os smartphones modernos contan con toda a tecnoloxía incorporada igual que a"
+" maioría das cámaras profesionais actuais."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "Musings on the week from"
+msgstr "Reflexións da semana de"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+msgid "NEW PEOPLE"
+msgstr "NOVAS PERSOAS"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "New Financing in 2014"
+msgstr "Novo financiamento en 2014"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.email_designer_themes
+msgid "Newsletter"
+msgstr "Boletín informativo"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow2_template
+msgid "Odoo Experts"
+msgstr "Expertos de Odoo"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow1_template
+msgid ""
+"Odoo invites you on <span class=\"font-weight: bolder\">[date]</span> at "
+"<span class=\"font-weight: bolder\">[time]</span> for their infamous "
+"roadshow in <span class=\"font-weight: bolder\">[city]</span>: an event that"
+" combines learning and networking in a casual afterwork-like atmosphere."
+msgstr ""
+"Odoo convídao o <span class=\"font-weight: bolder\">[data]</span> ás <span "
+"class=\"font-weight: bolder\">[hora]</span> ao seu famoso roadshow en <span "
+"class=\"font-weight: bolder\">[cidade]</span>: un evento que combina "
+"aprendizaxe e networking nun ambiente informal como unha quedada despois do "
+"traballo."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+msgid ""
+"One clever use of drones is for delivering gifts — but another that's "
+"becoming popular for event safety purposes."
+msgstr ""
+"Unha forma intelixente de usar drons é para entregar agasallos — pero tamén "
+"se está a facer común usalos para a seguridade de eventos."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"OpenERP is now a compulsory subject for the baccalaureate in France like "
+"Word, Excel and PowerPoint"
+msgstr ""
+"Agora, OpenERP é unha materia obrigatoria no bacharelato de Francia como "
+"Word, Excel e PowerPoint"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"Our exceptional technology allowed us to move to newer markets (CMS &amp; "
+"eCommerce) and propose a product that disrupts existing open source players "
+"(Wordpress, Magento, etc). The OpenERP CMS is so good that even top "
+"competitors admitted it publicly when we released the beta version."
+msgstr ""
+"A nosa tecnoloxía excepcional permitiunos pasar a mercados máis novos (CMS "
+"&amp; eCommerce) e propoñer un produto que revoluciona os actores de código "
+"aberto existentes (Wordpress, Magento, etc.). O CMS de OpenERP é tan bo que "
+"mesmo os principais competidores o admitiron publicamente cando lanzamos a "
+"versión beta."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+msgid ""
+"Our roundup of the most popular and latest tech related videos from last "
+"week.<br/>"
+msgstr ""
+"O noso resumo dos vídeos de tecnoloxía máis populares da semana pasada.<br/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.email_designer_themes
+msgid "Promotion Program"
+msgstr "Programa de promoción"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_bignews_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+msgid "READ MORE"
+msgstr "MÁIS INFORMACIÓN"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Rainy day ideas&amp;nbsp;\n"
+"                                <span class=\"fa fa-angle-right\"/>"
+msgstr ""
+"Ideas para un día de choiva&amp;nbsp;\n"
+"                                <span class=\"fa fa-angle-right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid "Read More&amp;nbsp;<span class=\"fa fa-angle-right\"/>"
+msgstr "Ler máis&amp;nbsp;<span class=\"fa fa-angle-right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coupon_template
+msgid "Redeem it now"
+msgstr "Canxear agora"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_template
+msgid "Register now!"
+msgstr "Inscríbase agora!"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow1_template
+msgid "Registration is free, but mandatory:"
+msgstr "A inscrición é gratuíta, pero obrigatoria:"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.email_designer_themes
+msgid "Roadshow Follow-up"
+msgstr "Seguimento do Roadshow"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.email_designer_themes
+msgid "Roadshow Schedule"
+msgstr "Horario do Roadshow"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow1_template
+msgid "Save your seat now"
+msgstr "Reserve xa a súa entrada"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow1_template
+msgid "Schedule"
+msgstr "Programar"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_template
+msgid "See what we've got planned"
+msgstr "Vexa o que temos previsto"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_training_template
+msgid "See you soon !"
+msgstr "Vémonos pronto!"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow1_template
+msgid "See you soon."
+msgstr "Vémonos pronto."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_bignews_template
+msgid "See you there,"
+msgstr "Vémonos,"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_bignews_template
+msgid "Signature"
+msgstr "Sinatura"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"So in 2005, I started to develop the TinyERP product, the software that (at "
+"least in my mind) would change the enterprise world. While preparing for the"
+" \"day of the fight\" in 2006, I"
+msgstr ""
+"En 2005, comecei a desenvolver o produto de TinyERP, o software que (polo "
+"menos na miña cabeza) cambiaría o mundo empresarial. Mentres me preparaba "
+"para o \"día da batalla\" en 2006,"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_training_template
+msgid ""
+"Software developer training can be expensive, so we've compiled a list of "
+"free courses that are perfect for non-Computer Science graduates who want to"
+" upskill and learn to code."
+msgstr ""
+"A formación para desenvolvedores de software pode resultar cara, polo que "
+"recollemos unha lista de cursos gratuítos perfectos para os que non teñen "
+"titulación en informática e queren actualizarse e aprender a programar."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_training_template
+msgid "Software development training"
+msgstr "Formación para o desenvolvemento de software"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "Something is happening... And it's big!"
+msgstr "Algo está a pasar e será algo grande!"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid "THE DAILY"
+msgstr "O DIARIO"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coupon_template
+msgid "Thank you for being one of our most loyal customers."
+msgstr "Grazas por ser un dos nosos clientes máis leais."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow2_template
+msgid "Thank you, once again, for your attendance at yesterday's event."
+msgstr "Grazas, unha vez máis, por asistir ao evento de onte."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "The Pivot"
+msgstr "O momento crucial"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "The Rise of Odoo"
+msgstr "O auxe de Odoo"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+msgid "The future of smartphone video production"
+msgstr "O futuro da produción de vídeo en smartphones"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"The new financing will support the acceleration of the outstanding growth "
+"the company has seen over the last years, enabling the doubling of the "
+"commercial force and increased R&amp;D staff - already 100+ people strong."
+msgstr ""
+"O novo financiamento axudará a acelerar o incríbel crecemento do que a "
+"empresa se beneficiou nos últimos anos e, así, permitir que se duplique a "
+"forza comercial e medre o equipo de investigación e desenvolvemento de máis "
+"de 100 grandes persoas."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"The night before receiving the warrants in front of the notary, my wife "
+"checked the contracts. She asked me what would be the taxation on these "
+"warrants. I rang the lawyer and guess what? Belgium is probably the only "
+"country in the world where you have to pay taxes on warrants when you "
+"receive them, even if you never reach the conditions to convert them into "
+"shares. If I had accepted these warrants, I would have had to pay a 12.5% "
+"tax on 9.8 m€; resulting in a tax of 1.2m€ to pay in 18 months! So, my wife "
+"is worth 1.2 million EUR. I would have ended up a homeless person without "
+"her, as I still did not have a salary at that time."
+msgstr ""
+"A noite anterior a recibir as garantías diante do notario, a miña muller "
+"revisou os contratos. Preguntoume cal sería o imposto sobre esas garantías. "
+"Chamei ao meu avogado e adiviñe que? Probablemente Bélxica sexa o único país"
+" do mundo onde se deben pagar impostos polas garantías que se reciben, mesmo"
+" se nunca se logran as condicións para convertelas en accións. Se aceptase "
+"esas garantías, tería pagado un 12,5 % de imposto sobre 9,8 millóns de "
+"euros, o que dá como resultado un imposto a pagar de 1,2 millóns de euros en"
+" 18 meses. Entón, a miña muller vale 1,2 millóns de euros. Tería acabado na "
+"rúa se non fose por ela, e naquel tempo aínda non tiña salario."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "The story of Odoo"
+msgstr "A historia de Odoo"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"Then the dream started to become reality. We started to get clues that what "
+"we did would change the world:"
+msgstr ""
+"Entón os meus soños comezaron a facerse realidade. Comezamos a obter pistas "
+"de que o que fixemos podía cambiar o mundo:"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"Then, things became different. You know, tedious things like handling human "
+"resources, board meetings, dealing with big customer contracts, traveling to"
+" launch international subsidiaries. We did boring stuff like budgets, career"
+" paths, management meetings, etc."
+msgstr ""
+"Logo, as cousas comezaron a cambiar. Cousas tediosas como xestionar recursos"
+" humanos, reunións directivas, lidar con grandes contratos de clientes, "
+"viaxar para inaugurar filiais internacionais. Fixemos cousas aburridas como "
+"orzamentos, plans de carreira, reunións administrativas, etc."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"Three years later, I discovered you can't change the world if you are "
+"\"tiny\". Especially if the United States is part of this world, where it's "
+"better to be a BigERP, rather than a TinyERP. Can you imagine how small you "
+"feel"
+msgstr ""
+"Tres anos despois, descubrín que non se pode cambiar o mundo se es \"tiny\"."
+" Especialmente se os Estados Unidos forman parte deste mundo, onde é mellor "
+"ser unha BigERP en lugar dunha TinyERP. Xa se imaxinará o pequenos que nos "
+"sentimos"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+msgid "TikTok"
+msgstr "TikTok"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"To fuel my motivation, I had to pick someone to fight against. In business, "
+"it's like a playground. When you arrive in a new school, if you want to "
+"quickly become the leader, you must choose the class bully, the older guy "
+"who terrorizes small boys, and kick his butt in front of everyone. That was "
+"my strategy with SAP, the enterprise software giant."
+msgstr ""
+"Para motivarme, tiven que escoller contra quen pelexar. Os negocios son como"
+" un patio de recreo. Cando se chega a unha nova escola, se se quere ser o "
+"líder rapidamente, débese enfrontar ao matón da clase, o que aterroriza aos "
+"nenos pequenos, e lle patea o cu diante de todos. Esta era a miña estratexia"
+" con SAP, o xigante do software empresarial."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"To make things happen, I worked hard, very hard. I worked 13 hours a day, 7 "
+"days a week, with no vacation for 7 years. I lost friendships and broke up "
+"with my girlfriend in the process."
+msgstr ""
+"Para que todo funcionase, traballei duro, moi duro. Traballaba 13 horas os 7"
+" días da semana, sen vacacións durante 7 anos. Perdín amizades e rompín coa "
+"miña parella no proceso."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"To move forward, we raised 10 million USD in May 2014 in order to boost "
+"marketing and sales activities. In order to support our vision, we had to "
+"change the name that is not restricted to ERPs functions. We needed a name "
+"that allowed us to support our ambitions; build business solutions like CMS,"
+" eCommerce, Business Intelligence and, who knows, even sky rockets or "
+"driverless cars in the future..."
+msgstr ""
+"Para avanzar, levantamos 10 millóns de USD en maio de 2014 co fin de "
+"impulsar as actividades de mercadotecnia e vendas. Para apoiar a nosa "
+"visión, tivemos que cambiar o nome, que non quedase restrinxido ás funcións "
+"dos ERP. Necesitabamos un nome que nos permitise apoiar as nosas ambicións; "
+"construír solucións empresariais como CMS, eCommerce, intelixencia "
+"empresarial e, quen sabe, mesmo foguetes espaciais ou coches sen condutor no"
+" futuro..."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid "Top 5 energy-boosting morning routines"
+msgstr "As 5 mellores rutinas para aumentar a enerxía pola mañá"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Top 5 energy-boosting morning routines&amp;nbsp;\n"
+"                                <span class=\"fa fa-angle-right\"/>"
+msgstr ""
+"Top 5 de rutinas matinais para aumentar a enerxía&amp;nbsp;\n"
+"                                <span class=\"fa fa-angle-right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_training_template
+msgid "Train with the best developers"
+msgstr "Aprenda cos mellores desenvolvedores"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.email_designer_themes
+msgid "Training"
+msgstr "Formación"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Travel without leaving your kitchen with these international recipes. From "
+"Canada to Australia, Mexico to Sweden, and everywhere in between."
+msgstr ""
+"Con estas receitas internacionais viaxe sen saír da súa cociña. Desde Canadá"
+" ata Australia, de México a Suecia e todo o resto do mundo."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_training_template
+msgid "Type \"/\" for commands"
+msgstr "Escriba \"/\" para comandos"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_training_template
+msgid ""
+"Universities may give us a shiny degrees, but it does not give us the <span "
+"style=\"font-weight: bolder;\">practical skills we need to start an "
+"innovative career in tech</span>."
+msgstr ""
+"Pode que as universidades nos dean títulos vistosos, pero iso non nos dá as "
+"<span style=\"font-weight: bolder;\">habilidades prácticas que necesitamos "
+"para comezar unha carreira innovadora en tecnoloxía</span>."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_bignews_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coupon_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_training_template
+msgid "Unsubscribe"
+msgstr "Cancelar a subscrición"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coupon_template
+msgid "VIP members only"
+msgstr "Só membros VIP"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+msgid "VISIT OUR WEBSITE"
+msgstr "VISITE O NOSO SITIO WEB"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template
+msgid "Valid on all sales prices in our webshop."
+msgstr "Válido para os prezos de venda da nosa tenda en liña"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "View Online"
+msgstr "Ver en liña"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_promotion_template
+msgid "Visit the website"
+msgstr "Visite o noso sitio web"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_bignews_template
+msgid "WE'RE MOVING"
+msgstr "MUDÁMONOS"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_bignews_template
+msgid ""
+"We are proud to announce that due to our remarkable growth in the Springfield area, we are moving to a new location on July 1.\n"
+"                   <br/>We will continue to offer the same friendly service at our new address on <span style=\"font-weight: bolder\">1600 Main Street</span>,\n"
+"                   <br/>which will allow us to offer an even larger selection of products and services."
+msgstr ""
+"Enorgullécenos anunciar que, grazas ao noso crecemento na zona de Springfield, nos mudaremos a outra localización o 1 de xullo.\n"
+"               <br/>Seguiremos ofrecendo o mesmo servizo amable no noso novo enderezo de<span style=\"font-weight: bolder\">1600 Main Street</span>.\n"
+"               <br/>Así poderemos ofrecer unha selección de produtos e servizos moito máis ampla."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"We changed the deal and I got the 3 million EUR. It allowed me to recruit a "
+"rocking management team."
+msgstr ""
+"Cambiamos o acordo e obtiven os 3 millóns de euros, o que me permitiu "
+"recrutar un incrible equipo de dirección."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"We wanted to switch from a service company to a software publisher company. "
+"This would allow us to increase our efforts in our research and development "
+"activities. As a result,"
+msgstr ""
+"Quixemos pasar dunha empresa de servizos a unha empresa editora de software."
+" Isto permitiríanos incrementar os nosos esforzos nas actividades de "
+"investigación e desenvolvemento. Como resultado,"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow1_template
+msgid "We're almost there!"
+msgstr "Xa case o conseguimos!"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+msgid "We're here to make sure you miss none of the gossip."
+msgstr "Estamos aquí para asegurarnos de que non perda ningunha historia."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow1_template
+msgid ""
+"We're on the starting blocks to prepare an incredible event for you!\n"
+"                    <br/>We hope to see you there."
+msgstr ""
+"Estamos preparando un evento incrible para vostede!\n"
+"                    <br/>Esperamos velo alí."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+msgid ""
+"We're super excited to present our three new members, freshly arrived this "
+"week in our offices."
+msgstr ""
+"Estamos moi emocionados por presentar os nosos tres novos membros, que "
+"chegaron esta semana ás nosas oficinas."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "Weekly Musings"
+msgstr "Reflexións semanais"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+msgid "Why You Need Two Types of Content Strategists"
+msgstr "Por que necesita dous tipos de estrategas de contido"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"With 1000 installations per day, we became the most installed management "
+"software in the world"
+msgstr ""
+"Con 1000 instalacións ao día, convertémonos no software de xestión máis "
+"instalado do mundo"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"With this money in our bank account, we boosted two departments: R&amp;D and"
+" Sales. We burned 2 million EUR in 18 months, mostly in salaries. The "
+"company started to grow even faster. We developed a partner network of 500 "
+"partners in 100 countries and we started to sign contracts with 6 zeros."
+msgstr ""
+"Con este diñeiro na nosa conta bancaria, impulsamos dous departamentos: "
+"I&amp;D e vendas. Gastamos 2 millóns de euros en 18 meses, sobre todo en "
+"salarios. A empresa comezou a medrar aínda máis rápido. Desenvolvemos unha "
+"rede de 500 socios en 100 países e comezamos a asinar contratos de 7 cifras."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid "Woman having breakfast in bed"
+msgstr "Muller almorzando na cama"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow2_template
+msgid "Yesterday's event at [venue] in [city] was incredible!"
+msgstr "O evento de onte en [localización] en [cidade] foi incrible!"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow2_template
+msgid ""
+"You had the chance to discover Odoo during a full 3 hours, how great is that?\n"
+"                    <br/>Now that you've seen Odoo in action and asked some questions, you likely need more information to move forward in your project and to work with us. You'll find additional points just below."
+msgstr ""
+"Tivo a oportunidade de descubrir Odoo durante 3 horas completas, non é xenial?\n"
+"                    <br/>Agora que xa viu Odoo en acción e expuxo as súas dúbidas, probablemente necesite máis información para continuar co seu proxecto e traballar connosco. A continuación atopará puntos adicionais."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow2_template
+msgid "You may test Odoo for free by clicking"
+msgstr "Pode probar Odoo gratis facendo clic"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow1_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow2_template
+msgid ""
+"You may then take part in round table discussions with experts who will give"
+" you their tips and tricks to help digitize companies. We'll wrap up the "
+"event with a networking session including a walking dinner."
+msgstr ""
+"Despois poderá participar nunha mesa redonda de debate con expertos que lle "
+"darán os mellores consellos e trucos para axudar a dixitalizar as empresas. "
+"Pecharemos o evento cunha sesión de networking que inclúe petiscos."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+msgid ""
+"You'll be seeing <span style=\"font-weight: bolder;\">Armando</span> around "
+"the kitchen since he's our new <span style=\"font-weight: bolder;\">chef's "
+"assistant</span>!"
+msgstr ""
+"Verá a <span style=\"font-weight: bolder;\">Armando</span> na cociña, é o "
+"noso novo <span style=\"font-weight: bolder;\">asistente do xefe de "
+"cociña</span>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_coffeebreak_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_event_template
+msgid "Your Logo"
+msgstr "O seu logotipo"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow1_template
+msgid "[link]"
+msgstr "[link]"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow1_template
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow2_template
+msgid "[speaker] &amp; [speaker]"
+msgstr "[speaker] &amp; [speaker]"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow1_template
+msgid ""
+"[speaker] and [speaker] will rely on a unique demo concept in which YOU lead"
+" the demo and choose what you wish to see. They'll show how to tackle the "
+"challenge using the best tools, live. You will be amazed!"
+msgstr ""
+"[ponente] e [ponente] basearanse nun concepto único de demostración no que "
+"VOSTEDE estará ao mando e escollerá o que quere ver. Mostraranlle como "
+"acadar o obxectivo usando as mellores ferramentas, en directo. "
+"Sorprenderase!"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"and decided to stop our services for customers and focus on building a "
+"strong partner network and maintenance offer. This would cost money, so I "
+"had to raise a few million euros."
+msgstr ""
+"e decidimos suspender os nosos servizos para os clientes e concentrámonos en"
+" construír unha rede sólida de socios e unha oferta de mantemento. Isto "
+"sería custoso, polo que tiven que recadar uns cantos millóns de euros."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid ""
+"asking; \"But why should we pay millions of dollars for a tiny software?\" "
+"So, we renamed TinyERP to OpenERP."
+msgstr ""
+"preguntando; \"Pero, por que pagariamos millóns de dólares por un software "
+"pequeno?\" Entón, cambiamos o nome de TinyERP a OpenERP."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "bought the SorrySAP.com domain name"
+msgstr "compramos o nome de dominio de SorrySAP.com"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow2_template
+msgid "here"
+msgstr "aquí"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "in front of Danone's directors"
+msgstr "diante dos directores de Danone"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow2_template
+msgid "or"
+msgstr "ou"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "the fastest growing company of Belgium"
+msgstr "a empresa de maior crecemento de Bélxica"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow2_template
+msgid "this page"
+msgstr "esta páxina"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_roadshow2_template
+msgid "watch our videos about the product"
+msgstr "vexa os nosos vídeos sobre o produto"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "we changed our business model"
+msgstr "cambiamos o noso modelo de negocio"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
+msgid "with 1549% growth of the turnover between 2007 and 2011)."
+msgstr "cun crecemento da facturación do 1549 % entre 2007 e 2011)."
